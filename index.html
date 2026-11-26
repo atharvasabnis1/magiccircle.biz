@@ -481,6 +481,11 @@ html:not(.js) .ring-label { display: none; }
   max-width: 62em;
 }
 
+@media (min-width: 901px) {
+  /* Short laptop windows: let the headline give way before it pushes the lead off screen. */
+  .hero h1 { font-size: clamp(2.35rem, min(1.1rem + 4.9vw, 11.4svh), 6.6rem); }
+}
+
 @media (max-width: 900px) {
   .hero {
     grid-template-columns: minmax(0, 1fr);
