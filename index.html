@@ -170,7 +170,7 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
   border-radius: 4px;
 }
 
-.wrap { padding-inline: var(--gutter); }
+.wrap { padding-inline: var(--gutter); max-width: 2000px; margin-inline: auto; }
 
 .vh {
   position: absolute;
@@ -239,6 +239,7 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
   grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
   align-items: center;
   gap: clamp(32px, 5vw, 80px);
+  min-height: calc(100vh - 78px);
   min-height: calc(100svh - 78px);
   padding-block: clamp(24px, 5vh, 64px) clamp(56px, 10vh, 120px);
 }
@@ -264,13 +265,16 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
 /* The ring. Seven discs start stacked under the black one, so the page opens
    on a single mark, then they step out to their places. */
 .ring {
-  --S: min(38vw, 68svh, 740px);
+  --S: min(38vw, 68vh, 740px);
   --d: calc(var(--S) * 0.2);
   --R: calc(var(--S) * 0.4);
   position: relative;
   width: var(--S);
   height: var(--S);
   justify-self: end;
+}
+@supports (height: 1svh) {
+  .ring { --S: min(38vw, 68svh, 740px); }
 }
 .beads {
   position: absolute;
@@ -414,12 +418,14 @@ html:not(.js) .ring-label { display: none; }
 .facts dt { font-weight: 500; }
 .facts dd { font-size: var(--step-1); line-height: 1.25; letter-spacing: -0.015em; }
 .facts dd span { display: block; max-width: 30em; }
+.facts dd a { display: inline-block; padding-block: 9px; margin-block: -9px; }
 
 /* Finale */
 .finale {
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
+  min-height: 78vh;
   min-height: 78svh;
   padding-block: clamp(72px, 12vh, 140px) clamp(36px, 6vh, 72px);
 }
@@ -450,12 +456,18 @@ html:not(.js) .ring-label { display: none; }
   max-width: 100%;
   margin-top: 0.12em;
   margin-left: -0.04em;
+  padding-block: 6px;
   font-weight: 500;
-  font-size: clamp(1.5rem, 10.2vw, 15rem);
+  font-size: clamp(1.5rem, 10.2vw, 10.4rem);
   line-height: 1;
   letter-spacing: -0.055em;
   white-space: nowrap;
   text-decoration: none;
+}
+@supports (font-size: 1cqi) {
+  /* Size the address to the column it sits in, so it fills the width at any screen size. */
+  .finale { container-type: inline-size; }
+  .giant { font-size: clamp(1.5rem, 11.75cqi, 15rem); }
 }
 .giant:hover { text-decoration: underline; text-decoration-thickness: 0.05em; text-underline-offset: 0.1em; }
 
@@ -494,7 +506,7 @@ html:not(.js) .ring-label { display: none; }
     padding-bottom: clamp(48px, 10vw, 80px);
   }
   .ring {
-    --S: min(88vw, 520px);
+    --S: min(88vw, 520px, 84vh);
     justify-self: center;
     margin-top: 8px;
   }
@@ -504,7 +516,13 @@ html:not(.js) .ring-label { display: none; }
   .group .row:first-child { padding-top: 18px; }
   .row .go { justify-self: start; text-align: left; }
   .facts > div { grid-template-columns: minmax(0, 1fr); row-gap: 2px; }
-  .finale { min-height: 64svh; }
+  .finale { min-height: 64vh; min-height: 64svh; }
+}
+
+@supports (height: 1svh) {
+  @media (max-width: 900px) {
+    .ring { --S: min(88vw, 520px, 84svh); }
+  }
 }
 
 @media (max-width: 520px) {
