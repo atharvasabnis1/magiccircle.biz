@@ -15,4 +15,4 @@ Corporate website of Magic Circle FZE LLC. Static files, no build step.
 
 Hosted free on GitHub Pages from the `main` branch, root folder. Every commit to `main` publishes. Paths are relative, so the site works on the github.io address and on magiccircle.biz.
 
-To change the copy, edit `index.html`. If the company's lines of work change, update three places together: the ring in the hero, the list under "What we do", and `llms.txt`.
+To change the copy, edit `index.html`. If the company's lines of work change, update three places together: the ring in the hero, the list under "Businesses", and `llms.txt`.

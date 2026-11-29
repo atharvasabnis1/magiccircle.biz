@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Magic Circle | Private gatherings, advisory and media</title>
-<meta name="description" content="Magic Circle FZE LLC is a private company in the United Arab Emirates. It runs Dubai Magic Circle, Davos Magic Circle, Davos101 and Magic Voice, alongside advisory, executive coaching and social media practices.">
+<title>Magic Circle | A diversified business group</title>
+<meta name="description" content="Magic Circle is a privately held business group in the United Arab Emirates, with businesses in advisory, executive coaching, media, technology and private networks.">
 <link rel="canonical" href="https://magiccircle.biz/">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta name="author" content="Magic Circle FZE LLC">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Magic Circle">
 <meta property="og:title" content="Magic Circle">
-<meta property="og:description" content="Private gatherings in Dubai and Davos. Advisory, coaching and social media for people who run companies.">
+<meta property="og:description" content="A privately held business group in the United Arab Emirates, with businesses in advisory, media, technology and private networks.">
 <meta property="og:url" content="https://magiccircle.biz/">
 <meta property="og:image" content="https://magiccircle.biz/og.png">
 <meta property="og:image:width" content="1200">
@@ -24,7 +24,7 @@
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Magic Circle">
-<meta name="twitter:description" content="Private gatherings in Dubai and Davos. Advisory, coaching and social media for people who run companies.">
+<meta name="twitter:description" content="A privately held business group in the United Arab Emirates, with businesses in advisory, media, technology and private networks.">
 <meta name="twitter:image" content="https://magiccircle.biz/og.png">
 
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -50,13 +50,8 @@
       },
       "image": "https://magiccircle.biz/og.png",
       "email": "hello@magiccircle.biz",
-      "description": "Magic Circle FZE LLC is a private company licensed in the Sharjah Publishing City Free Zone, United Arab Emirates. It runs the invitation-only gatherings Dubai Magic Circle and Davos Magic Circle, the platforms Davos101 and Magic Voice, and practices in advisory, executive coaching and social media.",
-      "disambiguatingDescription": "A private company in the United Arab Emirates. It is not a magicians' society and has no connection to The Magic Circle in London or to the London law firms known as the Magic Circle.",
-      "identifier": {
-        "@type": "PropertyValue",
-        "name": "Sharjah Publishing City Free Zone licence number",
-        "value": "4432327.01"
-      },
+      "description": "Magic Circle is a privately held business group in the United Arab Emirates. Its businesses cover management consulting, executive coaching, social media, the voice technology product Magic Voice, the Davos101 guide, and the private networks Dubai Magic Circle and Davos Magic Circle. The group operates through Magic Circle FZE LLC.",
+      "disambiguatingDescription": "A business group in the United Arab Emirates. It is not a magicians' society and has no connection to The Magic Circle in London or to the London law firms known as the Magic Circle.",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Business Centre, Sharjah Publishing City Free Zone",
@@ -69,17 +64,30 @@
         "email": "hello@magiccircle.biz"
       },
       "brand": [
-        { "@type": "Brand", "name": "Dubai Magic Circle" },
-        { "@type": "Brand", "name": "Davos Magic Circle" },
-        { "@type": "Brand", "name": "Davos101", "url": "https://davos101.com/" },
-        { "@type": "Brand", "name": "Magic Voice" }
+        {
+          "@type": "Brand",
+          "name": "Magic Voice"
+        },
+        {
+          "@type": "Brand",
+          "name": "Davos101",
+          "url": "https://davos101.com/"
+        },
+        {
+          "@type": "Brand",
+          "name": "Dubai Magic Circle"
+        },
+        {
+          "@type": "Brand",
+          "name": "Davos Magic Circle"
+        }
       ],
       "knowsAbout": [
-        "Private gatherings and retreats",
         "Management consulting",
         "Executive coaching",
         "Social media management",
-        "Voice agents"
+        "Voice technology",
+        "Private business networks"
       ]
     },
     {
@@ -88,16 +96,22 @@
       "url": "https://magiccircle.biz/",
       "name": "Magic Circle",
       "inLanguage": "en-GB",
-      "publisher": { "@id": "https://magiccircle.biz/#organization" }
+      "publisher": {
+        "@id": "https://magiccircle.biz/#organization"
+      }
     },
     {
       "@type": "WebPage",
       "@id": "https://magiccircle.biz/#webpage",
       "url": "https://magiccircle.biz/",
-      "name": "Magic Circle | Private gatherings, advisory and media",
+      "name": "Magic Circle | A diversified business group",
       "inLanguage": "en-GB",
-      "isPartOf": { "@id": "https://magiccircle.biz/#website" },
-      "about": { "@id": "https://magiccircle.biz/#organization" },
+      "isPartOf": {
+        "@id": "https://magiccircle.biz/#website"
+      },
+      "about": {
+        "@id": "https://magiccircle.biz/#organization"
+      },
       "primaryImageOfPage": "https://magiccircle.biz/og.png"
     }
   ]
@@ -115,7 +129,7 @@
 
 :root {
   /* One rule runs through the family of sites: every circle is a solid disc
-     in its own colour. Here there are seven, and they sit in a ring. */
+     in its own colour. Here there are seven, one per business, in a ring. */
   --paper: #ffffff;
   --ink: #000000;
   --green: #06833B;
@@ -128,10 +142,10 @@
   --display: "Jost", "Futura", "Century Gothic", "Avenir Next", "Trebuchet MS", sans-serif;
   --gutter: clamp(20px, 5vw, 76px);
   --step-0: 1.125rem;
-  --step-1: clamp(1.25rem, 1.1rem + 0.7vw, 1.625rem);
-  --step-2: clamp(1.5rem, 1.05rem + 1.7vw, 2.375rem);
-  --step-3: clamp(1.9rem, 1rem + 3.6vw, 4rem);
-  --step-4: clamp(2.35rem, 1.1rem + 4.9vw, 6.6rem);
+  --step-1: clamp(1.2rem, 1.1rem + 0.45vw, 1.45rem);
+  --step-2: clamp(1.3rem, 1.1rem + 0.8vw, 1.7rem);
+  --step-3: clamp(1.4rem, 1.1rem + 1.2vw, 2.05rem);
+  --step-4: clamp(2.1rem, 1.3rem + 3vw, 4.3rem);
   --ease: cubic-bezier(.2, .8, .2, 1);
   color-scheme: light;
 }
@@ -160,8 +174,7 @@ body {
 
 ::selection { background: var(--ink); color: var(--paper); }
 
-h1, h2, h3, p, dl, dd, dt, ul { margin: 0; }
-ul { padding: 0; list-style: none; }
+h1, h2, h3, h4, p { margin: 0; }
 a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
 
 :focus-visible {
@@ -223,7 +236,6 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
 .nav {
   display: flex;
   gap: clamp(18px, 3vw, 40px);
-  font-weight: 500;
 }
 .nav a {
   white-space: nowrap;
@@ -239,33 +251,29 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
   grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
   align-items: center;
   gap: clamp(32px, 5vw, 80px);
-  min-height: calc(100vh - 78px);
-  min-height: calc(100svh - 78px);
-  padding-block: clamp(24px, 5vh, 64px) clamp(56px, 10vh, 120px);
+  padding-block: clamp(48px, 9vh, 120px) clamp(64px, 12vh, 150px);
 }
 .hero h1 {
-  font-weight: 500;
+  font-weight: 450;
   font-size: var(--step-4);
-  line-height: 0.98;
-  letter-spacing: -0.045em;
-  margin-left: -0.04em;
-  max-width: 11.5em;
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+  margin-left: -0.03em;
+  max-width: 11em;
   text-wrap: balance;
 }
 .lead {
-  margin-top: clamp(24px, 4vh, 44px);
+  margin-top: clamp(20px, 3vh, 32px);
   font-size: var(--step-1);
-  font-weight: 500;
-  line-height: 1.22;
-  letter-spacing: -0.015em;
-  max-width: 24em;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+  max-width: 25em;
 }
-.lead span { display: block; }
 
-/* The ring. Seven discs start stacked under the black one, so the page opens
-   on a single mark, then they step out to their places. */
+/* The ring: seven discs, one per business. They start stacked under the
+   black one, so the page opens on a single mark, then step out to their places. */
 .ring {
-  --S: min(38vw, 68vh, 740px);
+  --S: min(30vw, 56vh, 480px);
   --d: calc(var(--S) * 0.2);
   --R: calc(var(--S) * 0.4);
   position: relative;
@@ -274,12 +282,12 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
   justify-self: end;
 }
 @supports (height: 1svh) {
-  .ring { --S: min(38vw, 68svh, 740px); }
+  .ring { --S: min(30vw, 56svh, 480px); }
 }
 .beads {
   position: absolute;
   inset: 0;
-  transition: transform 1.5s cubic-bezier(.65, 0, .15, 1);
+  transition: transform 1.3s cubic-bezier(.65, 0, .15, 1);
 }
 .bead {
   --s: 1;
@@ -292,19 +300,19 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
   border-radius: 50%;
   background: var(--c);
   transform: rotate(calc(var(--i) * 360deg / 7)) translateY(calc(var(--R) * -1)) scale(var(--s));
-  transition: transform 1.15s cubic-bezier(.65, 0, .15, 1);
-  transition-delay: calc(var(--i) * 55ms);
+  transition: transform 1s cubic-bezier(.65, 0, .15, 1);
+  transition-delay: calc(var(--i) * 45ms);
   -webkit-tap-highlight-color: transparent;
 }
 .bead:focus-visible { border-radius: 50%; }
-.js .ring:not(.is-open) .beads { transform: rotate(-70deg); }
+.js .ring:not(.is-open) .beads { transform: rotate(-40deg); }
 .js .ring:not(.is-open) .bead { transform: rotate(calc(var(--i) * 360deg / 7)) translateY(0) scale(1); }
 .bead-ink { z-index: 1; }
 .ring.is-live .bead {
   transition: transform .45s var(--ease);
   transition-delay: 0s;
 }
-.ring.is-live .bead.is-active { --s: 1.2; }
+.ring.is-live .bead.is-active { --s: 1.14; }
 
 .ring-label {
   position: absolute;
@@ -315,34 +323,33 @@ a { color: inherit; text-underline-offset: 0.2em; text-decoration-thickness: 1px
   text-align: center;
   pointer-events: none;
   opacity: 0;
-  transition: opacity .25s linear;
+  transition: opacity .3s linear;
 }
 .ring-label.is-on { opacity: 1; }
 .ring-name {
   display: block;
-  font-size: var(--step-2);
+  font-size: var(--step-1);
   font-weight: 500;
-  line-height: 1.02;
-  letter-spacing: -0.035em;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
   text-wrap: balance;
 }
 .ring-kind {
   display: block;
-  margin-top: 0.5em;
-  font-size: 1rem;
-  font-weight: 500;
+  margin-top: 0.45em;
+  font-size: 0.9375rem;
 }
 html:not(.js) .ring-label { display: none; }
 
 /* Sections */
-.block { padding-block: clamp(64px, 10vw, 150px); }
+.block { padding-block: clamp(52px, 7vw, 104px); }
 .block > h2 {
   font-size: var(--step-0);
   font-weight: 500;
-  margin-bottom: clamp(20px, 3vw, 36px);
+  margin-bottom: clamp(18px, 2.4vw, 30px);
 }
 
-/* Index of work */
+/* Index of businesses */
 .group {
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(0, 10fr);
@@ -353,123 +360,69 @@ html:not(.js) .ring-label { display: none; }
 .group > h3 {
   font-size: var(--step-0);
   font-weight: 500;
-  padding-top: calc(clamp(22px, 2.6vw, 36px) + 0.5em);
+  padding-top: calc(clamp(18px, 2vw, 26px) + 0.22em);
 }
 .row {
   display: grid;
   grid-template-columns: minmax(0, 4.4fr) minmax(0, 4fr) minmax(0, 1.6fr);
   column-gap: clamp(16px, 2.5vw, 40px);
   align-items: baseline;
-  padding-block: clamp(22px, 2.6vw, 36px);
+  padding-block: clamp(18px, 2vw, 26px);
   scroll-margin-top: 24px;
 }
 .row + .row { border-top: 1px solid var(--ink); }
 .row h4 {
-  margin: 0;
   display: flex;
   align-items: center;
-  gap: 0.5em;
+  gap: 0.55em;
   font-size: var(--step-2);
   font-weight: 500;
-  line-height: 1.05;
-  letter-spacing: -0.035em;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
 }
 .dot {
-  width: 0.62em;
-  height: 0.62em;
+  width: 0.56em;
+  height: 0.56em;
   flex: none;
   border-radius: 50%;
   background: var(--c);
   transition: transform .45s var(--ease);
 }
 .row:hover .dot,
-.row:target .dot { transform: scale(1.45); }
-.row p { max-width: 30em; line-height: 1.38; }
+.row:target .dot { transform: scale(1.35); }
+.row p { max-width: 30em; line-height: 1.4; }
 .row .go {
   justify-self: end;
   text-align: right;
-  font-weight: 500;
   white-space: nowrap;
   padding-block: 10px;
   margin-block: -10px;
 }
 
-/* Statement */
-.statement {
-  font-size: var(--step-3);
-  font-weight: 400;
-  line-height: 1.08;
-  letter-spacing: -0.035em;
-  max-width: 19em;
-  text-wrap: pretty;
-}
-.statement + .statement { margin-top: 0.7em; }
-
-/* Company facts */
-.facts { border-top: 1px solid var(--ink); }
-.facts > div {
+/* About and contact: a label on the left, the text beside it */
+.split {
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(0, 10fr);
   column-gap: clamp(16px, 2.5vw, 40px);
-  align-items: baseline;
-  padding-block: 16px;
-  border-bottom: 1px solid var(--ink);
 }
-.facts dt { font-weight: 500; }
-.facts dd { font-size: var(--step-1); line-height: 1.25; letter-spacing: -0.015em; }
-.facts dd span { display: block; max-width: 30em; }
-.facts dd a { display: inline-block; padding-block: 9px; margin-block: -9px; }
-
-/* Finale */
-.finale {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  min-height: 78vh;
-  min-height: 78svh;
-  padding-block: clamp(72px, 12vh, 140px) clamp(36px, 6vh, 72px);
+.split > h2 { margin-bottom: 0; padding-top: 0.42em; }
+.about p:first-child {
+  font-size: var(--step-3);
+  line-height: 1.24;
+  letter-spacing: -0.02em;
+  max-width: 27em;
+  text-wrap: pretty;
 }
-.chain {
-  display: flex;
-  margin-bottom: clamp(28px, 5vh, 56px);
-  --k: clamp(40px, 7.4vw, 112px);
+.about p + p { margin-top: 1.1em; max-width: 34em; }
+.contact p { max-width: 30em; }
+.mail {
+  display: inline-block;
+  margin-top: 0.2em;
+  padding-block: 8px;
+  font-size: var(--step-3);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
 }
-.chain i {
-  width: var(--k);
-  height: var(--k);
-  flex: none;
-  border-radius: 50%;
-  background: var(--c);
-  margin-right: calc(var(--k) * -0.32);
-}
-.finale h2 {
-  font-size: var(--step-1);
-  font-weight: 500;
-  letter-spacing: -0.015em;
-  max-width: 30em;
-  line-height: 1.22;
-  text-wrap: balance;
-}
-.giant {
-  display: block;
-  width: max-content;
-  max-width: 100%;
-  margin-top: 0.12em;
-  margin-left: -0.04em;
-  padding-block: 6px;
-  font-weight: 500;
-  font-size: clamp(1.5rem, 10.2vw, 10.4rem);
-  line-height: 1;
-  letter-spacing: -0.055em;
-  white-space: nowrap;
-  text-decoration: none;
-}
-@supports (font-size: 1cqi) {
-  /* Size the address to the column it sits in, so it fills the width at any screen size. */
-  .finale { container-type: inline-size; }
-  .giant { font-size: clamp(1.5rem, 11.75cqi, 15rem); }
-}
-.giant:hover { text-decoration: underline; text-decoration-thickness: 0.05em; text-underline-offset: 0.1em; }
 
 /* Footer */
 .foot {
@@ -493,43 +446,37 @@ html:not(.js) .ring-label { display: none; }
   max-width: 62em;
 }
 
-@media (min-width: 901px) {
-  /* Short laptop windows: let the headline give way before it pushes the lead off screen. */
-  .hero h1 { font-size: clamp(2.35rem, min(1.1rem + 4.9vw, 11.4svh), 6.6rem); }
-}
-
 @media (max-width: 900px) {
   .hero {
     grid-template-columns: minmax(0, 1fr);
     align-items: start;
-    min-height: 0;
-    padding-bottom: clamp(48px, 10vw, 80px);
+    padding-block: clamp(28px, 6vw, 56px) clamp(48px, 10vw, 80px);
   }
   .ring {
-    --S: min(88vw, 520px, 84vh);
+    --S: min(72vw, 400px, 72vh);
     justify-self: center;
-    margin-top: 8px;
+    margin-top: 4px;
   }
   .group { grid-template-columns: minmax(0, 1fr); }
   .group > h3 { padding-top: 18px; }
-  .row { grid-template-columns: minmax(0, 1fr); row-gap: 10px; }
-  .group .row:first-child { padding-top: 18px; }
+  .row { grid-template-columns: minmax(0, 1fr); row-gap: 8px; }
+  .group .row:first-child { padding-top: 14px; }
   .row .go { justify-self: start; text-align: left; }
-  .facts > div { grid-template-columns: minmax(0, 1fr); row-gap: 2px; }
-  .finale { min-height: 64vh; min-height: 64svh; }
+  .split { grid-template-columns: minmax(0, 1fr); row-gap: 14px; }
+  .split > h2 { padding-top: 0; }
 }
 
 @supports (height: 1svh) {
   @media (max-width: 900px) {
-    .ring { --S: min(88vw, 520px, 84svh); }
+    .ring { --S: min(72vw, 400px, 72svh); }
   }
 }
 
-@media (max-width: 520px) {
-  .nav a.nav-extra { display: none; }
-}
 @media (max-width: 359px) {
   .nav a:first-child { display: none; }
+}
+@media (max-width: 520px) {
+  .nav a.nav-extra { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -541,7 +488,7 @@ html:not(.js) .ring-label { display: none; }
 </head>
 <body>
 
-<a class="skip" href="#work">Skip to content</a>
+<a class="skip" href="#businesses">Skip to content</a>
 
 <header class="wrap top">
   <a class="brand" href="./" aria-label="Magic Circle, home">
@@ -549,8 +496,8 @@ html:not(.js) .ring-label { display: none; }
     <span>Magic Circle</span>
   </a>
   <nav class="nav" aria-label="Sections">
-    <a href="#work">What we do</a>
-    <a class="nav-extra" href="#company">Company</a>
+    <a href="#businesses">Businesses</a>
+    <a class="nav-extra" href="#about">About</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
@@ -559,22 +506,19 @@ html:not(.js) .ring-label { display: none; }
 
   <section class="wrap hero" aria-labelledby="hero-title">
     <div>
-      <h1 id="hero-title">Magic Circle gathers senior people in small groups, then works with them one at a time.</h1>
-      <p class="lead">
-        <span>Private gatherings in Dubai and Davos.</span>
-        <span>Advisory, coaching and social media for people who run companies.</span>
-      </p>
+      <h1 id="hero-title">Magic Circle is a diversified business group.</h1>
+      <p class="lead">We build and operate businesses in advisory, media, technology and private networks.</p>
     </div>
 
     <div class="ring" id="ring">
       <div class="beads">
-        <a class="bead" style="--i:0;--c:var(--green)" href="#dubai-magic-circle" data-name="Dubai Magic Circle" data-kind="Gathering"><span class="vh">Dubai Magic Circle, a gathering</span></a>
-        <a class="bead" style="--i:1;--c:var(--blue)" href="#davos-magic-circle" data-name="Davos Magic Circle" data-kind="Gathering"><span class="vh">Davos Magic Circle, a gathering</span></a>
-        <a class="bead" style="--i:2;--c:var(--red)" href="#davos101" data-name="Davos101" data-kind="Platform"><span class="vh">Davos101, a platform</span></a>
-        <a class="bead" style="--i:3;--c:var(--purple)" href="#magic-voice" data-name="Magic Voice" data-kind="Platform"><span class="vh">Magic Voice, a platform</span></a>
-        <a class="bead bead-ink" style="--i:4;--c:var(--ink)" href="#advisory" data-name="Advisory" data-kind="Practice"><span class="vh">Advisory, a practice</span></a>
-        <a class="bead" style="--i:5;--c:var(--saffron)" href="#executive-coaching" data-name="Executive coaching" data-kind="Practice"><span class="vh">Executive coaching, a practice</span></a>
-        <a class="bead" style="--i:6;--c:var(--pink)" href="#social-media" data-name="Social media" data-kind="Practice"><span class="vh">Social media, a practice</span></a>
+        <a class="bead bead-ink" style="--i:0;--c:var(--ink)" href="#management-consulting" data-name="Management consulting" data-kind="Advisory"><span class="vh">Management consulting</span></a>
+        <a class="bead" style="--i:1;--c:var(--saffron)" href="#executive-coaching" data-name="Executive coaching" data-kind="Advisory"><span class="vh">Executive coaching</span></a>
+        <a class="bead" style="--i:2;--c:var(--pink)" href="#social-media" data-name="Social media" data-kind="Media"><span class="vh">Social media</span></a>
+        <a class="bead" style="--i:3;--c:var(--purple)" href="#magic-voice" data-name="Magic Voice" data-kind="Technology"><span class="vh">Magic Voice</span></a>
+        <a class="bead" style="--i:4;--c:var(--red)" href="#davos101" data-name="Davos101" data-kind="Technology"><span class="vh">Davos101</span></a>
+        <a class="bead" style="--i:5;--c:var(--green)" href="#dubai-magic-circle" data-name="Dubai Magic Circle" data-kind="Private network"><span class="vh">Dubai Magic Circle</span></a>
+        <a class="bead" style="--i:6;--c:var(--blue)" href="#davos-magic-circle" data-name="Davos Magic Circle" data-kind="Private network"><span class="vh">Davos Magic Circle</span></a>
       </div>
       <p class="ring-label" id="ring-label" aria-hidden="true">
         <span class="ring-name"></span>
@@ -583,86 +527,71 @@ html:not(.js) .ring-label { display: none; }
     </div>
   </section>
 
-  <section class="wrap block" id="work" aria-labelledby="work-title">
-    <h2 id="work-title">What we do</h2>
+  <section class="wrap block" id="businesses" aria-labelledby="businesses-title">
+    <h2 id="businesses-title">Businesses</h2>
 
     <div class="group">
-      <h3>Gatherings</h3>
+      <h3>Advisory</h3>
       <div>
-        <article class="row" id="dubai-magic-circle">
-          <h4><span class="dot" style="--c:var(--green)" aria-hidden="true"></span>Dubai Magic Circle</h4>
-          <p>A curated group that goes on retreat in the UAE for three days and two nights. Attendance is by invitation.</p>
-          <a class="go" href="mailto:hello@magiccircle.biz?subject=Dubai%20Magic%20Circle">Ask for an invitation</a>
-        </article>
-        <article class="row" id="davos-magic-circle">
-          <h4><span class="dot" style="--c:var(--blue)" aria-hidden="true"></span>Davos Magic Circle</h4>
-          <p>The same idea, in Davos during the week of the annual meeting. Members spend it among the pavilions and side events along the Promenade.</p>
-          <a class="go" href="mailto:hello@magiccircle.biz?subject=Davos%20Magic%20Circle">Ask for an invitation</a>
-        </article>
-      </div>
-    </div>
-
-    <div class="group">
-      <h3>Platforms</h3>
-      <div>
-        <article class="row" id="davos101">
-          <h4><span class="dot" style="--c:var(--red)" aria-hidden="true"></span>Davos101</h4>
-          <p>A guide to Davos week for the people attending it: what is on, who can get in and how to plan each day.</p>
-          <a class="go" href="https://davos101.com/" rel="noopener">davos101.com</a>
-        </article>
-        <article class="row" id="magic-voice">
-          <h4><span class="dot" style="--c:var(--purple)" aria-hidden="true"></span>Magic Voice</h4>
-          <p>Voice agents that make and answer calls in a voice built for the client. We set them up and run them.</p>
-          <a class="go" href="mailto:hello@magiccircle.biz?subject=Magic%20Voice">Email us</a>
-        </article>
-      </div>
-    </div>
-
-    <div class="group">
-      <h3>Practices</h3>
-      <div>
-        <article class="row" id="advisory">
-          <h4><span class="dot" style="--c:var(--ink)" aria-hidden="true"></span>Advisory</h4>
-          <p>Management consulting for owners and leadership teams, usually on a question that sits between departments.</p>
-          <a class="go" href="mailto:hello@magiccircle.biz?subject=Advisory">Email us</a>
+        <article class="row" id="management-consulting">
+          <h4><span class="dot" style="--c:var(--ink)" aria-hidden="true"></span>Management consulting</h4>
+          <p>Counsel for owners and leadership teams on the decisions that shape a company.</p>
         </article>
         <article class="row" id="executive-coaching">
           <h4><span class="dot" style="--c:var(--saffron)" aria-hidden="true"></span>Executive coaching</h4>
           <p>One-to-one work with founders and senior executives, and closed sessions for their teams.</p>
-          <a class="go" href="mailto:hello@magiccircle.biz?subject=Executive%20coaching">Email us</a>
         </article>
+      </div>
+    </div>
+
+    <div class="group">
+      <h3>Media and technology</h3>
+      <div>
         <article class="row" id="social-media">
           <h4><span class="dot" style="--c:var(--pink)" aria-hidden="true"></span>Social media</h4>
-          <p>An agency that runs the public presence of a short list of people and companies.</p>
-          <a class="go" href="mailto:hello@magiccircle.biz?subject=Social%20media">Email us</a>
+          <p>An agency that manages the public presence of a select group of people and companies.</p>
+        </article>
+        <article class="row" id="magic-voice">
+          <h4><span class="dot" style="--c:var(--purple)" aria-hidden="true"></span>Magic Voice</h4>
+          <p>Voice agents that make and answer calls in a voice built for each client.</p>
+        </article>
+        <article class="row" id="davos101">
+          <h4><span class="dot" style="--c:var(--red)" aria-hidden="true"></span>Davos101</h4>
+          <p>A digital guide to Davos week, covering what is on, who can attend and how to plan each day.</p>
+          <a class="go" href="https://davos101.com/" rel="noopener">davos101.com</a>
+        </article>
+      </div>
+    </div>
+
+    <div class="group">
+      <h3>Private networks</h3>
+      <div>
+        <article class="row" id="dubai-magic-circle">
+          <h4><span class="dot" style="--c:var(--green)" aria-hidden="true"></span>Dubai Magic Circle</h4>
+          <p>A curated private network in the UAE. Membership is by invitation.</p>
+        </article>
+        <article class="row" id="davos-magic-circle">
+          <h4><span class="dot" style="--c:var(--blue)" aria-hidden="true"></span>Davos Magic Circle</h4>
+          <p>The same network, in Davos during the week of the World Economic Forum Annual Meeting.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="wrap block" aria-label="How we work">
-    <p class="statement">We keep things small on purpose. A small room gets further than a full hall, and a short client list gets more of us than a long one.</p>
-    <p class="statement">We do not publish who we work with.</p>
-  </section>
-
-  <section class="wrap block" id="company" aria-labelledby="company-title">
-    <h2 id="company-title">Company</h2>
-    <dl class="facts">
-      <div><dt>Legal name</dt><dd>Magic Circle FZE LLC</dd></div>
-      <div><dt>Licensed by</dt><dd>Sharjah Publishing City Free Zone, United Arab Emirates</dd></div>
-      <div><dt>Licence number</dt><dd>4432327.01</dd></div>
-      <div><dt>Registered address</dt><dd><span>Business Centre, Sharjah Publishing City Free Zone, Sharjah, United Arab Emirates</span></dd></div>
-      <div><dt>Licensed activities</dt><dd><span>Organising and managing events. Media production. Media and marketing consultancy. Corporate training. Management consultancy. Business membership organisation.</span></dd></div>
-      <div><dt>Enquiries</dt><dd><a href="mailto:hello@magiccircle.biz">hello@magiccircle.biz</a></dd></div>
-    </dl>
-  </section>
-
-  <section class="wrap finale" id="contact" aria-labelledby="contact-title">
-    <div class="chain" aria-hidden="true">
-      <i style="--c:var(--green)"></i><i style="--c:var(--blue)"></i><i style="--c:var(--red)"></i><i style="--c:var(--purple)"></i><i style="--c:var(--ink)"></i><i style="--c:var(--saffron)"></i><i style="--c:var(--pink)"></i>
+  <section class="wrap block split" id="about" aria-labelledby="about-title">
+    <h2 id="about-title">About</h2>
+    <div class="about">
+      <p>Magic Circle is privately held and based in the United Arab Emirates. Its businesses are run on one principle: a limited number of clients and members, and long working relationships with them.</p>
+      <p>The group operates through Magic Circle FZE LLC.</p>
     </div>
-    <h2 id="contact-title">Membership, new work and press all come to one inbox.</h2>
-    <a class="giant" href="mailto:hello@magiccircle.biz">hello@magiccircle.biz</a>
+  </section>
+
+  <section class="wrap block split" id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Contact</h2>
+    <div class="contact">
+      <p>Enquiries about the group and its businesses</p>
+      <a class="mail" href="mailto:hello@magiccircle.biz">hello@magiccircle.biz</a>
+    </div>
   </section>
 
 </main>
@@ -671,12 +600,10 @@ html:not(.js) .ring-label { display: none; }
   <div class="foot-row">
     <span>&copy; 2026 Magic Circle FZE LLC</span>
     <nav aria-label="Footer">
-      <a href="https://davos101.com/" rel="noopener">Davos101</a>
       <a href="privacy">Privacy</a>
-      <a href="mailto:hello@magiccircle.biz">hello@magiccircle.biz</a>
     </nav>
   </div>
-  <p class="legal">Magic Circle FZE LLC is licensed in the Sharjah Publishing City Free Zone, United Arab Emirates, licence number 4432327.01. It has no connection with The Magic Circle, the society of magicians in London, or with the London law firms known by that name. Davos Magic Circle and Davos101 are independent of the World Economic Forum and are not affiliated with or endorsed by it.</p>
+  <p class="legal">Davos Magic Circle and Davos101 are independent of the World Economic Forum and are not affiliated with or endorsed by it.</p>
 </footer>
 
 <script>
@@ -703,7 +630,7 @@ html:not(.js) .ring-label { display: none; }
     }, still ? 0 : 180);
   }
   function tick() { if (!held) show((current + 1) % beads.length); }
-  function play() { if (!still && !timer) timer = setInterval(tick, 2600); }
+  function play() { if (!still && !timer) timer = setInterval(tick, 3200); }
   function stop() { clearInterval(timer); timer = null; }
 
   beads.forEach(function (b, i) {
@@ -719,7 +646,7 @@ html:not(.js) .ring-label { display: none; }
       ring.classList.add("is-live");
       show(0);
       play();
-    }, still ? 0 : 1650);
+    }, still ? 0 : 1450);
   }
   var ready = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
   var started = false;

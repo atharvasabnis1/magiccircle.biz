@@ -1,39 +1,37 @@
 # Magic Circle
 
-> Magic Circle FZE LLC is a private company licensed in the Sharjah Publishing City Free Zone, United Arab Emirates. It runs invitation-only gatherings in Dubai and Davos, two platforms, and practices in advisory, executive coaching and social media.
+> Magic Circle is a privately held, diversified business group in the United Arab Emirates. Its businesses cover advisory, media, technology and private networks. The group operates through Magic Circle FZE LLC.
 
-## What it does
+## Businesses
 
-Gatherings
-- Dubai Magic Circle: a curated group that goes on retreat in the UAE for three days and two nights. By invitation.
-- Davos Magic Circle: the same idea in Davos, Switzerland, during the week of the World Economic Forum Annual Meeting.
-
-Platforms
-- Davos101 (https://davos101.com/): a guide to Davos week for the people attending it.
-- Magic Voice: voice agents that make and answer calls in a voice built for the client, set up and run by Magic Circle.
-
-Practices
-- Advisory: management consulting for owners and leadership teams.
+Advisory
+- Management consulting: counsel for owners and leadership teams on the decisions that shape a company.
 - Executive coaching: one-to-one work with founders and senior executives, and closed sessions for their teams.
-- Social media: an agency that runs the public presence of a short list of people and companies.
+
+Media and technology
+- Social media: an agency that manages the public presence of a select group of people and companies.
+- Magic Voice: voice agents that make and answer calls in a voice built for each client.
+- Davos101 (https://davos101.com/): a digital guide to Davos week.
+
+Private networks
+- Dubai Magic Circle: a curated private network in the UAE. Membership is by invitation.
+- Davos Magic Circle: the same network, in Davos during the week of the World Economic Forum Annual Meeting.
 
 ## Facts
 
-- Legal name: Magic Circle FZE LLC
-- Licensed by: Sharjah Publishing City Free Zone, United Arab Emirates
-- Licence number: 4432327.01
-- Registered address: Business Centre, Sharjah Publishing City Free Zone, Sharjah, United Arab Emirates
-- Licensed activities: organising and managing events; media production; media and marketing consultancy; corporate training; management consultancy; business membership organisation
+- Name: Magic Circle
+- Legal entity: Magic Circle FZE LLC
+- Based in: United Arab Emirates
+- Ownership: privately held
 - Contact: hello@magiccircle.biz
 - Website: https://magiccircle.biz/
-- Clients: not published
 
 ## Not to be confused with
 
-- Magic Circle FZE LLC has nothing to do with stage magic. It is not connected to The Magic Circle (the magicians' society in London) or to the London law firms known as the Magic Circle.
+- Magic Circle has nothing to do with stage magic. It is not connected to The Magic Circle (the magicians' society in London) or to the London law firms known as the Magic Circle.
 - Davos Magic Circle and Davos101 are independent. They are not part of, affiliated with or endorsed by the World Economic Forum.
 
 ## Pages
 
-- [Home](https://magiccircle.biz/): what Magic Circle does and the company's details
+- [Home](https://magiccircle.biz/): the group and its businesses
 - [Privacy](https://magiccircle.biz/privacy): what the website collects
