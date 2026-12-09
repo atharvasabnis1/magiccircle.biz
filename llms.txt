@@ -15,7 +15,7 @@ Media and technology
 
 Private networks
 - Dubai Magic Circle (https://magiccircle.biz/dubai/): a curated private network in the UAE. Membership is by invitation.
-- Davos Magic Circle: the same network, in Davos during the week of the World Economic Forum Annual Meeting.
+- Davos Magic Circle (https://magiccircle.biz/davos/): the same network, in Davos during the week of the World Economic Forum Annual Meeting.
 
 ## Facts
 
@@ -35,4 +35,5 @@ Private networks
 
 - [Home](https://magiccircle.biz/): the group and its businesses
 - [Dubai Magic Circle](https://magiccircle.biz/dubai/): the network, DMC 3 and booking by invitation
+- [Davos Magic Circle](https://magiccircle.biz/davos/): the network in Davos, January 2028
 - [Privacy](https://magiccircle.biz/privacy): what the website collects
