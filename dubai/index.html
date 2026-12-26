@@ -908,6 +908,8 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
 .bk-hello { display: grid; gap: 2px; margin-bottom: 18px; }
 .bk-name { font-size: clamp(2.25rem, 1.4rem + 3.6vw, 4rem); font-weight: 500; letter-spacing: -0.035em; line-height: 0.98; overflow-wrap: anywhere; }
 .bk-hello .bk-tier { display: inline-flex; align-items: center; gap: 8px; }
+.bk-who { font-size: 0.875rem; opacity: 0.72; margin-top: 4px; }
+.bk-who .bk-link { font-size: inherit; }
 .bk-hello .bk-tier::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--green); flex: none; }
 .bk-steps-table { width: 100%; border-collapse: collapse; margin: 10px 0 6px; font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
 .bk-steps-table th, .bk-steps-table td { text-align: left; padding: 10px 10px 10px 0; border-top: 1px solid rgba(0,0,0,0.16); font-weight: 400; vertical-align: middle; }
@@ -2276,9 +2278,13 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
      name show the tier only. */
   function tierLine() {
     var o = S.offer, name = o.member.name;
+    /* A code is remembered on this device, so say which one is in use and let
+       someone else on the same device switch to their own. */
     return '<div class="bk-hello">' +
       (name ? '<p class="bk-name">' + esc(name) + '</p>' : '') +
       '<p class="bk-tier">' + esc(o.member.tierName) + '</p>' +
+      '<p class="bk-who">Invite code ' + esc(S.codes[0] || '') + '. ' + (name ? 'Not ' + esc(name.split(' ')[0]) + '?' : 'Not your code?') +
+        ' <button type="button" class="bk-link" data-bk-other>Use another code</button></p>' +
     '</div>';
   }
 
@@ -2812,7 +2818,11 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
     if (!t) return;
     if (t.hasAttribute("data-bk-close")) { location.hash = ""; return; }
     if (t.hasAttribute("data-bk-retry")) { if (S.retry) S.retry(); return; }
-    if (t.hasAttribute("data-bk-other")) { S.codes = []; S.offer = null; S.booking = null; persist(); go("invite"); return; }
+    if (t.hasAttribute("data-bk-other")) {
+      /* Forget everything about the previous code on this device, details included. */
+      S.codes = []; S.offer = null; S.booking = null; S.ref = ""; S.draft = blankDraft(); S.agreed = false; S.justPaid = null;
+      persist(); loadConfig().then(function () { go("invite"); }); return;
+    }
     if (t.hasAttribute("data-bk-go")) { syncFields(); persist(); go(t.getAttribute("data-bk-go")); return; }
     if (t.hasAttribute("data-bk-next")) {
       if (!S.draft.room) { say("Choose a room first."); var first = main.querySelector('input[name="bk-room"]:not(:disabled)'); if (first) first.focus(); return; }
