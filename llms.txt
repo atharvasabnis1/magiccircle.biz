@@ -1,21 +1,6 @@
 # Magic Circle
 
-> Magic Circle is a privately held, diversified business group in the United Arab Emirates. Its businesses cover advisory, media, technology and private networks. The group operates through Magic Circle FZE LLC.
-
-## Businesses
-
-Advisory
-- Management consulting: counsel for owners and leadership teams on the decisions that shape a company.
-- Executive coaching: one-to-one work with founders and senior executives, and closed sessions for their teams.
-
-Media and technology
-- Social media: an agency that manages the public presence of a select group of people and companies.
-- Magic Voice: voice agents that make and answer calls in a voice built for each client.
-- Davos101 (https://davos101.com/): a digital guide to Davos week.
-
-Private networks
-- Dubai Magic Circle (https://magiccircle.biz/dubai/): a curated private network in the UAE. Membership is by invitation.
-- Davos Magic Circle (https://magiccircle.biz/davos/): the same network, in Davos during the week of the World Economic Forum Annual Meeting.
+> Magic Circle is a privately held group in the United Arab Emirates. We exist to elevate the consciousness of the people who shape what comes next. Many forms. One circle.
 
 ## Facts
 
@@ -29,11 +14,8 @@ Private networks
 ## Not to be confused with
 
 - Magic Circle has nothing to do with stage magic. It is not connected to The Magic Circle (the magicians' society in London) or to the London law firms known as the Magic Circle.
-- Davos Magic Circle and Davos101 are independent. They are not part of, affiliated with or endorsed by the World Economic Forum.
 
 ## Pages
 
-- [Home](https://magiccircle.biz/): the group and its businesses
-- [Dubai Magic Circle](https://magiccircle.biz/dubai/): the network, DMC 3 and booking by invitation
-- [Davos Magic Circle](https://magiccircle.biz/davos/): the network in Davos, January 2028
-- [Privacy](https://magiccircle.biz/privacy): what the website collects
+- [Home](https://magiccircle.biz/)
+- [Privacy](https://magiccircle.biz/privacy)
