@@ -1119,6 +1119,8 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
 .bk-handoff span { font-variant-numeric: tabular-nums; }
 .bk-handoff .bk-link { font-weight: 400; white-space: nowrap; }
 .bk-test .bk-link { color: inherit; }
+/* Keep a field reached with the Tab key clear of the sheet's top bar and the fixed Pay bar (Safari scrolls it only just into view). */
+#book-sheet { scroll-padding-block: 84px 128px; }
 /* A phone held sideways is too short for the three-line title: set it on one line so the dates and Book stay on the first screen. */
 @media (max-height: 500px) and (orientation: landscape) {
   .hero { padding-block: 12px 40px; }
