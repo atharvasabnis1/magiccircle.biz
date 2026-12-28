@@ -130,15 +130,15 @@
           "name": "How do I book?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Booking is by invitation. Press Book, enter your invite code and pay by card. Your price is shown as soon as you enter the code. Booking closes on 10 January 2027. If you have no code, write to hello@magiccircle.biz."
+            "text": "Booking is by invitation. Press Book, enter your invite code and pay by card. Your price is shown as soon as you enter the code. One booking can cover up to five people. Booking closes on 18 January 2027. If you have no code, write to hello@magiccircle.biz."
           }
         },
         {
           "@type": "Question",
-          "name": "What does a Delegate booking include?",
+          "name": "How do I get there and back?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Shared accommodation with shared facilities for three nights, guidance on navigating Davos, free entry to TechDavos on Wednesday 20 January and host status there, which lets you invite four people. Travel to Davos, meals and anything else are your own."
+            "text": "We leave together from the train station at Zurich Airport on Monday 18 January at around 12 noon. All travel from the airport and back is by train, on a pass you buy there for about CHF 300. We check out on the morning of Thursday 21 January and travel separately from there. These arrangements may change at the organiser's discretion."
           }
         },
         {
@@ -146,7 +146,7 @@
           "name": "Can I get a refund?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Only if you ask within 24 hours of booking, by writing to hello@magiccircle.biz. After that there are no refunds, whatever the reason. The Delegate booking terms have the detail."
+            "text": "Only if you ask within 24 hours of booking, and before check-in, by writing to hello@magiccircle.biz. After that there are no refunds, whatever the reason. The Delegate booking terms have the detail."
           }
         },
         {
@@ -1115,6 +1115,14 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
 .bk-onward { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; border: 1.5px solid var(--ink); border-radius: 18px; padding: 18px 20px; }
 .bk-onward .bk-btn { white-space: normal; text-align: center; line-height: 1.2; }
 .bk-onward .bk-h2 { margin: 0; }
+.bk-people { border: 0; padding: 0; margin: 14px 0 18px; }
+.bk-people legend { padding: 0; margin-bottom: 10px; font-weight: 500; }
+.bk-people-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.bk-count-btn { width: 52px; height: 52px; border-radius: 50%; border: 1.5px solid var(--ink); background: transparent; color: var(--ink); font: inherit; font-weight: 500; cursor: pointer; }
+.bk-count-btn.is-on { background: var(--ink); color: var(--paper); }
+.bk-count-btn:focus-visible { outline: 3px solid var(--mark); outline-offset: 3px; }
+.bk-people .bk-hint { margin-top: 10px; font-size: 0.875rem; opacity: 0.72; }
+.bk-travel + .bk-small { margin-top: 10px; }
 .bk-handoff { font-weight: 500; }
 .bk-handoff span { font-variant-numeric: tabular-nums; }
 .bk-handoff .bk-link { font-weight: 400; white-space: nowrap; }
@@ -1163,7 +1171,7 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
     </ul>
     <div class="cta cta-after">
       <a class="signup is-open" href="#book">Book</a>
-      <p class="signup-note">Booking closes 10 January 2027</p>
+      <p class="signup-note">Booking closes 18 January 2027</p>
     </div>
   </section>
 
@@ -1176,15 +1184,15 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
       </div>
       <div>
         <h3>How do I book?</h3>
-        <p>Booking is by invitation. Press <a href="#book">Book</a>, enter your invite code and pay by card. Your price is shown as soon as you enter the code. Booking closes on 10 January 2027. If you have no code, write to <a href="mailto:hello@magiccircle.biz">hello@magiccircle.biz</a>.</p>
+        <p>Booking is by invitation. Press <a href="#book">Book</a>, enter your invite code and pay by card. Your price is shown as soon as you enter the code. One booking can cover up to five people. Booking closes on 18 January 2027. If you have no code, write to <a href="mailto:hello@magiccircle.biz">hello@magiccircle.biz</a>.</p>
       </div>
       <div>
-        <h3>What does a Delegate booking include?</h3>
-        <p>Shared accommodation with shared facilities for three nights, guidance on navigating Davos, free entry to TechDavos on Wednesday 20 January and host status there, which lets you invite four people. Travel to Davos, meals and anything else are your own.</p>
+        <h3>How do I get there and back?</h3>
+        <p>We leave together from the train station at Zurich Airport on Monday 18 January at around 12 noon. All travel from the airport and back is by train, on a pass you buy there for about CHF 300. We check out on the morning of Thursday 21 January and travel separately from there. These arrangements may change at the organiser's discretion.</p>
       </div>
       <div>
         <h3>Can I get a refund?</h3>
-        <p>Only if you ask within 24 hours of booking, by writing to <a href="mailto:hello@magiccircle.biz">hello@magiccircle.biz</a>. After that there are no refunds, whatever the reason. The <a href="#booking-terms">Delegate booking terms</a> have the detail.</p>
+        <p>Only if you ask within 24 hours of booking, and before check-in, by writing to <a href="mailto:hello@magiccircle.biz">hello@magiccircle.biz</a>. After that there are no refunds, whatever the reason. The <a href="#booking-terms">Delegate booking terms</a> have the detail.</p>
       </div>
       <div>
         <h3>What is TechDavos?</h3>
@@ -1202,7 +1210,7 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
     <p class="lead"><span>Davos, Switzerland.</span> <span>Monday 18 to Thursday 21 January.</span></p>
     <div class="cta">
       <a class="signup is-open" href="#book">Book</a>
-      <p class="signup-note">By invitation. Booking closes 10 January 2027.</p>
+      <p class="signup-note">By invitation. Booking closes 18 January 2027.</p>
     </div>
   </section>
 
@@ -1673,18 +1681,18 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
 <li>your own entry to TechDavos on Wednesday 20 January 2027, free of charge;</li>
 <li>host status at TechDavos, which lets you invite up to four guests to it, as clause 8 explains.</li>
 </ul>
-<p class="cl"><span class="cl-n">2.2</span>Your Booking does not include travel to and from Davos, flights, trains, transfers, local transport, visas, insurance, meals and drinks, housekeeping or any other hospitality service, extra nights, entry to any event other than TechDavos, anything you order from the accommodation, or other personal expenses. It does not include access to the World Economic Forum Annual Meeting.</p>
+<p class="cl"><span class="cl-n">2.2</span>Your Booking does not include travel to and from Davos, flights, trains, transfers, local transport, visas, insurance, meals and drinks, housekeeping or any other hospitality service, extra nights, the train pass described in clause 12, entry to any event other than TechDavos, anything you order from the accommodation, or other personal expenses. It does not include access to the World Economic Forum Annual Meeting.</p>
 <h3>3. Price and payment</h3>
 <p class="cl"><span class="cl-n">3.1</span>Prices are per person, in US dollars, for the inclusions in clause 2. Your price is shown to you when you enter your invite code and is set out on your receipt.</p>
-<p class="cl"><span class="cl-n">3.2</span>A member of Magic Circle who books with the personal invite code we sent them pays the member price. Everyone else pays the Delegate price. If a Booking is made at a price you are not entitled to, we may correct it, and you must then pay the difference or we will cancel the Booking and refund what you paid.</p>
+<p class="cl"><span class="cl-n">3.2</span>A Booking made with a member invite code is charged at the member price for each person on it. Every other Booking is charged at the Delegate price for each person. Member invite codes are for members of Magic Circle. If a Booking is made at a price you are not entitled to, we may correct it, and you must then pay the difference or we will cancel the Booking and refund what you paid.</p>
 <p class="cl"><span class="cl-n">3.3</span>You pay the whole price by card when you book. A Delegate booking cannot be paid in instalments.</p>
 <h3>4. Invite codes and who may book</h3>
-<p class="cl"><span class="cl-n">4.1</span>You need an invite code to book. A personal invite code belongs to the person we sent it to. It may be used for one Booking, once, and is then used up.</p>
-<p class="cl"><span class="cl-n">4.2</span>A general invite code may be used only by a person to whom we, or someone we invited, gave it. Each person may make one Booking. You must not publish an invite code of either kind.</p>
-<p class="cl"><span class="cl-n">4.3</span>Davos Magic Circle is a curated group. Within 5 days of your payment we may decline your Booking for any reason, and if we do we refund everything you paid. After that your place is confirmed, subject to these terms.</p>
-<p class="cl"><span class="cl-n">4.4</span>A Booking is for one named person. It does not cover a partner, colleague or guest.</p>
+<p class="cl"><span class="cl-n">4.1</span>You need an invite code to book. A member invite code is for the person we gave it to. It may be used for one Booking, once, and is then used up.</p>
+<p class="cl"><span class="cl-n">4.2</span>A general invite code may be used only by a person to whom we, or someone we invited, gave it. You must not publish an invite code of either kind.</p>
+<p class="cl"><span class="cl-n">4.3</span>Davos Magic Circle is a curated group. Within 5 days of your payment, and no later than check-in, we may decline your Booking, or any person on it, for any reason, and if we do we refund everything you paid. After that your place is confirmed, subject to these terms.</p>
+<p class="cl"><span class="cl-n">4.4</span>One Booking may cover up to five people. The person who books gives the full name of each person, pays for all of them and is our contact for the whole Booking: what we send to that person counts as sent to everyone on it. By booking for others you confirm that each of them has agreed to these terms. Each person named on the Booking is a Delegate, with the inclusions in clause 2. A Booking does not cover anyone who is not named on it.</p>
 <h3>5. When booking closes</h3>
-<p class="cl"><span class="cl-n">5.1</span>Booking closes on 10 January 2027. We may close it earlier if the accommodation we hold is taken.</p>
+<p class="cl"><span class="cl-n">5.1</span>Booking closes on 18 January 2027. We may close it earlier if the accommodation we hold is taken.</p>
 <h3>6. Accommodation</h3>
 <p class="cl"><span class="cl-n">6.1</span>Your accommodation is shared accommodation with shared facilities. You share it, and its facilities, with other Delegates. We allocate the places and decide who shares with whom. You cannot choose a particular property, space or the people you share with, and requests are not guaranteed. The people you share with will learn your name.</p>
 <p class="cl"><span class="cl-n">6.2</span>We provide the stay only. There is no hospitality service of any kind: no meals, no housekeeping, no room service and no concierge. You arrange and pay for your own meals. You clean up after yourself, in your own space and in the shared facilities, and you leave the accommodation as you found it.</p>
@@ -1700,18 +1708,23 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
 <p class="cl"><span class="cl-n">8.3</span>The location of TechDavos is not published. We share it only with confirmed attendees. You and your guests must not publish it or pass it on.</p>
 <p class="cl"><span class="cl-n">8.4</span>The timing, format and programme of TechDavos may change, and clause 11.1 of the terms and conditions applies to it. No part of your price is refunded if you or your guests do not attend.</p>
 <h3>9. Cancellations and refunds</h3>
-<p class="cl"><span class="cl-n">9.1</span>You may cancel within 24 hours of the time of your payment by writing to <a href="mailto:hello@magiccircle.biz">hello@magiccircle.biz</a>. The time we receive your email is what counts. We then refund everything you paid, to the card you paid with, within 30 days.</p>
-<p class="cl"><span class="cl-n">9.2</span>After those 24 hours your Booking is not refundable, in whole or in part, for any reason. This includes a change of plans, illness, a refused or delayed visa, disrupted travel, arriving late, leaving early and not arriving at all. No credit is given towards another Event.</p>
+<p class="cl"><span class="cl-n">9.1</span>You may cancel within 24 hours of the time of your payment, as long as check-in has not yet begun, by writing to <a href="mailto:hello@magiccircle.biz">hello@magiccircle.biz</a>. The time we receive your email is what counts. You may cancel the whole Booking or any person on it. We then refund what you paid for the places cancelled, to the card you paid with, within 30 days.</p>
+<p class="cl"><span class="cl-n">9.2</span>After those 24 hours, or once check-in has begun, your Booking is not refundable, in whole or in part, for any reason. This includes a change of plans, illness, a refused or delayed visa, disrupted travel, arriving late, leaving early and not arriving at all. No credit is given towards another Event.</p>
 <p class="cl"><span class="cl-n">9.3</span>For this Booking, this clause 9 replaces clause 10.3 of the terms and conditions. Clause 10.7 of the terms and conditions continues to apply. So does clause 10.8, and the cancellation charge it refers to is the amount you would not have received back under this clause 9.</p>
 <h3>10. Handing your place to someone else</h3>
-<p class="cl"><span class="cl-n">10.1</span>Until 14 January 2027 you may ask to hand your place to another person. Clause 10.4 of the terms and conditions applies: we may accept or refuse, and nothing is agreed until we confirm it in writing.</p>
+<p class="cl"><span class="cl-n">10.1</span>Until 17 January 2027 you may ask to hand a place on your Booking to another person. Clause 10.4 of the terms and conditions applies: we may accept or refuse, and nothing is agreed until we confirm it in writing.</p>
 <h3>11. If we cancel or change the Event</h3>
 <p class="cl"><span class="cl-n">11.1</span>If we cancel Davos Magic Circle for a reason other than a Force Majeure Event or your breach of these terms, we refund what you paid us, as clause 11.3 of the terms and conditions sets out. We are not responsible for flights, visas or other costs you paid for yourself.</p>
 <p class="cl"><span class="cl-n">11.2</span>Where a cancellation or change is caused by a Force Majeure Event, or the World Economic Forum Annual Meeting is moved, shortened, relocated or cancelled, clauses 11.4 and 17 of the terms and conditions apply instead.</p>
-<h3>12. Travel, visas and conduct</h3>
-<p class="cl"><span class="cl-n">12.1</span>You arrange and pay for your own travel, and you are responsible for any visa you need to enter Switzerland. We can give you a letter confirming your Booking on request, but we do not guarantee any visa decision. Clause 14 of the terms and conditions applies, including the insurance you must hold.</p>
-<p class="cl"><span class="cl-n">12.2</span>Clauses 15 and 16 of the terms and conditions apply throughout your stay and at every event you attend as a Delegate: conversations are private, and you must not photograph or record other people without their consent.</p>
-<h3>13. Contact</h3>
+<h3>12. Getting there and back</h3>
+<p class="cl"><span class="cl-n">12.1</span>You arrange and pay for your own travel to Zurich Airport and home again, and you are responsible for any visa you need to enter Switzerland. We can give you a letter confirming your Booking on request, but we do not guarantee any visa decision. Clause 14 of the terms and conditions applies, including the insurance you must hold.</p>
+<p class="cl"><span class="cl-n">12.2</span>The group leaves from the train station at Zurich Airport (Zurich Flughafen) on Monday 18 January 2027 at around 12 noon, or shortly after, depending on when everyone reaches the airport.</p>
+<p class="cl"><span class="cl-n">12.3</span>From Zurich Airport and back to it, all travel is by train. You buy a train pass at Zurich Flughafen, at your own cost, which covers your train travel during the stay. It costs about CHF 300. That figure is a guide, and the price is set by the rail operator.</p>
+<p class="cl"><span class="cl-n">12.4</span>We check out on the morning of Thursday 21 January 2027. After check-out each Delegate travels separately, whether back to Zurich Airport, on to Davos for the day or elsewhere, and looks after their own luggage.</p>
+<p class="cl"><span class="cl-n">12.5</span>The arrangements in this clause may change at our discretion. We will tell you if they do.</p>
+<h3>13. Conduct</h3>
+<p class="cl"><span class="cl-n">13.1</span>Clauses 15 and 16 of the terms and conditions apply throughout your stay and at every event you attend as a Delegate: conversations are private, and you must not photograph or record other people without their consent.</p>
+<h3>14. Contact</h3>
 <p>Magic Circle FZE LLC, Business Centre, Sharjah Publishing City Free Zone, Sharjah, United Arab Emirates.</p>
 <p>Email: <a href="mailto:hello@magiccircle.biz">hello@magiccircle.biz</a></p>
 </article>
@@ -1725,7 +1738,7 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
 <p class="cl"><span class="cl-n">1.2</span>For users in India, our grievance officer is Ajeet K, reachable at <a href="mailto:hello@magiccircle.biz">hello@magiccircle.biz</a> and +971 52 968 4217.</p>
 <h3>2. What we collect</h3>
 <p class="cl"><span class="cl-n">2.1</span>When you visit the Sites, our hosting provider records technical data such as your IP address, browser type, device, the pages you request and the time of each request. We do not use analytics or advertising tools unless you allow them, as our cookie policy explains.</p>
-<p class="cl"><span class="cl-n">2.2</span>When you apply or book, we collect your name, email address, phone number, company, job title, city and country of residence, social media or LinkedIn profile, how you heard about us and your answers to application questions. When you book, we also record your invite code, the room, options and payment route you choose and, if you name them, the name of your partner or roommate.</p>
+<p class="cl"><span class="cl-n">2.2</span>When you apply or book, we collect your name, email address, phone number, company, job title, city and country of residence, social media or LinkedIn profile, how you heard about us and your answers to application questions. When you book, we also record your invite code, the room, options and payment route you choose and, if you name them, the name of your partner or roommate. Where one Booking covers several people, we record the full name of each person, given by the person who books.</p>
 <p class="cl"><span class="cl-n">2.3</span>If you choose to tell us, we record dietary preferences, such as vegetarian, so that we can plan meals. We do not collect medical or health information, or passport details.</p>
 <p class="cl"><span class="cl-n">2.4</span>Payments are handled by our payment providers. We receive confirmation of payment, the amount, the last four digits of the card, and the billing name and country. We do not receive or store full card numbers.</p>
 <p class="cl"><span class="cl-n">2.5</span>At Events, we collect photographs, video and audio recordings, attendance records and room allocations.</p>
@@ -2010,7 +2023,7 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
   var EVENT_DATES = "Mon 18 to Thu 21 January 2027";
   /* The version of the Delegate booking terms this page shows. It must equal
      DAVOS_TERMS_VERSION in src/davos.js; the server refuses an order carrying another. */
-  var TERMS_VERSION = "2026-12-28";
+  var TERMS_VERSION = "2026-12-28-2";
   /* Not "mc-booking": the Dubai page shares this origin and keeps its own booking there. */
   var KEY = "mc-davos";
   var TKEY = "mc-davos-test";
@@ -2024,14 +2037,20 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
   function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   function drop(k) { try { localStorage.removeItem(k); } catch (e) {} }
 
-  function blankDraft() { return { name: "", email: "", phone: "" }; }
+  /* names: the full name of everyone on the booking; the first is the person booking. */
+  function blankDraft() { return { names: [""], email: "", phone: "" }; }
+  function goodDraft(d) {
+    if (!d || typeof d !== "object") return blankDraft();
+    var names = Array.isArray(d.names) && d.names.length ? d.names.map(String) : [typeof d.name === "string" ? d.name : ""];
+    return { names: names.slice(0, 5), email: String(d.email || ""), phone: String(d.phone || "") };
+  }
   var stored = load(KEY);
   var tstore = load(TKEY);
   var S = {
     step: null,
     code: typeof stored.code === "string" ? stored.code : "",
     pay: typeof stored.pay === "string" ? stored.pay : "", /* the payment behind this browser's booking; it is what lets the booking be shown again here */
-    draft: stored.draft && typeof stored.draft === "object" ? stored.draft : blankDraft(),
+    draft: goodDraft(stored.draft),
     offer: null,     /* what the server says this code can book, and for how much */
     booking: null,   /* this browser's booking, once a payment has cleared */
     cal: null,       /* dates and deadlines, from the server */
@@ -2072,7 +2091,7 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
     S.sandbox = !!o.sandbox;
     S.skew = o.now - Date.now();
     S.code = o.code;
-    if (o.member.name && !S.draft.name) S.draft.name = o.member.name;
+    if (o.maxPeople && S.draft.names.length > o.maxPeople) S.draft.names.length = o.maxPeople;
     persist();
   }
   /* Resolves to "ok", "unknown" (no such code), "too-many" (too many wrong codes from here) or "offline". */
@@ -2155,16 +2174,27 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
     };
   }
 
-  /* Who the code belongs to. A personal code shows the member's name first. */
+  /* Which code is in use. No code carries a name. */
   function helloLine() {
-    var o = S.offer, name = o.member.name;
+    var o = S.offer;
     return '<div class="bk-hello">' +
-      (name ? '<p class="bk-name">' + esc(name) + '</p>' : '') +
       '<p class="bk-tier">' + esc(o.tierName) + '</p>' +
-      '<p class="bk-who">Invite code ' + esc(S.code) + '. ' + (name ? 'Not ' + esc(name.split(' ')[0]) + '?' : 'Not your code?') +
+      '<p class="bk-who">Invite code ' + esc(S.code) + '. Not your code?' +
         ' <button type="button" class="bk-link" data-bk-other>Use another code</button></p>' +
     '</div>';
   }
+
+  /* How the group travels. The same words on the booking form and on the confirmation. */
+  function travel() {
+    return '<h3 class="bk-h2">Getting there and back</h3>' +
+      '<ul class="bk-incl bk-travel">' +
+      '<li><b>Reaching.</b> We leave together from the train station at Zurich Airport (Zurich Flughafen) on Monday 18 January at around 12 noon, or shortly after, depending on when everyone reaches ZRH.</li>' +
+      '<li><b>Travel.</b> From Zurich Airport and back to it, all your travel is by train. You buy a train pass at Zurich Flughafen, about CHF 300, which covers all your train travel.</li>' +
+      '<li><b>Return.</b> We check out on the morning of Thursday 21 January and travel separately from there. To stay on for the business activity in Davos, take your luggage to Davos, leave it in storage at the train station there and take an evening train to the airport. If you have had enough of Davos, take a train from our station to ZRH, or to another city in Europe: Munich, Milan and Paris are all easy to reach by train.</li>' +
+      '</ul>' +
+      '<p class="bk-small">These arrangements may change at the organiser\'s discretion. We will tell you if they do.</p>';
+  }
+  function people(n) { return n === 1 ? "1 person" : n + " people"; }
 
   /* Links to the legal pages from inside the booking open in a new tab, so the
      booking stays exactly as the visitor left it. */
@@ -2206,13 +2236,22 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
         '<p>It closed on ' + fdate(c.finalDeadline) + '. If a place comes up we offer it by email. Write to <a href="' + mailto("Davos Magic Circle late booking") + '">' + EMAIL + '</a>.</p>' +
         '<div class="bk-actions"><button type="button" class="bk-btn is-quiet" data-bk-other>Use another code</button></div>' };
     }
-    var d = S.draft;
+    var d = S.draft, n = d.names.length, max = o.maxPeople || 1, total = o.totals[n - 1];
     var priceLine = o.saving
-      ? 'The Delegate price is ' + money(o.list) + '. As a Magic Circle member you pay ' + money(o.price) + '.'
-      : 'The Delegate price is ' + money(o.price) + '.';
-    var fields =
-      field("bk-name", "Full name", d.name, 'name="name" autocomplete="name" required') +
-      field("bk-email", "Email", d.email, 'name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" required', "Your receipt and your check-in details go here.") +
+      ? 'The Delegate price is ' + money(o.list) + ' per person. With a member code you pay ' + money(o.price) + ' per person.'
+      : 'The Delegate price is ' + money(o.price) + ' per person.';
+    var picker = '<fieldset class="bk-people"><legend>How many people are you booking for?</legend><div class="bk-people-row">';
+    for (var i = 1; i <= max; i++) {
+      picker += '<button type="button" class="bk-count-btn' + (i === n ? ' is-on' : '') + '" id="bk-people-' + i + '" data-bk-people="' + i + '" aria-pressed="' + (i === n) + '" aria-label="' + people(i) + '">' + i + '</button>';
+    }
+    picker += '</div><p class="bk-hint">Up to ' + max + ' on one booking. Each person is a Delegate and pays the same price.</p></fieldset>';
+    var nameFields = d.names.map(function (v, k) {
+      return k === 0
+        ? field("bk-name", n > 1 ? "Your full name" : "Full name", v, 'name="name-1" autocomplete="name" required')
+        : field("bk-name-" + (k + 1), "Full name, person " + (k + 1), v, 'name="name-' + (k + 1) + '" autocomplete="off" required');
+    }).join("");
+    var fields = nameFields +
+      field("bk-email", "Email", d.email, 'name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" required', n > 1 ? "Your receipt and the check-in details for everyone go here." : "Your receipt and your check-in details go here.") +
       field("bk-phone", "WhatsApp or mobile number", d.phone || "+", 'name="phone" type="tel" inputmode="tel" autocomplete="tel" required', "Country code first, for example +41 79 123 45 67.");
     return {
       main:
@@ -2225,22 +2264,24 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
         '<h3 class="bk-h2">What you get</h3>' +
         included() +
         '<p class="bk-small">Travel to Davos, meals, housekeeping and anything not listed above are your own. The ' + termsLink() + ' have the detail.</p>' +
-        '<h3 class="bk-h2">Your details</h3>' +
+        travel() +
+        '<h3 class="bk-h2">Who is coming</h3>' +
+        picker +
         '<form class="bk-fields" data-bk-form="details" novalidate>' + fields + '</form>' +
         '<dl class="bk-sum">' +
-          '<div><dt>Delegate price</dt><dd>' + money(o.list) + '</dd></div>' +
-          (o.saving ? '<div class="is-less"><dt>' + esc(o.tierName) + ' price</dt><dd>−' + money(o.saving) + '</dd></div>' : '') +
-          '<div class="is-total"><dt>Total</dt><dd>' + money(o.price) + '</dd></div>' +
+          '<div><dt>Delegate price' + (n > 1 ? ', ' + n + ' × ' + money(o.list) : '') + '</dt><dd>' + money(o.list * n) + '</dd></div>' +
+          (o.saving ? '<div class="is-less"><dt>' + esc(o.tierName) + ' price</dt><dd>−' + money(o.list * n - total) + '</dd></div>' : '') +
+          '<div class="is-total"><dt>Total, ' + people(n) + '</dt><dd>' + money(total) + '</dd></div>' +
         '</dl>' +
-        '<p class="bk-refund"><b>No refunds.</b> The one exception: write to us within ' + c.refundHours + ' hours of booking and we refund you in full.</p>' +
+        '<p class="bk-refund"><b>No refunds.</b> The one exception: write to us within ' + c.refundHours + ' hours of booking, and before check-in, and we refund you in full.</p>' +
         '<div class="bk-agree"><label class="mc-check" for="bk-agree-box"><input type="checkbox" id="bk-agree-box" aria-describedby="bk-agree-err"' + (S.agreed ? ' checked' : '') + '>' +
         '<span>I accept the ' + termsLink() + ', the ' + legalLink("terms", "Terms and conditions") + ' and the ' + legalLink("privacy", "Privacy policy") + '.</span></label>' +
         '<p class="bk-err" id="bk-agree-err" hidden></p></div>' +
         '<p class="bk-err" id="bk-pay-err" role="alert" hidden></p>' +
         '<p class="bk-small">Trouble paying by card? <a href="' + mailto("Davos Magic Circle payment") + '">Email us</a> and we will sort it out.</p>',
       bar:
-        '<div class="bk-bar-text"><strong>' + money(o.price) + ' today</strong><span>Paid in full. Nothing more to pay.</span></div>' +
-        '<button type="button" class="bk-btn" data-bk-pay>Pay ' + money(o.price) + '</button>'
+        '<div class="bk-bar-text"><strong>' + money(total) + ' today</strong><span>' + (n > 1 ? people(n) + ', paid in full.' : 'Paid in full. Nothing more to pay.') + '</span></div>' +
+        '<button type="button" class="bk-btn" data-bk-pay>Pay ' + money(total) + '</button>'
     };
   }
 
@@ -2259,16 +2300,20 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
 
   function vBooked() {
     var b = S.booking, c = S.cal, after = S.after;
+    var names = b.names && b.names.length ? b.names : [b.member.name], n = names.length;
     var next = [];
     next.push(S.sandbox ? 'Test mode: no email is sent. Live, the receipt goes to ' + esc(b.member.email) + '.'
                         : 'Your receipt goes to ' + esc(b.member.email) + '.');
+    if (n > 1) next.push('Everything else we send goes to that address too, so pass it on to the others.');
     next.push('Your shared accommodation is booked: <span class="nb">check-in</span> ' + fdate(c.checkIn) + ', <span class="nb">check-out</span> ' + fdate(c.checkOut) + '. We allocate the places and send the address and <span class="nb">check-in</span> details before you travel.');
     next.push('It is a stay only, with no hospitality. You handle your own meals and clean up after yourself.');
-    next.push('You are in for TechDavos on ' + fdate(c.techDavos) + ', as a host. We will write to you about your ' + c.hostInvites + ' invitations and where it is held.');
-    next.push('Changed your mind? Write to us within ' + c.refundHours + ' hours of booking for a full refund. After that there are no refunds.');
+    next.push(n > 1
+      ? 'All ' + n + ' of you are in for TechDavos on ' + fdate(c.techDavos) + ', as hosts, with ' + c.hostInvites + ' invitations each. We will write to you about them and where it is held.'
+      : 'You are in for TechDavos on ' + fdate(c.techDavos) + ', as a host. We will write to you about your ' + c.hostInvites + ' invitations and where it is held.');
+    next.push('Changed your mind? Write to us within ' + c.refundHours + ' hours of booking, and before check-in, for a full refund. After that there are no refunds.');
     /* All-day entry for the stay: the end date is the check-out day plus one. */
     var end = new Date(Date.parse(c.checkOut + "T12:00:00Z") + 86400000).toISOString().slice(0, 10);
-    var cal = gcal("Davos Magic Circle", compact(c.checkIn), compact(end), "Davos Magic Circle Delegate. Check-in " + fdate(c.checkIn) + ", check-out " + fdate(c.checkOut) + ". TechDavos on " + fdate(c.techDavos) + ". Reference " + b.ref + ".");
+    var cal = gcal("Davos Magic Circle", compact(c.checkIn), compact(end), "Davos Magic Circle Delegate. Leaving Zurich Airport train station around 12 noon on " + fdate(c.checkIn) + ". Check-in " + fdate(c.checkIn) + ", check-out " + fdate(c.checkOut) + ". TechDavos on " + fdate(c.techDavos) + ". Reference " + b.ref + ".");
     var go = after ? '<div class="bk-onward">' +
         '<h3 class="bk-h2">Next: choose your events</h3>' +
         '<p>Davos101 lists what is on in Davos that week, day by day. Sign up for the events you want there.</p>' +
@@ -2278,14 +2323,15 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
     return {
       main:
         '<div class="bk-done-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>' +
-        '<h2 class="bk-h" id="bk-heading" tabindex="-1">You are a Davos Magic Circle Delegate.</h2>' +
+        '<h2 class="bk-h" id="bk-heading" tabindex="-1">' + (n > 1 ? 'You are Davos Magic Circle Delegates, all ' + n + ' of you.' : 'You are a Davos Magic Circle Delegate.') + '</h2>' +
         (S.justPaid ? '<p class="bk-toast" role="status">Payment received: ' + money(S.justPaid.amount) + '.</p>' : '') +
         toast("alert") +
-        '<p class="bk-ref">' + esc(b.member.name) + '<br>Reference ' + esc(b.ref) + '<br>Davos, ' + EVENT_DATES + '</p>' +
+        '<p class="bk-ref">' + names.map(esc).join('<br>') + '<br>Reference ' + esc(b.ref) + '<br>Davos, ' + EVENT_DATES + '</p>' +
         go +
         '<h3 class="bk-h2">What happens next</h3>' +
-        '<ul class="bk-next">' + next.map(function (n) { return '<li>' + n + '</li>'; }).join("") + '</ul>' +
-        '<dl class="bk-sum"><div class="is-total"><dt>Paid in full</dt><dd>' + money(b.price) + '</dd></div></dl>' +
+        '<ul class="bk-next">' + next.map(function (x) { return '<li>' + x + '</li>'; }).join("") + '</ul>' +
+        travel() +
+        '<dl class="bk-sum"><div class="is-total"><dt>Paid in full' + (n > 1 ? ', ' + people(n) : '') + '</dt><dd>' + money(b.price) + '</dd></div></dl>' +
         '<div class="bk-actions">' +
         '<a class="bk-btn is-quiet" target="_blank" rel="noopener" href="' + cal + '">Add to Google Calendar</a>' +
         '<button type="button" class="bk-btn is-quiet" data-bk-close>Back to the site</button>' +
@@ -2375,7 +2421,11 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
   function syncFields() {
     var f = main.querySelector('[data-bk-form="details"]');
     if (!f) return;
-    ["name", "email", "phone"].forEach(function (n) {
+    S.draft.names = S.draft.names.map(function (v, k) {
+      var el = f.querySelector('[name="name-' + (k + 1) + '"]');
+      return el ? el.value.trim() : v;
+    });
+    ["email", "phone"].forEach(function (n) {
       var el = f.querySelector('[name="' + n + '"]');
       if (el) S.draft[n] = el.value.trim();
       /* The phone box starts with "+". On its own that is not a number. */
@@ -2391,7 +2441,9 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
   function validate() {
     var d = S.draft, first = null;
     function check(id, msg) { if (!setErr(id, msg) && !first) first = id; }
-    check("bk-name", d.name.length < 2 ? "Enter your full name." : "");
+    d.names.forEach(function (v, k) {
+      check(k === 0 ? "bk-name" : "bk-name-" + (k + 1), v.length < 2 ? (k === 0 ? "Enter your full name." : "Enter the full name of person " + (k + 1) + ".") : "");
+    });
     check("bk-email", /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email) ? "" : "Enter an email address we can send your receipt to.");
     check("bk-phone", d.phone.replace(/\D/g, "").length < 7 ? "Enter a phone number with its country code." : "");
     var box = document.getElementById("bk-agree-box");
@@ -2429,9 +2481,9 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
     function unlock() { S.busy = false; if (btn) btn.disabled = false; }
     api("/checkout", {
       code: S.code, p: S.pay,
-      order: { name: d.name, email: d.email, phone: d.phone, accepted: { version: TERMS_VERSION, at: new Date().toISOString() } },
+      order: { names: d.names, email: d.email, phone: d.phone, accepted: { version: TERMS_VERSION, at: new Date().toISOString() } },
       /* What this page showed. The server refuses the order if its own price differs. */
-      expect: S.offer.price
+      expect: S.offer.totals[d.names.length - 1]
     }).then(function (r) {
       if (r.ok && r.data.url) { persist(); window.location.href = r.data.url; return; }
       if (r.status === 409 && r.data.offer) {
@@ -2543,6 +2595,16 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
       /* Forget everything about the previous code on this device, details included. */
       S.code = ""; S.pay = ""; S.offer = null; S.booking = null; S.draft = blankDraft(); S.agreed = false; S.justPaid = null;
       persist(); go("invite"); return;
+    }
+    if (t.hasAttribute("data-bk-people")) {
+      /* More or fewer people: keep what has been typed, add or drop name boxes from the end. */
+      var want = Math.max(1, Math.min(S.offer.maxPeople || 1, parseInt(t.getAttribute("data-bk-people"), 10) || 1));
+      syncFields();
+      while (S.draft.names.length < want) S.draft.names.push("");
+      S.draft.names.length = want;
+      persist(); refresh();
+      say(people(want) + ". Total " + money(S.offer.totals[want - 1]) + ".");
+      return;
     }
     if (t.hasAttribute("data-bk-pay")) { pay(t); return; }
     if (t.hasAttribute("data-bk-test-reset")) {
