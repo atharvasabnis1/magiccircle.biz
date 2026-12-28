@@ -1119,6 +1119,13 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
 .bk-handoff span { font-variant-numeric: tabular-nums; }
 .bk-handoff .bk-link { font-weight: 400; white-space: nowrap; }
 .bk-test .bk-link { color: inherit; }
+/* A phone held sideways is too short for the three-line title: set it on one line so the dates and Book stay on the first screen. */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero { padding-block: 12px 40px; }
+  .hero h1 { font-size: clamp(2.5rem, min(11.5vw, 26vh), 6rem); }
+  .hero h1 span { display: inline; }
+  .hero-foot { margin-top: 20px; gap: 16px 32px; }
+}
 </style>
 </head>
 
