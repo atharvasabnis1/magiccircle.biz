@@ -8,10 +8,15 @@
   Published at https://magiccircle.biz/davos/ (GitHub Pages, repo
   atharvasabnis1/magiccircle.biz, folder davos/). Keep links relative so they
   work under /davos/: a link to /logo.png would fetch the group's logo.
--->
 
-<title>Davos Magic Circle | Davos, January 2028</title>
-<meta name="description" content="Davos Magic Circle is a highly curated group of people who spend the week of the World Economic Forum Annual Meeting in Davos in January 2028. Independent of the WEF.">
+  Booking runs on the Cloudflare Worker named in dmc-api below (repo
+  atharvasabnis1/dubaimagiccircle, src/davos.js). This page holds no prices
+  and no invite codes.
+-->
+<meta name="dmc-api" content="https://magic-circle.hissa-inbound.workers.dev">
+
+<title>Davos Magic Circle | Davos, 18 to 21 January 2027</title>
+<meta name="description" content="Davos Magic Circle is a highly curated group of people in Davos from 18 to 21 January 2027, the week of the World Economic Forum Annual Meeting. By invitation. Independent of the WEF.">
 <link rel="canonical" href="https://magiccircle.biz/davos/">
 <meta name="robots" content="noindex">
 <meta name="author" content="Davos Magic Circle">
@@ -22,17 +27,17 @@
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Davos Magic Circle">
-<meta property="og:title" content="Davos Magic Circle: Davos, January 2028">
-<meta property="og:description" content="A highly curated group of people in Davos for the week of the World Economic Forum Annual Meeting in January 2028. Independent of the WEF.">
+<meta property="og:title" content="Davos Magic Circle: Davos, 18 to 21 January 2027">
+<meta property="og:description" content="A highly curated group of people in Davos from 18 to 21 January 2027, the week of the World Economic Forum Annual Meeting. By invitation. Independent of the WEF.">
 <meta property="og:url" content="https://magiccircle.biz/davos/">
 <meta property="og:image" content="https://magiccircle.biz/davos/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="A solid blue circle beside the words Davos Magic Circle, January 2028">
+<meta property="og:image:alt" content="A solid blue circle beside the words Davos Magic Circle, 18 to 21 January 2027">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Davos Magic Circle: Davos, January 2028">
-<meta name="twitter:description" content="A highly curated group of people in Davos for the week of the World Economic Forum Annual Meeting in January 2028. Independent of the WEF.">
+<meta name="twitter:title" content="Davos Magic Circle: Davos, 18 to 21 January 2027">
+<meta name="twitter:description" content="A highly curated group of people in Davos from 18 to 21 January 2027, the week of the World Economic Forum Annual Meeting. By invitation. Independent of the WEF.">
 <meta name="twitter:image" content="https://magiccircle.biz/davos/og.png">
 
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231648E8'/%3E%3C/svg%3E">
@@ -59,7 +64,7 @@
       "parentOrganization": {
         "@id": "https://magiccircle.biz/#organization"
       },
-      "description": "Davos Magic Circle is a highly curated group of people who spend the week of the World Economic Forum Annual Meeting in Davos, Switzerland. It follows the same idea as Dubai Magic Circle, but members go out into Davos week instead of staying on retreat.",
+      "description": "Davos Magic Circle is a highly curated group of people who spend the week of the World Economic Forum Annual Meeting in Davos, Switzerland. Participants join as Delegates. The next edition is from 18 to 21 January 2027.",
       "disambiguatingDescription": "An independent curated group in Davos during the week of the World Economic Forum Annual Meeting. It is not part of, affiliated with or endorsed by the World Economic Forum. It is not a magicians' society and has no connection to The Magic Circle in London or to the London law firms known as the Magic Circle.",
       "areaServed": {
         "@type": "Place",
@@ -80,8 +85,8 @@
       "@type": "WebPage",
       "@id": "https://magiccircle.biz/davos/#webpage",
       "url": "https://magiccircle.biz/davos/",
-      "name": "Davos Magic Circle | Davos, January 2028",
-      "description": "Davos Magic Circle is a highly curated group of people who spend the week of the World Economic Forum Annual Meeting in Davos in January 2028. Independent of the WEF.",
+      "name": "Davos Magic Circle | Davos, 18 to 21 January 2027",
+      "description": "Davos Magic Circle is a highly curated group of people in Davos from 18 to 21 January 2027, the week of the World Economic Forum Annual Meeting. By invitation. Independent of the WEF.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://magiccircle.biz/davos/#website"
@@ -96,12 +101,12 @@
       },
       "copyrightYear": 2026,
       "datePublished": "2026-11-16",
-      "dateModified": "2026-12-26",
+      "dateModified": "2026-12-28",
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": [
           "#what-is-it .statement",
-          "#davos-2028 .lead"
+          "#davos-2027 .lead"
         ]
       }
     },
@@ -114,26 +119,42 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What is Davos Magic Circle?",
+          "name": "What is the accommodation like?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Davos Magic Circle is a highly curated group of people who spend the week of the World Economic Forum Annual Meeting in Davos, Switzerland. Members mix with the people who come to Davos for the week, go to the side events around the Annual Meeting, and spend time in the pavilions along the Promenade."
+            "text": "Shared accommodation with shared facilities, from Monday 18 to Thursday 21 January 2027. We provide the stay only. There is no hospitality: no meals, no housekeeping and no concierge. You handle your own meals and clean up after yourself."
           }
         },
         {
           "@type": "Question",
-          "name": "When is Davos Magic Circle?",
+          "name": "How do I book?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "January 2028, the same week as the World Economic Forum Annual Meeting in Davos, Switzerland. The exact dates will be posted on this page once the Forum's 2028 dates are confirmed."
+            "text": "Booking is by invitation. Press Book, enter your invite code and pay by card. Your price is shown as soon as you enter the code. Booking closes on 10 January 2027. If you have no code, write to hello@magiccircle.biz."
           }
         },
         {
           "@type": "Question",
-          "name": "How is it different from Dubai Magic Circle?",
+          "name": "What does a Delegate booking include?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The idea is the same and the setting is the opposite. Dubai Magic Circle is a retreat where the group stays together in one place. In Davos the members go out into the week: the people, the side events and the pavilions."
+            "text": "Shared accommodation with shared facilities for three nights, guidance on navigating Davos, free entry to TechDavos on Wednesday 20 January and host status there, which lets you invite four people. Travel to Davos, meals and anything else are your own."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get a refund?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if you ask within 24 hours of booking, by writing to hello@magiccircle.biz. After that there are no refunds, whatever the reason. The Delegate booking terms have the detail."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is TechDavos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An invitation-only room at Davos, Switzerland for the top-100 people in the world who build, fund and run technology. The next edition is on Wednesday 20 January 2027. Its location is shared with confirmed attendees only. More at techdavos.com."
           }
         },
         {
@@ -141,23 +162,7 @@
           "name": "Is Davos Magic Circle part of the World Economic Forum?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Davos Magic Circle is independent. It is not affiliated with or endorsed by the World Economic Forum, and it does not include access to the Annual Meeting, which is by the Forum's invitation only."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I participate in Davos Magic Circle?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Like Dubai Magic Circle, participation in Davos Magic Circle is by invitation only. Sign-ups haven't opened yet, so the button on this page is locked. If you would like to be considered, please write to hello@magiccircle.biz."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is Davos Magic Circle a magicians' club?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Davos Magic Circle is based on the belief that, given the right circumstances, every one of us is a magician. When we say magician, we do not mean a stage performer. The premise is that if you put great people who are warm, giving, enthusiastic, inclusive, well networked, full of ideas and energetic together in a highly engaged setting, magic happens."
+            "text": "No. Davos Magic Circle is independent. It is not affiliated with or endorsed by the World Economic Forum, and a Delegate booking does not include access to the Annual Meeting, which is by the Forum's invitation only. Delegate is our own name for a participant. It is not a Forum title or badge."
           }
         }
       ]
@@ -541,6 +546,18 @@ html.is-dragging, html.is-dragging body, html.is-dragging * {
   max-width: 1120px;
   border-top: 1px solid var(--ink);
 }
+.week li small {
+  display: block;
+  font-size: var(--step-0);
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.45;
+  margin-top: 10px;
+  max-width: 34em;
+  text-wrap: pretty;
+}
+.cta-after { margin-top: clamp(28px, 4vw, 48px); }
+.nb { white-space: nowrap; }
 .week li {
   font-size: var(--step-2);
   line-height: 1.1;
@@ -717,6 +734,9 @@ html.mc-modal, html.mc-modal body { overflow: hidden; }
 .lg-title:focus { outline: none; }
 .lg-doc .cl-n { display: inline-block; width: 3.1em; text-indent: 0; font-variant-numeric: tabular-nums; opacity: 0.6; }
 .lg-doc ul { margin: 0 0 14px; padding-left: 4.2em; }
+.lg-table { width: calc(100% - 4.2em); margin: 0 0 16px 4.2em; border-collapse: collapse; font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
+.lg-table th, .lg-table td { text-align: left; padding: 8px 10px 8px 0; border-top: 1px solid rgba(0,0,0,0.16); vertical-align: top; font-weight: 400; }
+.lg-table thead th { font-weight: 500; border-top: 0; }
 .lg-doc li { margin-bottom: 4px; }
 .lg-doc a { color: inherit; }
 .lg-inline { font: inherit; color: inherit; background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
@@ -785,11 +805,320 @@ html.mc-modal, html.mc-modal body { overflow: hidden; }
   .lg-doc .cl { padding-left: 0; text-indent: 0; }
   .lg-doc .cl-n { width: auto; margin-right: 0.35em; }
   .lg-doc ul { padding-left: 1.3em; }
+  .lg-table { width: 100%; margin-left: 0; font-size: 0.8125rem; }
+  .lg-table th, .lg-table td { padding-right: 6px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .mc-switch i, .mc-switch i::after { transition: none; }
 }
 /* legal:css:end */
+/* Booking layer for the Delegate booking. The same sheet as the Dubai page,
+   Same language as the rest of the site: black on white, one typeface, and the
+   solid blue circle, which here marks whatever the member has chosen. */
+html.mc-booking, html.mc-booking body { overflow: hidden; }
+
+a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
+
+.bk {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  display: flex;
+  flex-direction: column;
+  background: var(--paper);
+  color: var(--ink);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  font-variant-numeric: tabular-nums;
+}
+.bk[hidden] { display: none; }
+.bk-vh {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* Test bar: only rendered while payments.mode is "test" */
+.bk-test {
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 0.875rem;
+  line-height: 1.4;
+  padding: 9px var(--gutter);
+}
+.bk-test[hidden] { display: none; }
+.bk-test summary { cursor: pointer; display: inline; text-decoration: underline; text-underline-offset: 0.18em; margin-left: 8px; }
+.bk-test details { display: inline; }
+.bk-test details[open] { display: block; }
+.bk-test details[open] summary { margin-left: 0; }
+.bk-test-grid { display: flex; flex-wrap: wrap; gap: 10px 28px; padding: 10px 0 4px; align-items: center; }
+.bk-test-grid > div { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.bk-test button, .bk-test input {
+  font: inherit; color: var(--paper); background: transparent;
+  border: 1px solid var(--paper); border-radius: 999px; padding: 5px 12px; cursor: pointer;
+  color-scheme: dark;
+}
+.bk-test button[aria-pressed="true"] { background: var(--paper); color: var(--ink); }
+.bk-test input { font-size: 1rem; padding: 3px 12px; }
+.bk-test :focus-visible { outline-color: var(--paper); }
+
+.bk-top {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px var(--gutter);
+  background: var(--paper);
+  border-bottom: 1px solid var(--ink);
+}
+.bk-brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 500; white-space: nowrap; }
+.bk-brand i { width: 16px; height: 16px; border-radius: 50%; background: var(--mark); flex: none; }
+
+/* Three steps, in order: a real sequence, so it is numbered by position. */
+.bk-steps { list-style: none; display: flex; gap: 18px; margin: 0; padding: 0; font-size: 0.9375rem; }
+.bk-steps[hidden] { display: none; }
+.bk-steps li { display: inline-flex; align-items: center; gap: 8px; opacity: 0.45; }
+.bk-steps li i { width: 12px; height: 12px; border-radius: 50%; border: 1.5px solid var(--ink); flex: none; }
+.bk-steps li.is-done { opacity: 1; }
+.bk-steps li.is-done i { background: var(--ink); }
+.bk-steps li.is-now { opacity: 1; font-weight: 500; }
+.bk-steps li.is-now i { background: var(--mark); border-color: var(--mark); }
+
+.bk-main {
+  flex: 1 0 auto;
+  width: 100%;
+  max-width: calc(46rem + 2 * var(--gutter));
+  padding: clamp(24px, 5vw, 56px) var(--gutter) 40px;
+}
+.bk-main > * + * { margin-top: 28px; }
+.bk-h {
+  font-size: var(--step-2);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+.bk-h:focus { outline: none; }
+.bk-h2 { font-size: var(--step-1); font-weight: 500; letter-spacing: -0.02em; line-height: 1.15; margin-top: 44px; }
+.bk-tier { font-weight: 500; }
+.bk-tier + .bk-h { margin-top: 6px; }
+.bk-small { font-size: 0.9375rem; line-height: 1.45; opacity: 0.72; max-width: 36em; }
+.bk-main > .bk-small { margin-top: 14px; }
+.bk-link { font: inherit; color: inherit; background: none; border: 0; padding: 0; text-decoration: underline; text-underline-offset: 0.18em; cursor: pointer; }
+
+/* The rate and its deadline */
+.bk-rate { border: 1px solid var(--ink); border-radius: 18px; padding: 16px 20px; display: grid; gap: 4px; }
+.bk-rate strong { font-weight: 500; }
+.bk-rate-main { font-size: var(--step-1); font-weight: 500; letter-spacing: -0.02em; line-height: 1.2; }
+.bk-count { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; }
+.bk-count::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--mark); flex: none; }
+.bk-rate .bk-small { margin: 0; }
+.bk-hello { display: grid; gap: 2px; margin-bottom: 18px; }
+.bk-name { font-size: clamp(2.25rem, 1.4rem + 3.6vw, 4rem); font-weight: 500; letter-spacing: -0.035em; line-height: 0.98; overflow-wrap: anywhere; }
+.bk-hello .bk-tier { display: inline-flex; align-items: center; gap: 8px; }
+.bk-who { font-size: 0.875rem; opacity: 0.72; margin-top: 4px; }
+.bk-who .bk-link { font-size: inherit; }
+.bk-hello .bk-tier::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--mark); flex: none; }
+.bk-steps-table { width: 100%; border-collapse: collapse; margin: 10px 0 6px; font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
+.bk-steps-table th, .bk-steps-table td { text-align: left; padding: 10px 10px 10px 0; border-top: 1px solid rgba(0,0,0,0.16); font-weight: 400; vertical-align: middle; }
+.bk-steps-table thead th { border-top: 0; padding-top: 4px; font-size: 0.8125rem; opacity: 0.72; font-weight: 500; }
+.bk-steps-table td:last-child, .bk-steps-table thead th:last-child { text-align: right; padding-right: 0; }
+.bk-steps-table td b { font-weight: 500; font-size: 1.0625rem; }
+.bk-steps-table tr.is-now th[scope="row"], .bk-steps-table tr.is-now td { font-weight: 500; }
+.bk-steps-table tr.is-past { opacity: 0.42; }
+.bk-steps-table tr.is-past td b { text-decoration: line-through; }
+.bk-now-tag { display: inline-block; margin-left: 6px; padding: 2px 8px; border-radius: 999px; background: var(--mark); color: #fff; font-size: 0.75rem; font-weight: 500; vertical-align: 1px; }
+.bk-spouse { margin-top: 20px; font-weight: 500; }
+
+/* Rows: rooms and partner options */
+.bk-set { border: 0; margin: 28px 0 0; padding: 0; min-width: 0; }
+.bk-set > legend { padding: 0; font-weight: 500; margin-bottom: 12px; }
+.bk-row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 4px 16px;
+  padding: 16px 0;
+  border-top: 1px solid var(--ink);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.bk-row:last-of-type { border-bottom: 1px solid var(--ink); }
+.bk-row input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; }
+.bk-dot { width: 26px; height: 26px; border-radius: 50%; border: 1.5px solid var(--ink); }
+.bk-row input:checked ~ .bk-dot { background: var(--mark); border-color: var(--mark); }
+.bk-row input:focus-visible ~ .bk-dot { outline: 3px solid var(--ink); outline-offset: 3px; }
+.bk-row input:disabled ~ * { opacity: 0.4; }
+.bk-row.is-off { cursor: not-allowed; }
+.bk-row-name { display: block; font-size: var(--step-1); font-weight: 500; letter-spacing: -0.02em; line-height: 1.15; }
+.bk-row-line { display: block; font-size: 0.9375rem; opacity: 0.72; line-height: 1.35; margin-top: 2px; }
+.bk-row-price { text-align: right; white-space: nowrap; }
+.bk-now { display: block; font-size: var(--step-1); font-weight: 500; letter-spacing: -0.02em; line-height: 1.15; }
+.bk-was { display: block; font-size: 0.9375rem; opacity: 0.6; }
+.bk-set.is-minor .bk-row { padding: 13px 0; }
+.bk-set.is-minor .bk-row-name, .bk-set.is-minor .bk-now { font-size: 1.125rem; letter-spacing: -0.01em; }
+.bk-note { border-left: 3px solid var(--mark); padding: 2px 0 2px 14px; max-width: 36em; }
+
+/* Ways to pay */
+.bk-routes { border: 0; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.bk-routes.is-one { grid-template-columns: minmax(0, 32em); margin-bottom: 8px; }
+.bk-route {
+  position: relative;
+  display: block;
+  border: 1px solid var(--ink);
+  border-radius: 18px;
+  padding: 18px 20px 20px 58px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.bk-route input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; }
+.bk-route .bk-dot { position: absolute; left: 18px; top: 18px; }
+.bk-route input:checked ~ .bk-dot { background: var(--mark); border-color: var(--mark); }
+.bk-route input:focus-visible ~ .bk-dot { outline: 3px solid var(--ink); outline-offset: 3px; }
+.bk-route.is-on { box-shadow: inset 0 0 0 1px var(--ink); }
+.bk-route-name { display: block; font-weight: 500; }
+.bk-route-amt { display: block; font-size: var(--step-2); font-weight: 500; letter-spacing: -0.03em; line-height: 1.05; margin: 6px 0 2px; }
+.bk-route-amt small { font-size: 1rem; font-weight: 400; letter-spacing: 0; }
+.bk-tag { display: inline-block; background: var(--mark); color: var(--paper); font-weight: 500; font-size: 0.875rem; border-radius: 999px; padding: 3px 11px; margin-top: 8px; }
+.bk-route ul, .bk-route ol { list-style: none; margin: 12px 0 0; padding: 0; font-size: 0.9375rem; line-height: 1.4; display: grid; gap: 5px; }
+.bk-route ol li { display: flex; justify-content: space-between; gap: 12px; }
+.bk-route ol li span:first-child { font-weight: 500; }
+
+/* Details form */
+.bk-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 28px; margin-top: 18px; }
+.bk-field { display: grid; gap: 4px; min-width: 0; }
+.bk-field.is-wide { grid-column: 1 / -1; }
+.bk-field label { font-weight: 500; font-size: 0.9375rem; }
+.bk-field input {
+  font: inherit; font-size: 1.125rem; color: inherit; background: transparent;
+  border: 0; border-bottom: 1.5px solid var(--ink); border-radius: 0; padding: 8px 0 9px; width: 100%;
+}
+.bk-field input::placeholder { color: inherit; opacity: 0.4; }
+.bk-field input:focus-visible { outline: none; border-bottom-width: 3px; padding-bottom: 7.5px; }
+.bk-field .bk-hint { font-size: 0.875rem; opacity: 0.72; }
+.bk-err { color: #B4150D; font-size: 0.9375rem; font-weight: 500; }
+.bk-err[hidden] { display: none; }
+.bk-field input[aria-invalid="true"] { border-bottom-color: #B4150D; }
+
+/* Price breakdown */
+.bk-sum { margin-top: 44px; border-top: 1px solid var(--ink); }
+.bk-sum div { display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-bottom: 1px solid rgba(0,0,0,0.16); }
+.bk-sum div.is-total { border-bottom: 1px solid var(--ink); font-weight: 500; font-size: var(--step-1); letter-spacing: -0.02em; }
+.bk-sum dt, .bk-sum dd { margin: 0; }
+.bk-sum dd { white-space: nowrap; text-align: right; }
+.bk-sum .is-less dd { color: var(--mark); font-weight: 500; }
+
+.bk-cancel { border-top: 1px solid rgba(0,0,0,0.16); border-bottom: 1px solid rgba(0,0,0,0.16); margin-top: 28px; }
+.bk-cancel summary { cursor: pointer; padding: 14px 0; font-weight: 500; }
+.bk-cancel-body { padding: 0 0 16px; display: grid; gap: 10px; font-size: 0.9375rem; line-height: 1.45; max-width: 38em; }
+.bk-cancel table { border-collapse: collapse; width: 100%; }
+.bk-cancel th, .bk-cancel td { text-align: left; vertical-align: top; padding: 8px 12px 8px 0; border-top: 1px solid rgba(0,0,0,0.16); font-weight: 400; }
+.bk-cancel thead th { font-weight: 500; border-top: 0; }
+.bk-agree { margin-top: 26px; }
+.bk-agree .mc-check { margin: 0; align-items: flex-start; font-size: 1rem; line-height: 1.45; }
+.bk-agree a { color: inherit; }
+
+/* Sticky action bar */
+.bk-bar {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px var(--gutter) calc(12px + env(safe-area-inset-bottom, 0px));
+  background: var(--paper);
+  border-top: 1px solid var(--ink);
+}
+.bk-bar[hidden] { display: none; }
+.bk-bar-text { min-width: 0; line-height: 1.25; }
+.bk-bar-text strong { display: block; font-weight: 500; font-size: 1.25rem; letter-spacing: -0.015em; }
+.bk-bar-text span { display: block; font-size: 0.875rem; opacity: 0.72; }
+.bk-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  font: inherit; font-weight: 500; font-size: 1.125rem; line-height: 1; white-space: nowrap;
+  border: 1px solid var(--ink); border-radius: 999px; padding: 17px 28px;
+  background: var(--ink); color: var(--paper); cursor: pointer; text-decoration: none;
+  touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+}
+.bk-btn.is-quiet { background: var(--paper); color: var(--ink); }
+.bk-btn[aria-disabled="true"] { opacity: 0.35; cursor: not-allowed; }
+.bk-btn[disabled] { opacity: 0.55; cursor: progress; }
+.bk-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+/* Invite gate */
+.bk-gate { display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap; max-width: 30rem; }
+.bk-gate .bk-field { flex: 1 1 12rem; }
+.bk-gate input { text-transform: uppercase; letter-spacing: 0.04em; }
+
+/* Test payment page: deliberately plain and dashed so it cannot pass for a real one */
+.bk-gw { border: 1.5px dashed var(--ink); border-radius: 18px; padding: 22px; max-width: 30rem; display: grid; gap: 16px; }
+.bk-gw-flag { display: inline-block; justify-self: start; background: var(--ink); color: var(--paper); font-weight: 500; font-size: 0.875rem; border-radius: 999px; padding: 3px 11px; }
+.bk-gw-amt { font-size: var(--step-2); font-weight: 500; letter-spacing: -0.03em; line-height: 1; }
+.bk-gw-cards { display: grid; gap: 6px; }
+.bk-gw-cards button {
+  font: inherit; font-size: 0.9375rem; text-align: left; color: inherit; background: none; cursor: pointer;
+  border: 1px solid rgba(0,0,0,0.3); border-radius: 10px; padding: 9px 12px; display: flex; justify-content: space-between; gap: 12px;
+}
+.bk-gw-cards button span:last-child { opacity: 0.72; }
+.bk-gw .bk-fields { margin-top: 0; }
+.bk-gw .bk-btn { width: 100%; }
+
+/* Confirmation */
+.bk-done-mark { width: 72px; height: 72px; border-radius: 50%; background: var(--mark); display: grid; place-items: center; color: var(--paper); }
+.bk-done-mark svg { width: 34px; height: 34px; }
+.bk-ref { font-size: var(--step-1); font-weight: 500; letter-spacing: -0.02em; line-height: 1.25; }
+.bk-pay-list { list-style: none; margin: 14px 0 0; padding: 0; border-top: 1px solid var(--ink); }
+.bk-pay-list li { display: grid; grid-template-columns: 26px minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 13px 0; border-bottom: 1px solid rgba(0,0,0,0.16); }
+.bk-pay-list li:last-child { border-bottom-color: var(--ink); }
+.bk-pay-list .bk-dot.is-paid { background: var(--mark); border-color: var(--mark); }
+.bk-pay-list b { font-weight: 500; }
+.bk-next { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 10px; max-width: 38em; }
+.bk-next li { padding-left: 22px; position: relative; }
+.bk-next li::before { content: ""; position: absolute; left: 0; top: 0.5em; width: 10px; height: 10px; border-radius: 50%; background: var(--ink); }
+.bk-toast { border: 1px solid var(--ink); border-radius: 12px; padding: 10px 14px; font-weight: 500; }
+.bk-toast[hidden] { display: none; }
+
+@media (max-width: 640px) {
+  .bk-routes { grid-template-columns: 1fr; }
+  .bk-fields { grid-template-columns: 1fr; }
+  .bk-steps li span { display: none; }
+  .bk-steps li.is-now span { display: inline; }
+  .bk-steps { gap: 10px; }
+  .bk-btn { padding: 16px 22px; }
+  .bk-bar { gap: 12px; }
+  .bk-cancel thead { display: none; }
+  .bk-cancel tr { display: grid; padding: 8px 0; border-top: 1px solid rgba(0,0,0,0.16); }
+  .bk-cancel td { border: 0; padding: 1px 0; }
+  .bk-cancel td:first-child { font-weight: 500; }
+  .bk-cancel td[data-l]::before { content: attr(data-l) ": "; opacity: 0.72; }
+}
+@media (max-width: 520px) {
+  .bk-word { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .bk-top { gap: 12px; }
+  .bk-gw-cards button { font-size: 0.875rem; padding: 9px 10px; }
+}
+/* booking:css:end */
+
+/* Delegate booking only */
+.bk-incl { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.bk-incl li { padding-left: 22px; position: relative; }
+.bk-incl li::before { content: ""; position: absolute; left: 0; top: 0.5em; width: 10px; height: 10px; border-radius: 50%; background: var(--mark); }
+.bk-incl b { font-weight: 500; }
+.bk-refund { border: 1.5px solid var(--ink); border-radius: 14px; padding: 12px 16px; }
+.bk-refund b { font-weight: 500; }
+.bk-onward { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; border: 1.5px solid var(--ink); border-radius: 18px; padding: 18px 20px; }
+.bk-onward .bk-btn { white-space: normal; text-align: center; line-height: 1.2; }
+.bk-onward .bk-h2 { margin: 0; }
+.bk-handoff { font-weight: 500; }
+.bk-handoff span { font-variant-numeric: tabular-nums; }
+.bk-handoff .bk-link { font-weight: 400; white-space: nowrap; }
+.bk-test .bk-link { color: inherit; }
 </style>
 </head>
 
@@ -811,111 +1140,30 @@ html.mc-modal, html.mc-modal body { overflow: hidden; }
   <section class="wrap hero" aria-labelledby="title">
     <h1 id="title"><span>Davos</span> <span>Magic</span> <span>Circle</span></h1>
     <div class="hero-foot">
-      <p class="lead"><span>Davos, January 2028.</span> <span>The same week as the WEF Annual Meeting.</span></p>
+      <p class="lead"><span>Davos, 18 to 21 January 2027.</span> <span>The same week as the WEF Annual Meeting.</span></p>
       <div class="cta">
-        <button type="button" class="signup" aria-disabled="true" aria-describedby="signup-note-top">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path class="shackle" d="M7.5 11V7.5a4.5 4.5 0 0 1 9 0V11"/>
-            <rect x="4.5" y="11" width="15" height="10" rx="2.5" fill="currentColor" stroke="none"/>
-          </svg>
-          <span class="signup-label">Sign up for Davos</span>
-        </button>
-        <p class="signup-note" id="signup-note-top" role="status">Sign-ups haven't opened yet.</p>
+        <a class="signup is-open" href="#book">Book</a>
+        <p class="signup-note">By invitation</p>
       </div>
     </div>
   </section>
 
   <section class="wrap block" id="what-is-it" aria-labelledby="what-title">
     <h2 id="what-title">What is Davos Magic Circle?</h2>
-    <p class="statement">Davos Magic Circle is a highly curated group of people who spend the week of the World Economic Forum Annual Meeting in Davos. It runs on the same idea as Dubai Magic Circle (DMC), with one difference. Dubai is a retreat where the group stays together in one place. In Davos the members go out into the week.</p>
+    <p class="statement">Davos Magic Circle is a highly curated group of people who spend the week of the World Economic Forum Annual Meeting in Davos. You join it as a Delegate, from Monday 18 to Thursday 21 January 2027.</p>
   </section>
 
-  <section class="wrap block" id="the-week" aria-labelledby="week-title">
-    <h2 id="week-title">What members do in Davos</h2>
+  <section class="wrap block" id="delegate" aria-labelledby="delegate-title">
+    <h2 id="delegate-title">What a Delegate gets</h2>
     <ul class="week">
-      <li>Mix with the people who come to Davos for the week.</li>
-      <li>Go to the side events around the Annual Meeting.</li>
-      <li>Spend time in the pavilions along the Promenade.</li>
+      <li>A place to stay.<small>Shared accommodation with shared facilities, for three nights. <span class="nb">Check-in</span> Monday 18 January, <span class="nb">check-out</span> Thursday 21 January. It is a stay only, with no hospitality: you handle your own meals and clean up after yourself.</small></li>
+      <li>A way through the week.<small>Guidance on navigating Davos: what is on, where to go and how to get in.</small></li>
+      <li>Entry to TechDavos.<small>Wednesday 20 January. Your entry is free.</small></li>
+      <li>Host status at TechDavos.<small>As a host you can invite four people.</small></li>
     </ul>
-  </section>
-
-  <section class="wrap block" id="letter" aria-labelledby="letter-title">
-    <h2 id="letter-title">Where it began: a letter from the founder of Dubai Magic Circle</h2>
-    <div class="scroll" data-scroll>
-      <div class="scroll-rod rod-top" aria-hidden="true"></div>
-      <div class="scroll-body">
-        <div class="scroll-paper">
-          <article class="scroll-text">
-            <h3>Dubai Magic Circle: an experiment that succeeded, and how</h3>
-            <p>Five decades taught me that my success, as well as my happiness, comes from people. People I care for. People who care for me. People who have time for me. People I learn from. People who connect me to other great people. People who have a bias for action and affection. Happy people who spread joy. People who have made a mark in their field of work. People with depth and understanding.</p>
-            <p>As an experiment, 13 of us flew in to Dubai from 4 countries at the end of February 2026.</p>
-            <p>The group included successful, resourceful and collaboration-minded business people from different industries, from all over the world. We had a tech founder, an investor, a human performance specialist, a neuroscientist, a geopolitics expert, a film-maker, a serial entrepreneur, a fund manager, a sports person and more.</p>
-            <p>We lived together for 3 days in an abundant gated estate in a secret location in the UAE. Patiently we learned, we gained, we interacted, we developed deep bonds.</p>
-            <p>In the months that followed, it became apparent that these bonds had evolved into warm and rewarding relationships.</p>
-            <p>These weren't outcomes we sought, but members of Dubai Magic Circle have helped other members find a customer, start a business, develop an app, harness an AI agent, overcome grief, learn a skill, get a visa, get a job, find temporary accommodation, rent a home, choose a new career path, find a rare investment opportunity, and so much more.</p>
-            <p>One of the highlights of the first edition was the visit by the Sharjah princess, HH Sheikha Hend bint Faisal Al Qassimi. She spent many hours with our members.</p>
-            <p>If you want to attend, you must be referred by one of the previous attendees. I am happy to refer you.</p>
-            <footer class="scroll-sign">
-              <span class="scroll-seal solid" aria-hidden="true"></span>
-              <span><b>Ajeet Khurana</b><br>Founder, Dubai Magic Circle</span>
-            </footer>
-          </article>
-        </div>
-      </div>
-      <div class="scroll-rod rod-bottom" aria-hidden="true"></div>
-    </div>
-  </section>
-
-  <section class="wrap block" id="editions" aria-labelledby="editions-title">
-    <h2 id="editions-title">Editions</h2>
-    <ol class="editions">
-      <li>
-        <span class="disc disc-1 solid" aria-hidden="true"></span>
-        <h3>DMC I</h3>
-        <p>Dubai retreat<br>25 to 27 February 2026</p>
-      </li>
-      <li>
-        <span class="disc disc-2 solid" aria-hidden="true"></span>
-        <h3>DMC II</h3>
-        <p>Dubai retreat<br>14 to 16 October 2026</p>
-      </li>
-      <li>
-        <span class="disc disc-3 solid" aria-hidden="true"></span>
-        <h3>DMC III</h3>
-        <p>Dubai retreat<br>17 to 19 March 2027</p>
-        <a class="ed-book" href="../dubai/#book">Book</a>
-      </li>
-      <li>
-        <span class="disc solid" aria-hidden="true"></span>
-        <h3>Davos</h3>
-        <p>Switzerland<br>January 2028</p>
-      </li>
-    </ol>
-  </section>
-
-  <section class="wrap block" id="voices" aria-labelledby="voices-title">
-    <h2 id="voices-title">From members of Dubai Magic Circle</h2>
-    <div class="voices">
-      <figure class="voice">
-        <span class="voice-mark solid" aria-hidden="true"></span>
-        <p class="voice-pull" aria-hidden="true">Each of us would be able to help the others in unimaginable ways.</p>
-        <blockquote>
-          <p>Ajeet thought that rather than waiting your whole life to meet great people by accident, why not create an elite community of individuals, whom he named magicians, each an industry expert in their own field. We formed the Dubai Magic Circle, stayed together at a secure and secret location for 3 days, and created a network in which each of us would be able to help the others in unimaginable ways.</p>
-          <p>I have benefited greatly. I learned about cryptocurrencies and how they are traded. I learned to use Claude in ways I had no idea about. Through one member's Awakened Heart Program, I finished the manuscript of my first book, a dream I have always had but which never materialised until that program was completed.</p>
-          <p>Ajeet has not only brought us all together, he has made what started as a thought in his mind a reality in no time.</p>
-        </blockquote>
-        <figcaption><b>Sharan Aggarwal</b><span>Angel investor. Founding member, Dubai Magic Circle</span></figcaption>
-      </figure>
-      <figure class="voice">
-        <span class="voice-mark solid" aria-hidden="true"></span>
-        <p class="voice-pull" aria-hidden="true">The most diverse and yet the most intimate room I have ever been in.</p>
-        <blockquote>
-          <p>The biggest lesson I have learnt in years is four words. Your network is your net worth.</p>
-          <p>In February, Ajeet invited me to the inaugural edition of the Dubai Magic Circle. I walked into a villa at a secret location not knowing what it was. Different countries. Different trades. Different decades of life. Not one of them sits anywhere near my usual world. And that was the point. It was the most diverse and yet the most intimate room I have ever been in.</p>
-          <p>More than anything else, it changed how I think about life and work.</p>
-        </blockquote>
-        <figcaption><b>Saurabh Garg</b><span>Dreamer, explorer, tinkerer. DMC I</span></figcaption>
-      </figure>
+    <div class="cta cta-after">
+      <a class="signup is-open" href="#book">Book</a>
+      <p class="signup-note">Booking closes 10 January 2027</p>
     </div>
   </section>
 
@@ -923,41 +1171,39 @@ html.mc-modal, html.mc-modal body { overflow: hidden; }
     <h2 id="questions-title">Questions about Davos Magic Circle</h2>
     <div class="faq">
       <div>
-        <h3>When is Davos Magic Circle?</h3>
-        <p>January 2028, the same week as the World Economic Forum Annual Meeting in Davos, Switzerland. The exact dates will be posted on this page once the Forum's 2028 dates are confirmed.</p>
+        <h3>What is the accommodation like?</h3>
+        <p>Shared accommodation with shared facilities, from Monday 18 to Thursday 21 January 2027. We provide the stay only. There is no hospitality: no meals, no housekeeping and no concierge. You handle your own meals and clean up after yourself.</p>
       </div>
       <div>
-        <h3>How is it different from Dubai Magic Circle?</h3>
-        <p>The idea is the same and the setting is the opposite. <a href="../dubai/">Dubai Magic Circle</a> is a retreat where the group stays together in one place. In Davos the members go out into the week: the people, the side events and the pavilions.</p>
+        <h3>How do I book?</h3>
+        <p>Booking is by invitation. Press <a href="#book">Book</a>, enter your invite code and pay by card. Your price is shown as soon as you enter the code. Booking closes on 10 January 2027. If you have no code, write to <a href="mailto:hello@magiccircle.biz">hello@magiccircle.biz</a>.</p>
+      </div>
+      <div>
+        <h3>What does a Delegate booking include?</h3>
+        <p>Shared accommodation with shared facilities for three nights, guidance on navigating Davos, free entry to TechDavos on Wednesday 20 January and host status there, which lets you invite four people. Travel to Davos, meals and anything else are your own.</p>
+      </div>
+      <div>
+        <h3>Can I get a refund?</h3>
+        <p>Only if you ask within 24 hours of booking, by writing to <a href="mailto:hello@magiccircle.biz">hello@magiccircle.biz</a>. After that there are no refunds, whatever the reason. The <a href="#booking-terms">Delegate booking terms</a> have the detail.</p>
+      </div>
+      <div>
+        <h3>What is TechDavos?</h3>
+        <p>An invitation-only room at Davos, Switzerland for the top-100 people in the world who build, fund and run technology. The next edition is on Wednesday 20 January 2027. Its location is shared with confirmed attendees only. More at <a href="https://techdavos.com/" rel="noopener">techdavos.com</a>.</p>
       </div>
       <div>
         <h3>Is Davos Magic Circle part of the World Economic Forum?</h3>
-        <p>No. Davos Magic Circle is independent. It is not affiliated with or endorsed by the World Economic Forum, and it does not include access to the Annual Meeting, which is by the Forum's invitation only.</p>
-      </div>
-      <div>
-        <h3>How do I participate in Davos Magic Circle?</h3>
-        <p>Like Dubai Magic Circle, participation in Davos Magic Circle is by invitation only. Sign-ups haven't opened yet, so the button on this page is locked. If you would like to be considered, please write to <a href="mailto:hello@magiccircle.biz">hello@magiccircle.biz</a>.</p>
-      </div>
-      <div>
-        <h3>Is Davos Magic Circle a magicians' club?</h3>
-        <p>Davos Magic Circle is based on the belief that, given the right circumstances, every one of us is a magician. When we say magician, we do not mean a stage performer. The premise is that if you put great people who are warm, giving, enthusiastic, inclusive, well networked, full of ideas and energetic together in a highly engaged setting, magic happens.</p>
+        <p>No. Davos Magic Circle is independent. It is not affiliated with or endorsed by the World Economic Forum, and a Delegate booking does not include access to the Annual Meeting, which is by the Forum's invitation only. Delegate is our own name for a participant. It is not a Forum title or badge.</p>
       </div>
     </div>
   </section>
 
-  <section class="wrap finale" id="davos-2028" aria-labelledby="davos-2028-title">
-    <h2 class="giant" id="davos-2028-title">Jan 2028</h2>
-    <p class="lead"><span>Davos, Switzerland.</span> <span>The week of the WEF Annual Meeting.</span></p>
+  <section class="wrap finale" id="davos-2027" aria-labelledby="davos-2027-title">
+    <h2 class="giant" id="davos-2027-title">Jan 2027</h2>
+    <p class="lead"><span>Davos, Switzerland.</span> <span>Monday 18 to Thursday 21 January.</span></p>
     <div class="cta">
-        <button type="button" class="signup" aria-disabled="true" aria-describedby="signup-note-end">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path class="shackle" d="M7.5 11V7.5a4.5 4.5 0 0 1 9 0V11"/>
-            <rect x="4.5" y="11" width="15" height="10" rx="2.5" fill="currentColor" stroke="none"/>
-          </svg>
-          <span class="signup-label">Sign up for Davos</span>
-        </button>
-        <p class="signup-note" id="signup-note-end" role="status">Sign-ups haven't opened yet.</p>
-      </div>
+      <a class="signup is-open" href="#book">Book</a>
+      <p class="signup-note">By invitation. Booking closes 10 January 2027.</p>
+    </div>
   </section>
 
 </main>
@@ -965,51 +1211,22 @@ html.mc-modal, html.mc-modal body { overflow: hidden; }
 <footer class="wrap foot">
   <p>Davos Magic Circle, Davos, Switzerland</p>
   <p><a href="mailto:hello@magiccircle.biz">hello@magiccircle.biz</a></p>
-  <p>Last updated <time datetime="2026-12-26">26 December 2026</time></p>
+  <p>Last updated <time datetime="2026-12-28">28 December 2026</time></p>
   <p class="legal">Davos Magic Circle is independent. It is not affiliated with or endorsed by the World Economic Forum. &copy; 2026 Magic Circle FZE LLC</p>
-  <nav class="legal-links" aria-label="Legal"><a href="#terms">Terms and conditions</a><a href="#privacy">Privacy policy</a><a href="#cookies">Cookie policy</a><button type="button" data-mc-cookie-settings>Cookie settings</button></nav>
+  <nav class="legal-links" aria-label="Legal"><a href="#terms">Terms and conditions</a><a href="#booking-terms">Delegate booking terms</a><a href="#privacy">Privacy policy</a><a href="#cookies">Cookie policy</a><button type="button" data-mc-cookie-settings>Cookie settings</button></nav>
 </footer>
 
 <script>
-/* To open sign-ups: put the form link here. The lock comes off both buttons. */
-var SIGNUP_URL = "";
-
 (function () {
   "use strict";
 
-  var buttons = Array.prototype.slice.call(document.querySelectorAll(".signup"));
   var kick = function () {};
   var kickSide = 1;
-
-  buttons.forEach(function (btn) {
-    var note = document.getElementById(btn.getAttribute("aria-describedby"));
-    if (SIGNUP_URL) {
-      btn.classList.add("is-open");
-      btn.removeAttribute("aria-disabled");
-      if (note) note.textContent = "Sign-ups are open.";
-      btn.addEventListener("click", function () { window.mcRequireAcceptance(SIGNUP_URL); });
-      return;
-    }
-    btn.addEventListener("click", function (e) {
-      e.preventDefault();
-      btn.classList.remove("nope");
-      void btn.offsetWidth;
-      btn.classList.add("nope");
-      if (note) {
-        note.textContent = "";
-        setTimeout(function () {
-          note.textContent = "Still locked. Sign-ups open after the dates are announced.";
-        }, 30);
-      }
-      kick();
-    });
-    btn.addEventListener("animationend", function () { btn.classList.remove("nope"); });
-  });
 
   /* The circle */
   var root = document.documentElement;
   var lenses = Array.prototype.slice.call(document.querySelectorAll(".lens"));
-  var finale = document.getElementById("davos-2028");
+  var finale = document.getElementById("davos-2027");
   var mark = document.querySelector(".brand-mark");
   if (!lenses.length || !window.requestAnimationFrame) return;
 
@@ -1234,29 +1451,12 @@ var SIGNUP_URL = "";
   requestAnimationFrame(frame);
 })();
 </script>
-<script>
-/* The founder's letter unrolls the first time it comes into view. Without
-   script, with reduced motion, or if it is already on screen, it is simply open. */
-(function () {
-  var el = document.querySelector("[data-scroll]");
-  if (!el || !("IntersectionObserver" in window)) return;
-  if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  var r = el.getBoundingClientRect();
-  if (r.top < innerHeight && r.bottom > 0) return;
-  el.classList.add("is-rolled");
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (e) {
-      if (e.isIntersecting) { el.classList.remove("is-rolled"); io.disconnect(); }
-    });
-  }, { rootMargin: "0px 0px -20% 0px" });
-  io.observe(el);
-})();
-</script>
 <!-- legal:start -->
 <div class="lg-sheet" id="legal" role="dialog" aria-modal="true" aria-label="Legal" hidden>
   <div class="lg-bar">
     <nav class="lg-tabs" aria-label="Legal documents">
       <a href="#terms" data-tab="terms">Terms and conditions</a>
+      <a href="#booking-terms" data-tab="booking-terms">Delegate booking terms</a>
       <a href="#privacy" data-tab="privacy">Privacy policy</a>
       <a href="#cookies" data-tab="cookies">Cookie policy</a>
     </nav>
@@ -1351,7 +1551,7 @@ var SIGNUP_URL = "";
 <p class="cl"><span class="cl-n">12.3</span>Side events, pavilions, receptions and dinners held in Davos during the Annual Meeting are run by Third-Party Suppliers. We may arrange invitations or introductions, but we do not guarantee entry, capacity, content or timing. Hosts may refuse entry, change their plans or cancel. You are not entitled to a refund if any of these happens.</p>
 <p class="cl"><span class="cl-n">12.4</span>Davos is under heightened security during the Annual Meeting, with restricted zones, road closures, checkpoints and identity checks. You must follow the instructions of the Swiss police and armed forces, venue security and our team. We are not liable for delays, refused entry or changes to the Programme caused by security measures.</p>
 <p class="cl"><span class="cl-n">12.5</span>Davos in January is cold, snowy and icy, and it is a high-altitude town. You are responsible for bringing suitable clothing and footwear and for judging whether the conditions are safe for you.</p>
-<p class="cl"><span class="cl-n">12.6</span>Accommodation in Davos during the Annual Meeting is scarce, and hotels often impose minimum stays and strict non-refundable terms. Any accommodation we arrange is subject to those terms, and they apply to you.</p>
+<p class="cl"><span class="cl-n">12.6</span>Accommodation during the week of the Annual Meeting is scarce, and providers often impose minimum stays and strict non-refundable terms. Any accommodation we arrange is subject to those terms, and they apply to you.</p>
 <p class="cl"><span class="cl-n">12.7</span>You must not present yourself as a participant, delegate, speaker, journalist or staff member of the World Economic Forum, or try to enter any event to which you have not been admitted.</p>
 <h3>13. Additional terms for Dubai Magic Circle</h3>
 <p class="cl"><span class="cl-n">13.1</span>Dubai Magic Circle Events are retreats. Members stay at a venue we choose for the length of the Event and are expected to take part in the Programme. We may assign rooms, roommates and groups.</p>
@@ -1456,17 +1656,76 @@ var SIGNUP_URL = "";
 <p>Magic Circle FZE LLC, Business Centre, Sharjah Publishing City Free Zone, Sharjah, United Arab Emirates.</p>
 <p>Email: <a href="mailto:hello@magiccircle.biz">hello@magiccircle.biz</a></p>
 </article>
+<article class="lg-doc" id="booking-terms-doc" data-doc="booking-terms" aria-labelledby="booking-terms-title" hidden>
+<h2 class="lg-title" id="booking-terms-title">Delegate booking terms</h2>
+<p class="lg-meta">Applies to Davos Magic Circle, 18 to 21 January 2027</p>
+<p class="lg-meta">Last updated: 28 December 2026</p>
+<p>These are the Event Terms for a Davos Magic Circle Delegate booking. They apply together with our terms and conditions. Where the two differ, these terms apply to this Booking. Capitalised words have the meanings given in the terms and conditions.</p>
+<h3>1. The Event</h3>
+<p class="cl"><span class="cl-n">1.1</span>Davos Magic Circle takes place in Davos, Switzerland, from Monday 18 January to Thursday 21 January 2027, during the week of the World Economic Forum Annual Meeting. A Booking makes you a Davos Magic Circle Delegate. Participation is by invitation only.</p>
+<p class="cl"><span class="cl-n">1.2</span>"Delegate" is our name for a participant in Davos Magic Circle. It is not a title, badge or accreditation of the World Economic Forum. Davos Magic Circle is independent of the Forum, and clause 12 of the terms and conditions applies in full: a Booking gives you no access to the Annual Meeting, the Congress Centre or any Forum programme, and you must not present yourself as a delegate or participant of the Forum.</p>
+<p class="cl"><span class="cl-n">1.3</span>Every deadline in these terms that names a day ends at 23:59 Gulf Standard Time (UTC+4) on that day. A payment is made on the date it clears in our account. A card payment that you start on our payment page before a deadline and complete within 30 minutes counts as made before that deadline.</p>
+<h3>2. What your Booking includes</h3>
+<p class="cl"><span class="cl-n">2.1</span>Your Booking includes:</p>
+<ul>
+<li>shared accommodation with shared facilities for three nights, with check-in on Monday 18 January 2027 and check-out on Thursday 21 January 2027. This is a stay only, as clause 6 explains;</li>
+<li>our guidance on navigating Davos during the week: what is on, where to go and how to get in;</li>
+<li>your own entry to TechDavos on Wednesday 20 January 2027, free of charge;</li>
+<li>host status at TechDavos, which lets you invite up to four guests to it, as clause 8 explains.</li>
+</ul>
+<p class="cl"><span class="cl-n">2.2</span>Your Booking does not include travel to and from Davos, flights, trains, transfers, local transport, visas, insurance, meals and drinks, housekeeping or any other hospitality service, extra nights, entry to any event other than TechDavos, anything you order from the accommodation, or other personal expenses. It does not include access to the World Economic Forum Annual Meeting.</p>
+<h3>3. Price and payment</h3>
+<p class="cl"><span class="cl-n">3.1</span>Prices are per person, in US dollars, for the inclusions in clause 2. Your price is shown to you when you enter your invite code and is set out on your receipt.</p>
+<p class="cl"><span class="cl-n">3.2</span>A member of Magic Circle who books with the personal invite code we sent them pays the member price. Everyone else pays the Delegate price. If a Booking is made at a price you are not entitled to, we may correct it, and you must then pay the difference or we will cancel the Booking and refund what you paid.</p>
+<p class="cl"><span class="cl-n">3.3</span>You pay the whole price by card when you book. A Delegate booking cannot be paid in instalments.</p>
+<h3>4. Invite codes and who may book</h3>
+<p class="cl"><span class="cl-n">4.1</span>You need an invite code to book. A personal invite code belongs to the person we sent it to. It may be used for one Booking, once, and is then used up.</p>
+<p class="cl"><span class="cl-n">4.2</span>A general invite code may be used only by a person to whom we, or someone we invited, gave it. Each person may make one Booking. You must not publish an invite code of either kind.</p>
+<p class="cl"><span class="cl-n">4.3</span>Davos Magic Circle is a curated group. Within 5 days of your payment we may decline your Booking for any reason, and if we do we refund everything you paid. After that your place is confirmed, subject to these terms.</p>
+<p class="cl"><span class="cl-n">4.4</span>A Booking is for one named person. It does not cover a partner, colleague or guest.</p>
+<h3>5. When booking closes</h3>
+<p class="cl"><span class="cl-n">5.1</span>Booking closes on 10 January 2027. We may close it earlier if the accommodation we hold is taken.</p>
+<h3>6. Accommodation</h3>
+<p class="cl"><span class="cl-n">6.1</span>Your accommodation is shared accommodation with shared facilities. You share it, and its facilities, with other Delegates. We allocate the places and decide who shares with whom. You cannot choose a particular property, space or the people you share with, and requests are not guaranteed. The people you share with will learn your name.</p>
+<p class="cl"><span class="cl-n">6.2</span>We provide the stay only. There is no hospitality service of any kind: no meals, no housekeeping, no room service and no concierge. You arrange and pay for your own meals. You clean up after yourself, in your own space and in the shared facilities, and you leave the accommodation as you found it.</p>
+<p class="cl"><span class="cl-n">6.3</span>Check-in is on Monday 18 January 2027 and check-out is on Thursday 21 January 2027. We send the address and the check-in and check-out times to confirmed Delegates before they travel. Nights you do not use are not refunded, and we do not arrange extra nights unless we agree to it in writing.</p>
+<p class="cl"><span class="cl-n">6.4</span>The accommodation is provided by a Third-Party Supplier, and its house rules apply to you. Bring a valid passport or identity card, which it may ask for at check-in. You pay for anything you order from it, for any damage you cause and for any cleaning charge that results from how you leave it. Clause 12.6 of the terms and conditions applies.</p>
+<p class="cl"><span class="cl-n">6.5</span>Only the Delegates we allocate to the accommodation may stay in it. You must not bring anyone else to stay.</p>
+<h3>7. Guidance and events in Davos</h3>
+<p class="cl"><span class="cl-n">7.1</span>Our guidance is information and suggestions about the week, given in writing, in our group chats and in person. It is not a promise that you will be admitted to any event. Side events, pavilions, receptions and dinners in Davos are run by their own hosts, and clause 12.3 of the terms and conditions applies to them.</p>
+<p class="cl"><span class="cl-n">7.2</span>After you book, we point you to Davos101 (davos101.com), a guide to the events of the week, so that you can sign up for the ones you choose. Signing up for an event is between you and its host. A listing on Davos101 is not an invitation and does not guarantee a place.</p>
+<h3>8. TechDavos</h3>
+<p class="cl"><span class="cl-n">8.1</span>TechDavos takes place in Davos on Wednesday 20 January 2027. It is an invitation-only event. Your Booking includes your own entry at no extra charge.</p>
+<p class="cl"><span class="cl-n">8.2</span>As a Delegate you are a host of TechDavos, which means you may invite up to four guests to it. Your guests must be registered by name before the event, in the way and by the date we tell you. A guest who has not been registered may be refused at the door. Host invitations are personal to you, have no cash value and must not be sold. You are responsible for the conduct of the guests you invite.</p>
+<p class="cl"><span class="cl-n">8.3</span>The location of TechDavos is not published. We share it only with confirmed attendees. You and your guests must not publish it or pass it on.</p>
+<p class="cl"><span class="cl-n">8.4</span>The timing, format and programme of TechDavos may change, and clause 11.1 of the terms and conditions applies to it. No part of your price is refunded if you or your guests do not attend.</p>
+<h3>9. Cancellations and refunds</h3>
+<p class="cl"><span class="cl-n">9.1</span>You may cancel within 24 hours of the time of your payment by writing to <a href="mailto:hello@magiccircle.biz">hello@magiccircle.biz</a>. The time we receive your email is what counts. We then refund everything you paid, to the card you paid with, within 30 days.</p>
+<p class="cl"><span class="cl-n">9.2</span>After those 24 hours your Booking is not refundable, in whole or in part, for any reason. This includes a change of plans, illness, a refused or delayed visa, disrupted travel, arriving late, leaving early and not arriving at all. No credit is given towards another Event.</p>
+<p class="cl"><span class="cl-n">9.3</span>For this Booking, this clause 9 replaces clause 10.3 of the terms and conditions. Clause 10.7 of the terms and conditions continues to apply. So does clause 10.8, and the cancellation charge it refers to is the amount you would not have received back under this clause 9.</p>
+<h3>10. Handing your place to someone else</h3>
+<p class="cl"><span class="cl-n">10.1</span>Until 14 January 2027 you may ask to hand your place to another person. Clause 10.4 of the terms and conditions applies: we may accept or refuse, and nothing is agreed until we confirm it in writing.</p>
+<h3>11. If we cancel or change the Event</h3>
+<p class="cl"><span class="cl-n">11.1</span>If we cancel Davos Magic Circle for a reason other than a Force Majeure Event or your breach of these terms, we refund what you paid us, as clause 11.3 of the terms and conditions sets out. We are not responsible for flights, visas or other costs you paid for yourself.</p>
+<p class="cl"><span class="cl-n">11.2</span>Where a cancellation or change is caused by a Force Majeure Event, or the World Economic Forum Annual Meeting is moved, shortened, relocated or cancelled, clauses 11.4 and 17 of the terms and conditions apply instead.</p>
+<h3>12. Travel, visas and conduct</h3>
+<p class="cl"><span class="cl-n">12.1</span>You arrange and pay for your own travel, and you are responsible for any visa you need to enter Switzerland. We can give you a letter confirming your Booking on request, but we do not guarantee any visa decision. Clause 14 of the terms and conditions applies, including the insurance you must hold.</p>
+<p class="cl"><span class="cl-n">12.2</span>Clauses 15 and 16 of the terms and conditions apply throughout your stay and at every event you attend as a Delegate: conversations are private, and you must not photograph or record other people without their consent.</p>
+<h3>13. Contact</h3>
+<p>Magic Circle FZE LLC, Business Centre, Sharjah Publishing City Free Zone, Sharjah, United Arab Emirates.</p>
+<p>Email: <a href="mailto:hello@magiccircle.biz">hello@magiccircle.biz</a></p>
+</article>
 <article class="lg-doc" id="privacy-doc" data-doc="privacy" aria-labelledby="privacy-title" hidden>
 <h2 class="lg-title" id="privacy-title">Privacy policy</h2>
 <p class="lg-meta">Applies to Dubai Magic Circle and Davos Magic Circle</p>
-<p class="lg-meta">Last updated: 18 November 2026</p>
+<p class="lg-meta">Last updated: 28 December 2026</p>
 <p>This policy explains what personal data Magic Circle FZE LLC collects through the Dubai Magic Circle and Davos Magic Circle websites and at our Events, why we use it, who we share it with and what rights you have. Capitalised words such as Event and Booking have the meanings given in our terms and conditions.</p>
 <h3>1. Who is responsible for your data</h3>
 <p class="cl"><span class="cl-n">1.1</span>Magic Circle FZE LLC, licence number 4432327.01, Business Centre, Sharjah Publishing City Free Zone, Sharjah, United Arab Emirates, is the controller of your personal data, and the data fiduciary for the purposes of Indian law. Contact us at <a href="mailto:hello@magiccircle.biz">hello@magiccircle.biz</a>.</p>
 <p class="cl"><span class="cl-n">1.2</span>For users in India, our grievance officer is Ajeet K, reachable at <a href="mailto:hello@magiccircle.biz">hello@magiccircle.biz</a> and +971 52 968 4217.</p>
 <h3>2. What we collect</h3>
 <p class="cl"><span class="cl-n">2.1</span>When you visit the Sites, our hosting provider records technical data such as your IP address, browser type, device, the pages you request and the time of each request. We do not use analytics or advertising tools unless you allow them, as our cookie policy explains.</p>
-<p class="cl"><span class="cl-n">2.2</span>When you apply or book, we collect your name, email address, phone number, company, job title, city and country of residence, social media or LinkedIn profile, how you heard about us and your answers to application questions.</p>
+<p class="cl"><span class="cl-n">2.2</span>When you apply or book, we collect your name, email address, phone number, company, job title, city and country of residence, social media or LinkedIn profile, how you heard about us and your answers to application questions. When you book, we also record your invite code, the room, options and payment route you choose and, if you name them, the name of your partner or roommate.</p>
 <p class="cl"><span class="cl-n">2.3</span>If you choose to tell us, we record dietary preferences, such as vegetarian, so that we can plan meals. We do not collect medical or health information, or passport details.</p>
 <p class="cl"><span class="cl-n">2.4</span>Payments are handled by our payment providers. We receive confirmation of payment, the amount, the last four digits of the card, and the billing name and country. We do not receive or store full card numbers.</p>
 <p class="cl"><span class="cl-n">2.5</span>At Events, we collect photographs, video and audio recordings, attendance records and room allocations.</p>
@@ -1481,8 +1740,8 @@ var SIGNUP_URL = "";
 <p class="cl"><span class="cl-n">3.6</span>Where we rely on consent, you can withdraw it at any time. Withdrawal does not affect processing that took place before it.</p>
 <p class="cl"><span class="cl-n">3.7</span>People decide who is offered a place at our Events. We do not make decisions about you that have legal or similarly significant effects solely by automated means.</p>
 <h3>4. Who we share it with</h3>
-<p class="cl"><span class="cl-n">4.1</span>Other Members attending the same Event, who may see your name, title and company.</p>
-<p class="cl"><span class="cl-n">4.2</span>Third-Party Suppliers we use to run Events, including venues, hotels, transport operators, caterers and activity operators and, for Davos Magic Circle, the hosts of side events, pavilions and receptions.</p>
+<p class="cl"><span class="cl-n">4.1</span>Other Members attending the same Event, who may see your name, title and company. Where a Booking is for shared accommodation, the people you share with learn your name.</p>
+<p class="cl"><span class="cl-n">4.2</span>Third-Party Suppliers we use to run Events, including venues, hotels, transport operators, caterers and activity operators and, for Davos Magic Circle, the hosts of side events, pavilions and receptions, including the organisers of TechDavos, who receive the names of Delegates and of the guests they invite.</p>
 <p class="cl"><span class="cl-n">4.3</span>Service providers that process data for us, including website hosting, email, messaging, payment processing and cloud storage.</p>
 <p class="cl"><span class="cl-n">4.4</span>Photographers, videographers and other contractors working at our Events.</p>
 <p class="cl"><span class="cl-n">4.5</span>Our professional advisers, banks and insurers.</p>
@@ -1519,14 +1778,15 @@ var SIGNUP_URL = "";
 <article class="lg-doc" id="cookies-doc" data-doc="cookies" aria-labelledby="cookies-title" hidden>
 <h2 class="lg-title" id="cookies-title">Cookie policy</h2>
 <p class="lg-meta">Applies to Dubai Magic Circle and Davos Magic Circle</p>
-<p class="lg-meta">Last updated: 18 November 2026</p>
+<p class="lg-meta">Last updated: 28 December 2026</p>
 <h3>1. What this policy covers</h3>
 <p class="cl"><span class="cl-n">1.1</span>Cookies are small files a website stores in your browser. Local storage and similar technologies work in a similar way. This policy explains which of them the Sites use and how you control them.</p>
 <h3>2. What the Sites use today</h3>
 <p class="cl"><span class="cl-n">2.1</span>The Sites themselves do not set any cookies. If our hosting provider adds a security cookie, it will be strictly necessary and we will list it here.</p>
 <p class="cl"><span class="cl-n">2.2</span>The Sites store one item in your browser's local storage, called mc-consent, which records your cookie choices so that we do not ask again. It contains no personal details and stays until you clear your browser data or change your choices. It is strictly necessary.</p>
-<p class="cl"><span class="cl-n">2.3</span>Fonts and other files load from our own servers. Opening the Sites sends no data to Google Fonts, analytics companies or advertisers.</p>
-<p class="cl"><span class="cl-n">2.4</span>Our hosting provider records technical data, including your IP address, as described in our privacy policy.</p>
+<p class="cl"><span class="cl-n">2.3</span>When you start a booking, the Sites keep a second item in local storage, called mc-davos on this site (mc-booking on the Dubai Magic Circle site). It holds your invite code and the choices and contact details you have entered, so that you can pick up where you left off and come back to pay later instalments. It never holds card details. It stays on your device until you clear your browser data. It is strictly necessary.</p>
+<p class="cl"><span class="cl-n">2.4</span>Fonts and other files load from our own servers. Opening the Sites sends no data to Google Fonts, analytics companies or advertisers.</p>
+<p class="cl"><span class="cl-n">2.5</span>Our hosting provider records technical data, including your IP address, as described in our privacy policy.</p>
 <h3>3. Optional tools</h3>
 <p class="cl"><span class="cl-n">3.1</span>We may add optional tools in two categories:</p>
 <ul>
@@ -1551,7 +1811,7 @@ var SIGNUP_URL = "";
   <p>This site sets no cookies of its own and loads nothing from third parties. Optional analytics and marketing tools stay off unless you switch them on here. <a href="#cookies">Cookie policy</a></p>
   <p class="mc-note" id="mc-gpc-note" hidden>Your browser is sending a Global Privacy Control signal, so optional tools start switched off.</p>
   <div class="mc-row">
-    <div><strong>Strictly necessary</strong><span>Remembers these choices. Always on.</span></div>
+    <div><strong>Strictly necessary</strong><span>Remembers these choices and a booking in progress. Always on.</span></div>
     <label class="mc-switch"><input type="checkbox" checked disabled aria-label="Strictly necessary, always on"><i></i></label>
   </div>
   <div class="mc-row">
@@ -1592,7 +1852,7 @@ var SIGNUP_URL = "";
      there is nothing to ask permission for. Cookie settings still opens it. */
   var MC_OPTIONAL_TOOLS = [];
 
-  var TERMS_VERSION = "2026-11-18";
+  var TERMS_VERSION = "2026-11-19";
   var KEY = "mc-consent";
   var root = document.documentElement;
   var sheet = document.getElementById("legal");
@@ -1619,7 +1879,7 @@ var SIGNUP_URL = "";
   }
 
   /* Legal sheet, routed on #terms, #privacy and #cookies */
-  var DOCS = ["terms", "privacy", "cookies"];
+  var DOCS = ["terms", "booking-terms", "privacy", "cookies"];
   function route() {
     var h = (location.hash || "").slice(1);
     if (DOCS.indexOf(h) === -1) {
@@ -1728,5 +1988,655 @@ var SIGNUP_URL = "";
 })();
 </script>
 <!-- legal:end -->
+<div class="bk" id="book-sheet" role="dialog" aria-modal="true" aria-labelledby="bk-title" hidden>
+  <div class="bk-test" id="bk-test" hidden></div>
+  <div class="bk-top">
+    <span class="bk-brand"><i aria-hidden="true"></i><span id="bk-title">Davos Magic Circle<span class="bk-word"> booking</span></span></span>
+    <button type="button" class="lg-close" data-bk-close>Close</button>
+  </div>
+  <div class="bk-main" id="bk-main"></div>
+  <div class="bk-bar" id="bk-bar" hidden></div>
+  <p class="bk-vh" id="bk-live" aria-live="polite"></p>
+</div>
+<script>
+/* Booking layer for the Davos Magic Circle Delegate booking.
+   This file holds no prices and no invite codes. A visitor enters a code, the
+   server answers with the one price that goes with it, and the server prices
+   the order again before any payment is created. */
+(function () {
+  "use strict";
+
+  var EMAIL = "hello@magiccircle.biz";
+  var EVENT_DATES = "Mon 18 to Thu 21 January 2027";
+  /* The version of the Delegate booking terms this page shows. It must equal
+     DAVOS_TERMS_VERSION in src/davos.js; the server refuses an order carrying another. */
+  var TERMS_VERSION = "2026-12-28";
+  /* Not "mc-booking": the Dubai page shares this origin and keeps its own booking there. */
+  var KEY = "mc-davos";
+  var TKEY = "mc-davos-test";
+  var LEGAL = ["terms", "booking-terms", "privacy", "cookies"];
+  var HANDOFF_SECONDS = 15;
+
+  function load(k) {
+    try { var v = JSON.parse(localStorage.getItem(k)); return v && typeof v === "object" ? v : {}; }
+    catch (e) { return {}; }
+  }
+  function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function drop(k) { try { localStorage.removeItem(k); } catch (e) {} }
+
+  function blankDraft() { return { name: "", email: "", phone: "" }; }
+  var stored = load(KEY);
+  var tstore = load(TKEY);
+  var S = {
+    step: null,
+    code: typeof stored.code === "string" ? stored.code : "",
+    pay: typeof stored.pay === "string" ? stored.pay : "", /* the payment behind this browser's booking; it is what lets the booking be shown again here */
+    draft: stored.draft && typeof stored.draft === "object" ? stored.draft : blankDraft(),
+    offer: null,     /* what the server says this code can book, and for how much */
+    booking: null,   /* this browser's booking, once a payment has cleared */
+    cal: null,       /* dates and deadlines, from the server */
+    after: "",       /* where a new Delegate goes next, from the server */
+    sandbox: false,
+    skew: 0,         /* server clock minus this device's clock */
+    agreed: false,
+    justPaid: null,
+    toast: "",
+    busy: false
+  };
+  function persist() { save(KEY, { v: 1, code: S.code, pay: S.pay, draft: S.draft }); }
+
+  /* ------------------------------------------------------------------
+     Server
+     ------------------------------------------------------------------ */
+  /* The booking server. Same origin on a local server; the Worker named in the
+     dmc-api tag everywhere else. */
+  var API = (function () {
+    var m = document.querySelector('meta[name="dmc-api"]'), a = m ? m.getAttribute("content") : "";
+    var local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+    return !a || local || location.origin === a ? "" : a;
+  })();
+  function api(path, body) {
+    var headers = { Accept: "application/json" };
+    if (tstore.date) headers["X-MC-Test-Date"] = tstore.date; /* ignored by a live server */
+    var opt = { method: body ? "POST" : "GET", headers: headers };
+    if (body) { headers["Content-Type"] = "application/json"; opt.body = JSON.stringify(body); }
+    return fetch(API + "/api/davos" + path, opt).then(function (r) {
+      return r.json().then(function (j) { return { ok: r.ok, status: r.status, data: j || {} }; });
+    });
+  }
+  function takeOffer(o) {
+    S.offer = o;
+    S.booking = o.booking || null;
+    S.cal = o.calendar;
+    S.after = o.after || "";
+    S.sandbox = !!o.sandbox;
+    S.skew = o.now - Date.now();
+    S.code = o.code;
+    if (o.member.name && !S.draft.name) S.draft.name = o.member.name;
+    persist();
+  }
+  /* Resolves to "ok", "unknown" (no such code), "too-many" (too many wrong codes from here) or "offline". */
+  function loadOffer(code) {
+    return api("/invite", { code: code, p: S.pay }).then(function (r) {
+      if (r.ok) { takeOffer(r.data); return "ok"; }
+      if (r.data && typeof r.data.sandbox === "boolean") S.sandbox = r.data.sandbox;
+      if (r.status === 404) return "unknown";
+      if (r.status === 429) return "too-many";
+      return "offline";
+    }, function () { return "offline"; });
+  }
+
+  /* ------------------------------------------------------------------
+     Clock and formatting
+     ------------------------------------------------------------------ */
+  function now() { return Date.now() + S.skew; }
+  var MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  var DAY = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+  function fdate(d) {
+    var p = d.split("-");
+    var w = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2])).getUTCDay();
+    return DAY[w] + " " + (+p[2]) + " " + MON[+p[1] - 1] + " " + p[0];
+  }
+  function compact(d) { return d.replace(/-/g, ""); }
+  function money(n) { return "$" + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function mailto(subject) { return "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subject); }
+  /* Case, spaces and dashes do not matter in a code. */
+  function parseCode(text) {
+    var c = String(text || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+    return c.length >= 3 ? c : "";
+  }
+
+  /* ------------------------------------------------------------------
+     Elements
+     ------------------------------------------------------------------ */
+  var root = document.documentElement;
+  var sheet = document.getElementById("book-sheet");
+  var main = document.getElementById("bk-main");
+  var bar = document.getElementById("bk-bar");
+  var live = document.getElementById("bk-live");
+  var testEl = document.getElementById("bk-test");
+  var isOpen = false, underLegal = false, lastFocus = null;
+  function say(t) { live.textContent = ""; setTimeout(function () { live.textContent = t; }, 40); }
+  function toast(role) { return S.toast ? '<p class="bk-toast" role="' + (role || "status") + '">' + esc(S.toast) + '</p>' : ''; }
+
+  /* ------------------------------------------------------------------
+     Views. Each returns { main, bar } as HTML.
+     ------------------------------------------------------------------ */
+  function vLoading() {
+    return { main: '<p class="bk-ref" id="bk-heading" tabindex="-1" aria-busy="true">' + esc(S.loading || "Loading") + '</p>' };
+  }
+
+  function vOffline() {
+    return { main:
+      '<h2 class="bk-h" id="bk-heading" tabindex="-1">We cannot reach the booking system right now.</h2>' +
+      '<p>Nothing has been charged. Try again in a minute, or write to <a href="' + mailto("Davos Magic Circle booking") + '">' + EMAIL + '</a> and we will book you in by hand.</p>' +
+      '<div class="bk-actions"><button type="button" class="bk-btn" data-bk-retry>Try again</button></div>' };
+  }
+
+  function vInvite() {
+    return {
+      main:
+        '<h2 class="bk-h" id="bk-heading" tabindex="-1">Become a Delegate</h2>' +
+        '<p class="bk-ref">Davos, ' + EVENT_DATES + '</p>' +
+        toast("alert") +
+        '<p>Davos Magic Circle is by invitation. Enter your invite code to see your price and book.</p>' +
+        '<form class="bk-gate" data-bk-form="invite" novalidate>' +
+          '<div class="bk-field"><label for="bk-code">Invite code</label>' +
+          '<input id="bk-code" name="code" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="24" aria-describedby="bk-code-err">' +
+          '<p class="bk-err" id="bk-code-err" role="alert" hidden></p></div>' +
+          '<button class="bk-btn" type="submit">Continue</button>' +
+        '</form>' +
+        '<p class="bk-small">No invite code? <a href="' + mailto("Davos Magic Circle invitation") + '">Ask for one</a>.</p>'
+    };
+  }
+
+  /* Who the code belongs to. A personal code shows the member's name first. */
+  function helloLine() {
+    var o = S.offer, name = o.member.name;
+    return '<div class="bk-hello">' +
+      (name ? '<p class="bk-name">' + esc(name) + '</p>' : '') +
+      '<p class="bk-tier">' + esc(o.tierName) + '</p>' +
+      '<p class="bk-who">Invite code ' + esc(S.code) + '. ' + (name ? 'Not ' + esc(name.split(' ')[0]) + '?' : 'Not your code?') +
+        ' <button type="button" class="bk-link" data-bk-other>Use another code</button></p>' +
+    '</div>';
+  }
+
+  /* Links to the legal pages from inside the booking open in a new tab, so the
+     booking stays exactly as the visitor left it. */
+  function legalLink(doc, text) {
+    return '<a href="#' + doc + '" target="_blank" rel="noopener">' + text + '</a>';
+  }
+  function termsLink(text) { return legalLink("booking-terms", text || "Delegate booking terms"); }
+
+  function vUsed() {
+    return { main:
+      '<h2 class="bk-h" id="bk-heading" tabindex="-1">This invite code has already been used.</h2>' +
+      '<p>A personal code books one Delegate place, once. If you made this booking, your receipt email has the details. If you did not, or something looks wrong, write to <a href="' + mailto("Davos Magic Circle invite code") + '">' + EMAIL + '</a>.</p>' +
+      '<div class="bk-actions"><button type="button" class="bk-btn is-quiet" data-bk-other>Use another code</button></div>' };
+  }
+
+  function field(id, label, value, attrs, hint) {
+    return '<div class="bk-field"><label for="' + id + '">' + label + '</label>' +
+      '<input id="' + id + '" value="' + esc(value) + '" ' + attrs + ' aria-describedby="' + id + '-err' + (hint ? ' ' + id + '-hint' : '') + '">' +
+      (hint ? '<p class="bk-hint" id="' + id + '-hint">' + hint + '</p>' : '') +
+      '<p class="bk-err" id="' + id + '-err" hidden></p></div>';
+  }
+
+  function included() {
+    var c = S.cal;
+    return '<ul class="bk-incl">' +
+      '<li><b>Shared accommodation with shared facilities, three nights.</b> <span class="nb">Check-in</span> ' + fdate(c.checkIn) + ', <span class="nb">check-out</span> ' + fdate(c.checkOut) + '. Stay only, with no hospitality: you handle your own meals and clean up after yourself.</li>' +
+      '<li><b>Guidance on navigating Davos.</b> What is on, where to go and how to get in.</li>' +
+      '<li><b>Entry to TechDavos.</b> ' + fdate(c.techDavos) + '. Your entry is free.</li>' +
+      '<li><b>Host status at TechDavos.</b> As a host you can invite ' + c.hostInvites + ' people.</li>' +
+    '</ul>';
+  }
+
+  function vDetails() {
+    var o = S.offer, c = S.cal;
+    if (o.state === "used") return vUsed();
+    if (o.state === "closed") {
+      return { main:
+        '<h2 class="bk-h" id="bk-heading" tabindex="-1">Booking for Davos Magic Circle has closed.</h2>' +
+        '<p>It closed on ' + fdate(c.finalDeadline) + '. If a place comes up we offer it by email. Write to <a href="' + mailto("Davos Magic Circle late booking") + '">' + EMAIL + '</a>.</p>' +
+        '<div class="bk-actions"><button type="button" class="bk-btn is-quiet" data-bk-other>Use another code</button></div>' };
+    }
+    var d = S.draft;
+    var priceLine = o.saving
+      ? 'The Delegate price is ' + money(o.list) + '. As a Magic Circle member you pay ' + money(o.price) + '.'
+      : 'The Delegate price is ' + money(o.price) + '.';
+    var fields =
+      field("bk-name", "Full name", d.name, 'name="name" autocomplete="name" required') +
+      field("bk-email", "Email", d.email, 'name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" required', "Your receipt and your check-in details go here.") +
+      field("bk-phone", "WhatsApp or mobile number", d.phone || "+", 'name="phone" type="tel" inputmode="tel" autocomplete="tel" required', "Country code first, for example +41 79 123 45 67.");
+    return {
+      main:
+        helloLine() +
+        '<h2 class="bk-h" id="bk-heading" tabindex="-1">Davos Magic Circle Delegate</h2>' +
+        '<p class="bk-ref">Davos, ' + EVENT_DATES + '</p>' +
+        toast() +
+        '<div class="bk-rate"><p class="bk-rate-main">' + priceLine + '</p>' +
+        '<p class="bk-small">Per person, in US dollars, paid in full by card. Booking closes on ' + fdate(c.finalDeadline) + '.</p></div>' +
+        '<h3 class="bk-h2">What you get</h3>' +
+        included() +
+        '<p class="bk-small">Travel to Davos, meals, housekeeping and anything not listed above are your own. The ' + termsLink() + ' have the detail.</p>' +
+        '<h3 class="bk-h2">Your details</h3>' +
+        '<form class="bk-fields" data-bk-form="details" novalidate>' + fields + '</form>' +
+        '<dl class="bk-sum">' +
+          '<div><dt>Delegate price</dt><dd>' + money(o.list) + '</dd></div>' +
+          (o.saving ? '<div class="is-less"><dt>' + esc(o.tierName) + ' price</dt><dd>−' + money(o.saving) + '</dd></div>' : '') +
+          '<div class="is-total"><dt>Total</dt><dd>' + money(o.price) + '</dd></div>' +
+        '</dl>' +
+        '<p class="bk-refund"><b>No refunds.</b> The one exception: write to us within ' + c.refundHours + ' hours of booking and we refund you in full.</p>' +
+        '<div class="bk-agree"><label class="mc-check" for="bk-agree-box"><input type="checkbox" id="bk-agree-box" aria-describedby="bk-agree-err"' + (S.agreed ? ' checked' : '') + '>' +
+        '<span>I accept the ' + termsLink() + ', the ' + legalLink("terms", "Terms and conditions") + ' and the ' + legalLink("privacy", "Privacy policy") + '.</span></label>' +
+        '<p class="bk-err" id="bk-agree-err" hidden></p></div>' +
+        '<p class="bk-err" id="bk-pay-err" role="alert" hidden></p>' +
+        '<p class="bk-small">Trouble paying by card? <a href="' + mailto("Davos Magic Circle payment") + '">Email us</a> and we will sort it out.</p>',
+      bar:
+        '<div class="bk-bar-text"><strong>' + money(o.price) + ' today</strong><span>Paid in full. Nothing more to pay.</span></div>' +
+        '<button type="button" class="bk-btn" data-bk-pay>Pay ' + money(o.price) + '</button>'
+    };
+  }
+
+  /* A link that opens Google Calendar with an all-day event filled in, ready to
+     save. Dates are YYYYMMDD; the end date is the day after the last day. */
+  function gcal(title, from, to, details) {
+    return "https://calendar.google.com/calendar/render?action=TEMPLATE" +
+      "&amp;text=" + encodeURIComponent(title) +
+      "&amp;dates=" + from + "/" + to +
+      "&amp;details=" + encodeURIComponent(details) +
+      "&amp;location=" + encodeURIComponent("Davos, Switzerland");
+  }
+
+  var handoff = null; /* the countdown that takes a new Delegate on to the events guide */
+  function stopHandoff() { if (handoff) { clearInterval(handoff.timer); handoff = null; } }
+
+  function vBooked() {
+    var b = S.booking, c = S.cal, after = S.after;
+    var next = [];
+    next.push(S.sandbox ? 'Test mode: no email is sent. Live, the receipt goes to ' + esc(b.member.email) + '.'
+                        : 'Your receipt goes to ' + esc(b.member.email) + '.');
+    next.push('Your shared accommodation is booked: <span class="nb">check-in</span> ' + fdate(c.checkIn) + ', <span class="nb">check-out</span> ' + fdate(c.checkOut) + '. We allocate the places and send the address and <span class="nb">check-in</span> details before you travel.');
+    next.push('It is a stay only, with no hospitality. You handle your own meals and clean up after yourself.');
+    next.push('You are in for TechDavos on ' + fdate(c.techDavos) + ', as a host. We will write to you about your ' + c.hostInvites + ' invitations and where it is held.');
+    next.push('Changed your mind? Write to us within ' + c.refundHours + ' hours of booking for a full refund. After that there are no refunds.');
+    /* All-day entry for the stay: the end date is the check-out day plus one. */
+    var end = new Date(Date.parse(c.checkOut + "T12:00:00Z") + 86400000).toISOString().slice(0, 10);
+    var cal = gcal("Davos Magic Circle", compact(c.checkIn), compact(end), "Davos Magic Circle Delegate. Check-in " + fdate(c.checkIn) + ", check-out " + fdate(c.checkOut) + ". TechDavos on " + fdate(c.techDavos) + ". Reference " + b.ref + ".");
+    var go = after ? '<div class="bk-onward">' +
+        '<h3 class="bk-h2">Next: choose your events</h3>' +
+        '<p>Davos101 lists what is on in Davos that week, day by day. Sign up for the events you want there.</p>' +
+        (S.justPaid ? '<p class="bk-handoff" id="bk-handoff" role="status">Taking you to Davos101 in <span id="bk-handoff-n">' + HANDOFF_SECONDS + '</span> seconds. <button type="button" class="bk-link" data-bk-stay>Stay on this page</button></p>' : '') +
+        '<div class="bk-actions"><a class="bk-btn" href="' + esc(after) + '" data-bk-onward>Sign up for events on Davos101</a></div>' +
+      '</div>' : '';
+    return {
+      main:
+        '<div class="bk-done-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>' +
+        '<h2 class="bk-h" id="bk-heading" tabindex="-1">You are a Davos Magic Circle Delegate.</h2>' +
+        (S.justPaid ? '<p class="bk-toast" role="status">Payment received: ' + money(S.justPaid.amount) + '.</p>' : '') +
+        toast("alert") +
+        '<p class="bk-ref">' + esc(b.member.name) + '<br>Reference ' + esc(b.ref) + '<br>Davos, ' + EVENT_DATES + '</p>' +
+        go +
+        '<h3 class="bk-h2">What happens next</h3>' +
+        '<ul class="bk-next">' + next.map(function (n) { return '<li>' + n + '</li>'; }).join("") + '</ul>' +
+        '<dl class="bk-sum"><div class="is-total"><dt>Paid in full</dt><dd>' + money(b.price) + '</dd></div></dl>' +
+        '<div class="bk-actions">' +
+        '<a class="bk-btn is-quiet" target="_blank" rel="noopener" href="' + cal + '">Add to Google Calendar</a>' +
+        '<button type="button" class="bk-btn is-quiet" data-bk-close>Back to the site</button>' +
+        '</div>' +
+        '<p class="bk-small">Questions about your booking: <a href="' + mailto("Davos Magic Circle booking " + b.ref) + '">' + EMAIL + '</a></p>'
+    };
+  }
+
+  /* ------------------------------------------------------------------
+     Rendering
+     ------------------------------------------------------------------ */
+  var VIEWS = { loading: vLoading, offline: vOffline, invite: vInvite, details: vDetails, booked: vBooked, used: vUsed };
+
+  function renderTest() {
+    if (!S.sandbox) { testEl.hidden = true; testEl.innerHTML = ""; return; }
+    testEl.hidden = false;
+    testEl.innerHTML = '<span>Test mode. No real payment is taken.' + (tstore.date ? ' Pretending today is ' + esc(tstore.date) + '.' : '') + '</span> ' +
+      '<button type="button" class="bk-link" data-bk-test-reset>Clear test bookings</button>';
+  }
+  function render() {
+    stopHandoff();
+    var v = VIEWS[S.step]();
+    main.innerHTML = v.main;
+    bar.innerHTML = v.bar || "";
+    bar.hidden = !v.bar;
+    S.toast = "";
+    renderTest();
+    if (S.step === "booked" && S.justPaid && S.after && document.getElementById("bk-handoff")) startHandoff();
+  }
+  /* Re-render in place, keeping focus on the control the visitor just used. */
+  function refresh() {
+    var a = document.activeElement, keep = a && sheet.contains(a) && a.id ? "#" + a.id : null;
+    var top = sheet.scrollTop;
+    render();
+    sheet.scrollTop = top;
+    if (keep) { var el = sheet.querySelector(keep); if (el) el.focus({ preventScroll: true }); }
+  }
+  function go(step) {
+    S.step = step;
+    render();
+    sheet.scrollTop = 0;
+    var h = document.getElementById("bk-heading");
+    if (h) h.focus({ preventScroll: true });
+  }
+  function startStep() {
+    if (S.booking) return "booked";
+    if (!S.offer) return "invite";
+    if (S.offer.state === "used") return "used";
+    return "details";
+  }
+  /* Fetch the offer for a code and show the right step. */
+  function enter(code) {
+    S.loading = "Loading your booking";
+    go("loading");
+    return loadOffer(code).then(function (res) {
+      if (!isOpen) return res;
+      if (res === "offline" || res === "too-many") { S.retry = function () { enter(code); }; go("offline"); return res; }
+      if (res === "unknown") {
+        S.code = ""; S.offer = null; S.booking = null; persist();
+        S.toast = "We do not recognise that invite code any more. Enter it again, or write to " + EMAIL + ".";
+        go("invite");
+        return res;
+      }
+      go(startStep());
+      return res;
+    });
+  }
+
+  /* A new Delegate is taken on to the events guide after a short, visible
+     countdown they can stop. It runs once, straight after the payment. */
+  function startHandoff() {
+    var n = HANDOFF_SECONDS, out = document.getElementById("bk-handoff-n");
+    handoff = { timer: setInterval(function () {
+      n -= 1;
+      if (out) out.textContent = String(n);
+      if (n <= 0) {
+        var url = S.after;
+        stopHandoff(); S.justPaid = null;
+        window.location.href = url;
+      }
+    }, 1000) };
+  }
+
+  /* ------------------------------------------------------------------
+     Details form
+     ------------------------------------------------------------------ */
+  function syncFields() {
+    var f = main.querySelector('[data-bk-form="details"]');
+    if (!f) return;
+    ["name", "email", "phone"].forEach(function (n) {
+      var el = f.querySelector('[name="' + n + '"]');
+      if (el) S.draft[n] = el.value.trim();
+      /* The phone box starts with "+". On its own that is not a number. */
+      if (n === "phone" && S.draft.phone === "+") S.draft.phone = "";
+    });
+  }
+  function setErr(id, msg) {
+    var input = document.getElementById(id), err = document.getElementById(id + "-err");
+    if (err) { err.textContent = msg || ""; err.hidden = !msg; }
+    if (input) { if (msg) input.setAttribute("aria-invalid", "true"); else input.removeAttribute("aria-invalid"); }
+    return !msg;
+  }
+  function validate() {
+    var d = S.draft, first = null;
+    function check(id, msg) { if (!setErr(id, msg) && !first) first = id; }
+    check("bk-name", d.name.length < 2 ? "Enter your full name." : "");
+    check("bk-email", /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email) ? "" : "Enter an email address we can send your receipt to.");
+    check("bk-phone", d.phone.replace(/\D/g, "").length < 7 ? "Enter a phone number with its country code." : "");
+    var box = document.getElementById("bk-agree-box");
+    var err = document.getElementById("bk-agree-err");
+    var agreed = box && box.checked;
+    S.agreed = !!agreed;
+    err.textContent = agreed ? "" : "Tick the box to accept the terms before you pay.";
+    err.hidden = !!agreed;
+    if (!agreed && !first) first = "bk-agree-box";
+    if (first) { var el = document.getElementById(first); el.focus(); el.scrollIntoView({ block: "center" }); }
+    return !first;
+  }
+
+  /* ------------------------------------------------------------------
+     Payment
+     ------------------------------------------------------------------ */
+  function payError(msg) {
+    var e = document.getElementById("bk-pay-err");
+    if (e) { e.textContent = msg; e.hidden = !msg; if (msg) e.scrollIntoView({ block: "center" }); }
+  }
+  var REFUSED = {
+    "price-changed": "The price shown was out of date. Check the total, then press Pay again.",
+    "already-booked": "This invite code has just been used for a booking.",
+    "closed": "Booking has closed."
+  };
+  /* Ask the server to price the order and open a payment page for it. */
+  function pay(btn) {
+    syncFields();
+    persist();
+    payError("");
+    if (!validate() || S.busy) return;
+    S.busy = true;
+    if (btn) btn.disabled = true;
+    var d = S.draft;
+    function unlock() { S.busy = false; if (btn) btn.disabled = false; }
+    api("/checkout", {
+      code: S.code, p: S.pay,
+      order: { name: d.name, email: d.email, phone: d.phone, accepted: { version: TERMS_VERSION, at: new Date().toISOString() } },
+      /* What this page showed. The server refuses the order if its own price differs. */
+      expect: S.offer.price
+    }).then(function (r) {
+      if (r.ok && r.data.url) { persist(); window.location.href = r.data.url; return; }
+      if (r.status === 409 && r.data.offer) {
+        /* The server disagrees with what this page showed. Show what is true now. */
+        S.busy = false;
+        takeOffer(r.data.offer);
+        S.toast = REFUSED[r.data.error] || "Something changed while you were booking. Check the details and try again.";
+        go(startStep());
+        return;
+      }
+      if (r.status === 404) { S.busy = false; enter(S.code); return; }
+      unlock();
+      payError(r.data.error === "email-booked" ? "This email address already has a Delegate place, so nothing was charged. To book another place, or if this looks wrong, write to " + EMAIL + "."
+        : r.status === 429 ? "Too many wrong invite codes from this connection. Try again in an hour, or write to " + EMAIL + "."
+        : r.data.error === "details" ? "Check your name, email and phone number, then try again."
+        : r.data.error === "terms" ? "Our terms have been updated. Reload this page, read them and try again."
+        : "We could not start the payment, so nothing was charged. Try again, or write to " + EMAIL + ".");
+    }, function () {
+      unlock();
+      payError("We could not reach the booking system, so nothing was charged. Check your connection and try again.");
+    });
+  }
+
+  /* Back from the payment page: ?p=<payment id> on success, ?back=1 if the visitor gave up. */
+  function returning() {
+    var q = location.search, m = /[?&]p=([a-f0-9]{32})/.exec(q), back = /[?&]back=1/.test(q);
+    if (!m && !back) return null;
+    setUrl(location.pathname + "#book", "book");
+    return m ? { payment: m[1] } : { back: true };
+  }
+  function confirmPayment(id, tries) {
+    return api("/payment?id=" + id).then(function (r) {
+      if (!r.ok) return false;
+      S.cal = r.data.calendar;
+      S.after = r.data.after || "";
+      S.sandbox = !!r.data.sandbox;
+      S.skew = r.data.now - Date.now();
+      if (r.data.status === "paid" && r.data.booking) {
+        S.booking = r.data.booking; S.pay = id; S.code = r.data.code || S.code;
+        S.justPaid = { amount: r.data.amount };
+        S.draft = blankDraft(); S.agreed = false; persist();
+        return true;
+      }
+      if (r.data.status === "open" && tries > 0) {
+        return new Promise(function (res) { setTimeout(res, 2000); }).then(function () { return confirmPayment(id, tries - 1); });
+      }
+      return false;
+    }, function () { return false; });
+  }
+
+  /* ------------------------------------------------------------------
+     Events
+     ------------------------------------------------------------------ */
+  sheet.addEventListener("submit", function (e) {
+    var f = e.target.getAttribute("data-bk-form");
+    e.preventDefault();
+    if (f === "invite") {
+      var input = document.getElementById("bk-code"), btn = e.target.querySelector("button");
+      var code = parseCode(input.value);
+      if (!code) { setErr("bk-code", "Enter your invite code."); input.focus(); return; }
+      btn.disabled = true;
+      loadOffer(code).then(function (res) {
+        if (res === "ok") { go(startStep()); return; }
+        btn.disabled = false;
+        renderTest();
+        setErr("bk-code", res === "unknown" ? "We do not recognise that code. Check your invitation, or write to " + EMAIL + "."
+          : res === "too-many" ? "Too many wrong codes from this connection. Try again in an hour, or write to " + EMAIL + "."
+          : "We cannot reach the booking system right now. Try again in a minute.");
+        input.focus();
+      });
+    } else if (f === "details") {
+      pay(bar.querySelector("[data-bk-pay]"));
+    }
+  });
+
+  sheet.addEventListener("change", function (e) {
+    var t = e.target;
+    if (t.id === "bk-agree-box") {
+      S.agreed = t.checked;
+      if (t.checked) { var ae = document.getElementById("bk-agree-err"); ae.textContent = ""; ae.hidden = true; }
+    }
+  });
+
+  var saveTimer = null;
+  sheet.addEventListener("input", function (e) {
+    var t = e.target;
+    if (t.closest('[data-bk-form="details"]')) {
+      if (t.getAttribute("aria-invalid")) setErr(t.id, "");
+      /* A number pasted with its own "+" after the one already there. */
+      if (t.id === "bk-phone" && /^\+[\s+]*\+/.test(t.value)) t.value = t.value.replace(/^[\s+]+/, "+");
+      clearTimeout(saveTimer);
+      saveTimer = setTimeout(function () { syncFields(); persist(); }, 400);
+    } else if (t.id === "bk-code" && t.getAttribute("aria-invalid")) setErr("bk-code", "");
+  });
+
+  sheet.addEventListener("click", function (e) {
+    var t = e.target.closest("button, a");
+    if (!t) return;
+    if (t.hasAttribute("data-bk-close")) { location.hash = ""; return; }
+    if (t.hasAttribute("data-bk-retry")) { if (S.retry) S.retry(); return; }
+    if (t.hasAttribute("data-bk-stay")) {
+      stopHandoff(); S.justPaid = null;
+      var h = document.getElementById("bk-handoff");
+      if (h) h.textContent = "Staying here. The button below takes you to Davos101 when you are ready.";
+      return;
+    }
+    if (t.hasAttribute("data-bk-onward")) { stopHandoff(); S.justPaid = null; return; }
+    if (t.hasAttribute("data-bk-other")) {
+      /* Forget everything about the previous code on this device, details included. */
+      S.code = ""; S.pay = ""; S.offer = null; S.booking = null; S.draft = blankDraft(); S.agreed = false; S.justPaid = null;
+      persist(); go("invite"); return;
+    }
+    if (t.hasAttribute("data-bk-pay")) { pay(t); return; }
+    if (t.hasAttribute("data-bk-test-reset")) {
+      api("/reset", {}).then(function () {
+        drop(KEY); drop(TKEY); tstore = {};
+        S.code = ""; S.pay = ""; S.offer = null; S.booking = null; S.draft = blankDraft(); S.justPaid = null; S.skew = 0;
+        go("invite");
+      });
+      return;
+    }
+  });
+
+  /* The moment booking closes while the sheet is open. */
+  var refetching = false;
+  setInterval(function () {
+    var o = S.offer;
+    if (!isOpen || refetching || !o || o.state !== "open" || !o.refreshAt || now() <= o.refreshAt || S.step !== "details") return;
+    refetching = true;
+    syncFields();
+    loadOffer(S.code).then(function (res) {
+      refetching = false;
+      if (res === "ok") go(startStep());
+    }, function () { refetching = false; });
+  }, 20000);
+
+  /* ------------------------------------------------------------------
+     Open and close, routed on #book
+     ------------------------------------------------------------------ */
+  function behind(off) {
+    Array.prototype.forEach.call(document.querySelectorAll("body > .skip, body > header, body > main, body > footer"), function (el) {
+      if (off) el.setAttribute("inert", ""); else el.removeAttribute("inert");
+    });
+  }
+  /* Some embedded previews refuse history changes; the hash still works there. */
+  function setUrl(url, hashOnly) {
+    try { history.replaceState(null, "", url); } catch (e) { if (hashOnly) location.hash = hashOnly; }
+  }
+  var pending = null; /* set when the page loads on a return from the payment page */
+  function openSheet() {
+    lastFocus = document.activeElement;
+    isOpen = true;
+    sheet.hidden = false;
+    root.classList.add("mc-booking");
+    behind(true);
+    S.busy = false;
+    var back = pending;
+    pending = null;
+    if (back && back.payment) {
+      S.loading = "Confirming your payment";
+      go("loading");
+      confirmPayment(back.payment, 15).then(function (paid) {
+        if (paid) { go("booked"); return; }
+        S.toast = "We could not confirm that payment yet. If you were charged, your booking will appear here within a few minutes. Otherwise nothing was taken.";
+        if (S.code) enter(S.code); else go("invite");
+      });
+      return;
+    }
+    S.justPaid = null;
+    if (back && back.back) S.toast = "The payment was not completed and nothing was charged.";
+    if (S.code) {
+      var keep = S.toast;
+      enter(S.code).then(function (res) { if (res === "ok" && keep && S.step === "details") { S.toast = keep; refresh(); } });
+    } else {
+      go("invite");
+    }
+  }
+  function closeSheet() {
+    stopHandoff();
+    syncFields(); persist();
+    isOpen = false;
+    sheet.hidden = true;
+    root.classList.remove("mc-booking");
+    behind(false);
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  function route() {
+    var h = (location.hash || "").slice(1).split("?")[0];
+    if (h === "book") { underLegal = false; if (!isOpen) openSheet(); return; }
+    if (isOpen && LEGAL.indexOf(h) !== -1) { underLegal = true; return; }
+    if (isOpen && underLegal) { underLegal = false; setUrl("#book", "book"); return; }
+    if (isOpen) closeSheet();
+  }
+  window.addEventListener("hashchange", route);
+  /* A personal link can carry the code: /davos/?invite=CODE */
+  var linked = /[?&]invite=([^&#]+)/.exec(location.search);
+  if (linked) {
+    S.code = parseCode(decodeURIComponent(linked[1]));
+    S.pay = ""; S.draft = blankDraft();
+    persist();
+    setUrl(location.pathname + "#book", "book");
+  }
+  pending = returning();
+  route();
+})();
+</script>
 </body>
 </html>
