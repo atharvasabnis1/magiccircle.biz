@@ -108,7 +108,7 @@
       },
       "copyrightYear": 2026,
       "datePublished": "2026-11-16",
-      "dateModified": "2026-12-26",
+      "dateModified": "2026-12-28",
       "speakable": {
         "@type": "SpeakableSpecification",
         "cssSelector": [
@@ -1242,7 +1242,7 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
 <footer class="wrap foot">
   <p>Dubai Magic Circle, Dubai, United Arab Emirates</p>
   <p><a href="mailto:hello@magiccircle.biz">hello@magiccircle.biz</a></p>
-  <p>Last updated <time datetime="2026-12-26">26 December 2026</time></p>
+  <p>Last updated <time datetime="2026-12-28">28 December 2026</time></p>
   <p class="legal">&copy; 2026 Magic Circle FZE LLC</p>
   <nav class="legal-links" aria-label="Legal"><a href="#terms">Terms and conditions</a><a href="#booking-terms">DMC III booking terms</a><a href="#privacy">Privacy policy</a><a href="#cookies">Cookie policy</a><button type="button" data-mc-cookie-settings>Cookie settings</button></nav>
 </footer>
@@ -1710,7 +1710,7 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
 <article class="lg-doc" id="booking-terms-doc" data-doc="booking-terms" aria-labelledby="booking-terms-title" hidden>
 <h2 class="lg-title" id="booking-terms-title">DMC III booking terms</h2>
 <p class="lg-meta">Applies to DMC III, 17 to 19 March 2027</p>
-<p class="lg-meta">Last updated: 26 December 2026</p>
+<p class="lg-meta">Last updated: 28 December 2026</p>
 <p>These are the Event Terms for DMC III. They apply together with our terms and conditions. Where the two differ, these terms apply to DMC III. Capitalised words have the meanings given in the terms and conditions.</p>
 <h3>1. The Event</h3>
 <p class="cl"><span class="cl-n">1.1</span>DMC III is the third edition of Dubai Magic Circle. It runs from Wednesday 17 March to Friday 19 March 2027 in the United Arab Emirates. Participation is by invitation only.</p>
@@ -1766,15 +1766,14 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
 <p class="cl"><span class="cl-n">9.4</span>If you do not arrive, there is no refund and no credit, and you would attend DMC IV as a Returning Magician.</p>
 <p class="cl"><span class="cl-n">9.5</span>For DMC III, this clause 9 replaces clause 10.3 of the terms and conditions. Clause 10.8 of the terms and conditions continues to apply, and the cancellation charge it refers to is the amount you would not have received back in cash under clause 9.2.</p>
 <h3>10. Substitutions</h3>
-<p class="cl"><span class="cl-n">10.1</span>Until 10 March 2027 you may ask to hand your place to another person. Every substitution needs our written approval, which we normally give or refuse within 48 hours. The fee is $100.</p>
+<p class="cl"><span class="cl-n">10.1</span>Until 10 March 2027 you may ask to hand your place to another person. Every substitution needs our written approval, which we normally give or refuse within 48 hours. The fee is $500.</p>
 <p class="cl"><span class="cl-n">10.2</span>Your substitute pays the price for their own tier on the date their payment clears. Any difference from what you paid is settled before the Event.</p>
 <p class="cl"><span class="cl-n">10.3</span>For DMC III, this clause 10 replaces clause 10.4 of the terms and conditions.</p>
 <h3>11. If we cancel or postpone</h3>
 <p class="cl"><span class="cl-n">11.1</span>If we cancel or postpone DMC III, you may choose a full refund of what you paid us, or a place on the new dates at the price you booked at.</p>
 <p class="cl"><span class="cl-n">11.2</span>Where the cancellation or postponement is caused by a Force Majeure Event, clause 17 of the terms and conditions applies instead.</p>
 <h3>12. Founding Magicians</h3>
-<p class="cl"><span class="cl-n">12.1</span>A Founding Magician who attends DMC III may book DMC IV at the price they paid for DMC III.</p>
-<p class="cl"><span class="cl-n">12.2</span>A Founding Magician may nominate one new invitee for DMC III. The invitee books as a New Magician, and we may decline a nomination.</p>
+<p class="cl"><span class="cl-n">12.1</span>A Founding Magician may nominate one new invitee for DMC III. The invitee books as a New Magician, and we may decline a nomination.</p>
 <h3>13. Contact</h3>
 <p>Magic Circle FZE LLC, Business Centre, Sharjah Publishing City Free Zone, Sharjah, United Arab Emirates.</p>
 <p>Email: <a href="mailto:hello@magiccircle.biz">hello@magiccircle.biz</a></p>
@@ -2080,7 +2079,7 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
   var EVENT_DATES = "Wed 17 to Fri 19 March 2027";
   /* The version of the DMC III booking terms this page shows. It must equal
      TERMS_VERSION in src/dmc3.js; the server refuses an order carrying another. */
-  var TERMS_VERSION = "2026-12-26";
+  var TERMS_VERSION = "2026-12-28";
   var KEY = "mc-booking";
   var TKEY = "mc-booking-test";
   var LEGAL = ["terms", "booking-terms", "privacy", "cookies"];
@@ -2288,8 +2287,13 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
     '</div>';
   }
 
+  /* Links to the legal pages from inside the booking open in a new tab, so the
+     booking stays exactly as the member left it. */
+  function legalLink(doc, text) {
+    return '<a href="#' + doc + '" target="_blank" rel="noopener">' + text + '</a>';
+  }
   function termsLink(text) {
-    return '<a href="#booking-terms">' + (text || 'DMC III booking terms') + '</a>';
+    return legalLink("booking-terms", text || 'DMC III booking terms');
   }
 
   /* Every price step for this member, in a table, with the one in force marked. */
@@ -2302,7 +2306,7 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
         : sdate(s.from) + ' to ' + sdate(s.until);
       var state = i < at ? ' class="is-past"' : i === at ? ' class="is-now" aria-current="true"' : '';
       return '<tr' + state + '><th scope="row">' + when + (i === at ? ' <span class="bk-now-tag">Now</span>' : '') + '</th>' +
-        (held ? '<td data-l="DMC III rate">' + money(s.rate) + '</td>' : '') +
+        (held ? '<td data-l="DMC III price">' + money(s.rate) + '</td>' : '') +
         '<td data-l="' + (held ? 'Your price' : 'Price') + '"><b>' + money(s.price) + '</b></td></tr>';
     }).join("");
     var next = null;
@@ -2310,11 +2314,11 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
     var holds = next ? steps[steps.indexOf(next) - 1].until : null;
     return '<div class="bk-rate">' +
       '<p class="bk-rate-main">' + (cur.price < cur.rate
-        ? 'The DMC III rate is ' + money(cur.rate) + '. Yours is ' + money(cur.price) + '.'
+        ? 'The DMC III price is ' + money(cur.rate) + '. Yours is ' + money(cur.price) + '.'
         : 'Your price is ' + money(cur.price) + '.') + '</p>' +
       (next ? '<p class="bk-count"><span data-bk-count="' + holds + '">' + left(endOfDay(holds) - now()) + '</span> at this price</p>' : '') +
       '<table class="bk-steps-table"><caption class="bk-vh">Price by the date you pay</caption>' +
-      '<thead><tr><th scope="col">When you pay</th>' + (held ? '<th scope="col">DMC III rate</th>' : '') + '<th scope="col">' + (held ? 'Your price' : 'Price') + '</th></tr></thead>' +
+      '<thead><tr><th scope="col">When you pay</th>' + (held ? '<th scope="col">DMC III price</th>' : '') + '<th scope="col">' + (held ? 'Your price' : 'Price') + '</th></tr></thead>' +
       '<tbody>' + rows + '</tbody></table>' +
       '<p class="bk-small">' + (o.member.rule ? 'Your price is for ' + esc(o.member.tierName) + 's: ' + esc(o.member.rule) + '. ' : '') +
         'The price is the one in force on the day your payment clears, up to 23:59 Dubai time. All prices are subject to availability and our ' + termsLink('terms of service') + '.</p>' +
@@ -2337,16 +2341,13 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
         '<p>It closed on ' + fdate(S.cal.finalDeadline) + '. If a room is released we offer it by email. Write to <a href="' + mailto("DMC III released rooms") + '">' + EMAIL + '</a>.</p>' };
     }
     if (o.state === "not-open") {
-      /* A one-day calendar entry for the opening day, so the wait does not lose them. */
+      /* A one-day Google Calendar entry for the opening day, so the wait does not lose them. */
       var day = o.opens.replace(/-/g, ""), next = iso(Date.parse(o.opens + "T12:00:00Z") + 86400000).replace(/-/g, "");
-      var remind = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Dubai Magic Circle//DMC III//EN", "BEGIN:VEVENT",
-        "UID:dmc3-opens-" + day + "@magiccircle.biz", "DTSTAMP:" + new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z",
-        "DTSTART;VALUE=DATE:" + day, "DTEND;VALUE=DATE:" + next, "SUMMARY:Book DMC III\\, Dubai Magic Circle",
-        "DESCRIPTION:Booking opens today. " + location.origin + location.pathname + "#book", "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+      var remind = gcal("Book DMC III, Dubai Magic Circle", day, next, "Booking opens today. " + location.origin + location.pathname + "#book");
       return { main: tierLine() +
         '<h2 class="bk-h" id="bk-heading" tabindex="-1">Your booking window opens on ' + fdate(o.opens) + '.</h2>' +
         '<p>Come back then with the same invite code.</p>' +
-        '<div class="bk-actions"><a class="bk-btn is-quiet" download="dmc-3-booking-opens.ics" href="data:text/calendar;charset=utf-8,' + encodeURIComponent(remind) + '">Add a reminder to your calendar</a></div>' };
+        '<div class="bk-actions"><a class="bk-btn is-quiet" target="_blank" rel="noopener" href="' + remind + '">Add a reminder to Google Calendar</a></div>' };
     }
     if (o.state === "full") {
       return { main: tierLine() +
@@ -2365,7 +2366,7 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
         '<span><span class="bk-row-name">' + esc(r.name) + '</span><span class="bk-row-line">' + esc(r.line) + '</span></span>' +
         '<span class="bk-row-price">' + (r.soldOut ? '<span class="bk-now">Sold out</span>' :
           '<span class="bk-now">' + money(r.price) + '</span>' +
-          (r.price !== r.list ? '<s class="bk-was"><span class="bk-vh">DMC III rate </span>' + money(r.list) + '</s>' : '')) +
+          (r.price !== r.list ? '<s class="bk-was"><span class="bk-vh">DMC III price </span>' + money(r.list) + '</s>' : '')) +
         '</span></label>';
     }).join("");
 
@@ -2394,6 +2395,16 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
     };
   }
 
+  /* A link that opens Google Calendar with an all-day event filled in, ready to
+     save. Dates are YYYYMMDD; the end date is the day after the last day. */
+  function gcal(title, from, to, details) {
+    return "https://calendar.google.com/calendar/render?action=TEMPLATE" +
+      "&amp;text=" + encodeURIComponent(title) +
+      "&amp;dates=" + from + "/" + to +
+      "&amp;details=" + encodeURIComponent(details) +
+      "&amp;location=" + encodeURIComponent("United Arab Emirates");
+  }
+
   function field(id, label, value, attrs, hint) {
     return '<div class="bk-field"><label for="' + id + '">' + label + '</label>' +
       '<input id="' + id + '" value="' + esc(value) + '" ' + attrs + ' aria-describedby="' + id + '-err' + (hint ? ' ' + id + '-hint' : '') + '">' +
@@ -2403,7 +2414,7 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
 
   function sumRows(q) {
     var d = S.draft, r = roomOf(d.room), o = S.offer;
-    var out = '<div><dt>' + esc(r.name) + ', DMC III rate</dt><dd>' + money(q.list) + '</dd></div>';
+    var out = '<div><dt>' + esc(r.name) + ', DMC III price</dt><dd>' + money(q.list) + '</dd></div>';
     if (q.saving) out += '<div class="is-less"><dt>' + esc(o.member.tierName) + ' price</dt><dd>−' + money(q.saving) + '</dd></div>';
     out += '<div class="is-total"><dt>Total</dt><dd>' + money(q.total) + '</dd></div>';
     return out;
@@ -2434,7 +2445,7 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
       '<div class="bk-route is-on">' +
       '<span class="bk-route-name">Pay in full</span>' +
       '<span class="bk-route-amt">' + money(q.total) + ' <small>today</small></span>' +
-      (q.saving ? '<span class="bk-tag">' + money(q.saving) + ' below the DMC III rate</span>' : '') +
+      (q.saving ? '<span class="bk-tag">' + money(q.saving) + ' below the DMC III price</span>' : '') +
       '<ul>' +
       (q.nextPrice ? '<li>This price holds until ' + fdate(q.rateEnds) + ', 23:59 Dubai time. From the next day the room is ' + money(q.nextPrice) + '.</li>' : '<li>Online booking closes on ' + fdate(c.finalDeadline) + ', 23:59 Dubai time.</li>') +
       '</ul></div>';
@@ -2442,7 +2453,7 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
     var fields =
       field("bk-name", "Full name", d.name, 'name="name" autocomplete="name" required') +
       field("bk-email", "Email", d.email, 'name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" required', "Your receipt goes here.") +
-      field("bk-phone", "WhatsApp or mobile number", d.phone, 'name="phone" type="tel" inputmode="tel" autocomplete="tel" required', "With the country code.");
+      field("bk-phone", "WhatsApp or mobile number", d.phone || "+", 'name="phone" type="tel" inputmode="tel" autocomplete="tel" required', "Country code first, for example +971 50 123 4567.");
 
     return {
       main:
@@ -2456,7 +2467,7 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
         '<p class="bk-small">US dollars. Cancel by ' + fdate(c.cancelFullUntil) + ' and you get back everything except the ' + money(c.deposit) + ' deposit, or all of it as credit towards DMC IV.</p>' +
         cancelBox() +
         '<div class="bk-agree"><label class="mc-check" for="bk-agree-box"><input type="checkbox" id="bk-agree-box" aria-describedby="bk-agree-err"' + (S.agreed ? ' checked' : '') + '>' +
-        '<span>I accept the <a href="#booking-terms">DMC III booking terms</a>, the <a href="#terms">Terms and conditions</a> and the <a href="#privacy">Privacy policy</a>.</span></label>' +
+        '<span>I accept the ' + termsLink() + ', the ' + legalLink("terms", "Terms and conditions") + ' and the ' + legalLink("privacy", "Privacy policy") + '.</span></label>' +
         '<p class="bk-err" id="bk-agree-err" hidden></p></div>' +
         '<p class="bk-err" id="bk-pay-err" role="alert" hidden></p>' +
         '<p class="bk-small">Trouble paying by card? <a href="' + mailto("DMC III payment") + '">Email us</a> and we will sort it out.</p>',
@@ -2494,15 +2505,11 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
     next.push(sandbox ? 'Test mode: no email is sent. Live, the receipt goes to ' + esc(b.member.email) + '.'
                       : 'Your receipt goes to ' + esc(b.member.email) + '.');
     next.push('Your ' + esc(b.room.name.toLowerCase()) + ' is booked. We allocate the rooms.');
-    next.push('The venue is shared only with participants. We will send it, with the bus pickup points and times, closer to the date. Please keep it to yourself.');
+    next.push('Venue details will be shared closer to the event date.');
     next.push('Plans change? Cancel by ' + fdate(c.cancelFullUntil) + ' and you get back everything except the ' + money(c.deposit) + ' deposit, or all of it as credit towards DMC IV.');
-    if (b.tier === "founding") next.push('As a Founding Magician you can book DMC IV at the price you paid for DMC III, and nominate one new member.');
 
     var d0 = c.starts.replace(/-/g, ""), d1 = iso(Date.parse(c.ends + "T12:00:00Z") + 86400000 - offsetMs()).replace(/-/g, "");
-    var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Dubai Magic Circle//DMC III//EN", "BEGIN:VEVENT",
-      "UID:" + b.ref + "@magiccircle.biz", "DTSTAMP:" + new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z",
-      "DTSTART;VALUE=DATE:" + d0, "DTEND;VALUE=DATE:" + d1, "SUMMARY:DMC III\\, Dubai Magic Circle",
-      "DESCRIPTION:Booking reference " + b.ref, "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+    var cal = gcal("DMC III, Dubai Magic Circle", d0, d1, "Dubai Magic Circle, third edition. Venue details will be shared closer to the event date.");
 
     return {
       main:
@@ -2512,7 +2519,7 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
         toast("alert") +
         '<p class="bk-ref">' + esc(b.member.name) + '<br>Reference ' + esc(b.ref) + '<br>' + EVENT_DATES + '</p>' +
         '<dl class="bk-sum">' +
-        '<div><dt>' + esc(b.room.name) + ', DMC III rate</dt><dd>' + money(b.list) + '</dd></div>' +
+        '<div><dt>' + esc(b.room.name) + ', DMC III price</dt><dd>' + money(b.list) + '</dd></div>' +
         (b.saving ? '<div class="is-less"><dt>' + esc(b.tierName) + ' price</dt><dd>−' + money(b.saving) + '</dd></div>' : '') +
         '<div class="is-total"><dt>Total</dt><dd>' + money(b.total) + '</dd></div>' +
         '<div><dt>Paid</dt><dd>' + money(paidTotal) + '</dd></div>' +
@@ -2525,7 +2532,7 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
         '<h3 class="bk-h2">What happens next</h3>' +
         '<ul class="bk-next">' + next.map(function (n) { return '<li>' + n + '</li>'; }).join("") + '</ul>' +
         '<div class="bk-actions">' +
-        '<a class="bk-btn is-quiet" download="dmc-3.ics" href="data:text/calendar;charset=utf-8,' + encodeURIComponent(ics) + '">Add to calendar</a>' +
+        '<a class="bk-btn is-quiet" target="_blank" rel="noopener" href="' + cal + '">Add to Google Calendar</a>' +
         '<button type="button" class="bk-btn is-quiet" data-bk-close>Back to the site</button>' +
         '</div>' +
         '<p class="bk-small">Questions about your booking: <a href="' + mailto("DMC III booking " + b.ref) + '">' + EMAIL + '</a></p>'
@@ -2628,6 +2635,8 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
     ["name", "email", "phone"].forEach(function (n) {
       var el = f.querySelector('[name="' + n + '"]');
       if (el) S.draft[n] = el.value.trim();
+      /* The phone box starts with "+". On its own that is not a number. */
+      if (n === "phone" && S.draft.phone === "+") S.draft.phone = "";
     });
   }
   function setErr(id, msg) {
@@ -2661,7 +2670,7 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
     if (e) { e.textContent = msg; e.hidden = !msg; if (msg) e.scrollIntoView({ block: "center" }); }
   }
   var REFUSED = {
-    "price-changed": "The rate changed at 23:59 Dubai time. Check the new total, then press Pay again.",
+    "price-changed": "The price changed at 23:59 Dubai time. Check the new total, then press Pay again.",
     "already-booked": "This invite code has just been used for a booking.",
     "sold-out": "That room type has just sold out. Choose another.",
     "closed": "Online booking has closed.",
@@ -2795,6 +2804,8 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
     var t = e.target;
     if (t.closest('[data-bk-form="details"]')) {
       if (t.getAttribute("aria-invalid")) setErr(t.id, "");
+      /* A number pasted with its own "+" after the one already there. */
+      if (t.id === "bk-phone" && /^\+[\s+]*\+/.test(t.value)) t.value = t.value.replace(/^[\s+]+/, "+");
       clearTimeout(saveTimer);
       saveTimer = setTimeout(function () { syncFields(); persist(); }, 400);
     }
@@ -2856,7 +2867,7 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
     var o = S.offer;
     if (!refetching && o && o.refreshAt && now() > o.refreshAt && (S.step === "room" || S.step === "pay")) {
       refetching = true;
-      reloadInPlace(o.state === "open" ? "The rate changed at 23:59 Dubai time. Prices below are up to date." : "")
+      reloadInPlace(o.state === "open" ? "The price changed at 23:59 Dubai time. Prices below are up to date." : "")
         .then(function () { refetching = false; }, function () { refetching = false; });
     }
   }, 20000);
