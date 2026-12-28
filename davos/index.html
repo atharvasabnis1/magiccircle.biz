@@ -1719,7 +1719,7 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
 <h3>12. Getting there and back</h3>
 <p class="cl"><span class="cl-n">12.1</span>You arrange and pay for your own travel to Zurich Airport and home again, and you are responsible for any visa you need to enter Switzerland. We can give you a letter confirming your Booking on request, but we do not guarantee any visa decision. Clause 14 of the terms and conditions applies, including the insurance you must hold.</p>
 <p class="cl"><span class="cl-n">12.2</span>The group leaves from the train station at Zurich Airport (Zurich Flughafen) on Monday 18 January 2027 at around 12 noon, or shortly after, depending on when everyone reaches the airport.</p>
-<p class="cl"><span class="cl-n">12.3</span>From Zurich Airport and back to it, all travel is by train. You buy a train pass at Zurich Flughafen, at your own cost, which covers your train travel during the stay. It costs about CHF 300. That figure is a guide, and the price is set by the rail operator.</p>
+<p class="cl"><span class="cl-n">12.3</span>From Zurich Airport and back to it, all travel is by train. You buy a train pass at Zurich Flughafen, at your own cost, which covers your train travel during the stay. Its price is set by the rail operator.</p>
 <p class="cl"><span class="cl-n">12.4</span>We check out on the morning of Thursday 21 January 2027. After check-out each Delegate travels separately, whether back to Zurich Airport, on to Davos for the day or elsewhere, and looks after their own luggage.</p>
 <p class="cl"><span class="cl-n">12.5</span>The arrangements in this clause may change at our discretion. We will tell you if they do.</p>
 <h3>13. Conduct</h3>
@@ -2023,7 +2023,7 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
   var EVENT_DATES = "Mon 18 to Thu 21 January 2027";
   /* The version of the Delegate booking terms this page shows. It must equal
      DAVOS_TERMS_VERSION in src/davos.js; the server refuses an order carrying another. */
-  var TERMS_VERSION = "2026-12-28-3";
+  var TERMS_VERSION = "2026-12-28-4";
   /* Not "mc-booking": the Dubai page shares this origin and keeps its own booking there. */
   var KEY = "mc-davos";
   var TKEY = "mc-davos-test";
@@ -2189,7 +2189,7 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
     return '<h3 class="bk-h2">Getting there and back</h3>' +
       '<ul class="bk-incl bk-travel">' +
       '<li><b>Reaching.</b> We leave together from the train station at Zurich Airport (Zurich Flughafen) on Monday 18 January at around 12 noon, or shortly after, depending on when everyone reaches ZRH.</li>' +
-      '<li><b>Travel.</b> From Zurich Airport and back to it, all your travel is by train. You buy a train pass at Zurich Flughafen, about CHF 300, which covers all your train travel.</li>' +
+      '<li><b>Travel.</b> From Zurich Airport and back to it, all your travel is by train. You buy a train pass at Zurich Flughafen, which covers all your train travel.</li>' +
       '<li><b>Return.</b> We check out on the morning of Thursday 21 January and travel separately from there. To stay on for the business activity in Davos, take your luggage to Davos, leave it in storage at the train station there and take an evening train to the airport. If you have had enough of Davos, take a train from our station to ZRH, or to another city in Europe: Munich, Milan and Paris are all easy to reach by train.</li>' +
       '</ul>' +
       '<p class="bk-small">These arrangements may change at the organiser\'s discretion. We will tell you if they do.</p>';
@@ -2220,7 +2220,7 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
   function included() {
     var c = S.cal;
     return '<ul class="bk-incl">' +
-      '<li><b>Shared accommodation (two people per room) with shared facilities, three nights.</b> <span class="nb">Check-in</span> ' + fdate(c.checkIn) + ', <span class="nb">check-out</span> ' + fdate(c.checkOut) + '. Stay only, with no hospitality: you handle your own meals and clean up after yourself.</li>' +
+      '<li><b>Shared accommodation (two people per room) with shared facilities, three nights.</b> <span class="nb">Check-in</span> ' + fdate(c.checkIn) + ', <span class="nb">check-out</span> ' + fdate(c.checkOut) + '.</li>' +
       '<li><b>Guidance on navigating Davos.</b> What is on, where to go and how to get in.</li>' +
       '<li><b>Entry to TechDavos.</b> ' + fdate(c.techDavos) + ', 3 PM to 6 PM. Your entry is free.</li>' +
       '<li><b>Host status at TechDavos.</b> As a host you can invite ' + c.hostInvites + ' people.</li>' +
@@ -2263,7 +2263,7 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
         '<p class="bk-small">Per person, in US dollars, paid in full by card. Booking closes on ' + fdate(c.finalDeadline) + '.</p></div>' +
         '<h3 class="bk-h2">What you get</h3>' +
         included() +
-        '<p class="bk-small">Travel to Davos, meals, housekeeping and anything not listed above are your own. The ' + termsLink() + ' have the detail.</p>' +
+        '<p class="bk-small">Anything not listed above is your own. The ' + termsLink() + ' have the details.</p>' +
         travel() +
         '<h3 class="bk-h2">Who is coming</h3>' +
         picker +
@@ -2306,7 +2306,6 @@ a.signup { text-decoration: none; cursor: pointer; padding-left: 28px; }
                         : 'Your receipt goes to ' + esc(b.member.email) + '.');
     if (n > 1) next.push('Everything else we send goes to that address too, so pass it on to the others.');
     next.push('Your shared accommodation is booked: <span class="nb">check-in</span> ' + fdate(c.checkIn) + ', <span class="nb">check-out</span> ' + fdate(c.checkOut) + '. We allocate the places and send the address and <span class="nb">check-in</span> details before you travel.');
-    next.push('It is a stay only, with no hospitality. You handle your own meals and clean up after yourself.');
     next.push(n > 1
       ? 'All ' + n + ' of you are in for TechDavos on ' + fdate(c.techDavos) + ', as hosts, with ' + c.hostInvites + ' invitations each. We will write to you about them and where it is held.'
       : 'You are in for TechDavos on ' + fdate(c.techDavos) + ', as a host. We will write to you about your ' + c.hostInvites + ' invitations and where it is held.');
