@@ -5,7 +5,7 @@
 ## Current status (last updated 2026-12-28)
 
 - Davos Magic Circle takes place in Davos, Switzerland, from 18 to 21 January 2027.
-- Booking is open on the website, by invitation only. A person needs an invite code to book. The price is per person, is shown after the code is entered and is paid in full by card. One booking can cover up to five people.
+- Booking is open on the website, by invitation only. A person needs an invite code to book. The price is shown after the code is entered and is paid in full by card. One booking is for one person.
 - Booking closes on 18 January 2027.
 - Refunds: only when asked for within 24 hours of booking and before check-in. After that there are no refunds.
 
