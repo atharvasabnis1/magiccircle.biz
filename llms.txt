@@ -18,4 +18,6 @@
 ## Pages
 
 - [Home](https://magiccircle.biz/)
+- [Terms](https://magiccircle.biz/terms)
 - [Privacy](https://magiccircle.biz/privacy)
+- [Cookies](https://magiccircle.biz/cookies)
